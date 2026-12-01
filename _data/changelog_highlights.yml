@@ -7,11 +7,17 @@ antlion:
         - {kind: new, comp: Telescopic Section}
         - {kind: add, comp: [Cut, Opening Cut], side: input, port: Structure Mode}
         - {kind: add, comp: Stand 3D Plus, side: output, port: Telescopic Frames}
+        - {kind: add, comp: [Seat Map, C-value Map], side: input, port: Telescopic With Tier 1}
     - title: Lines painted inside the field
       text: Field now gives the lines the sport paints inside the field - halfway line, circles, boxes and courts - ready to draw in plans and views.
       img: port-field--field-markings--out
       ports:
         - {kind: add, comp: Field, side: output, port: Field Markings}
+    - title: Row numbers that read like dimensions
+      text: Section Analysis now turns its row numbers the same way as the riser dimensions, and Row Number Offset X and Y move them along or across the tread.
+      img: port-section-analysis--show-row-numbers
+      ports:
+        - {kind: add, comp: Section Analysis, side: input, port: [Row Number Offset X, Row Number Offset Y]}
   "1.2.0":
     - title: Bowl zones and section variants
       text: Bowl Zone marks part of the bowl, where Seat and Custom Seat can take seats out or change their width and Cut can read its spans. Section Variant changes the section inside a zone tier by tier, and Combine Sections brings the variants of every zone into one chain.

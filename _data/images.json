@@ -619,6 +619,68 @@
    ]
   }
  },
+ "assets/img/antlion/changelog/port-section-analysis-show-row-numbers": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/port-section-analysis-show-row-numbers-light.png",
+  "sha1": "8cda8d8b1a61b8ebd5c66086a499cb46568a3b8f",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     1651
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     2802
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     8716
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/port-section-analysis-show-row-numbers-dark": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/port-section-analysis-show-row-numbers-dark.png",
+  "sha1": "1e529ccba4fbaa620e3d2caca83226d2bea99291",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     1591
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     2666
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     8514
+    ]
+   ]
+  }
+ },
  "assets/img/antlion/changelog/port-telescopic-section-configuration": {
   "kind": "band",
   "src": "_tools/img_src/antlion/changelog/port-telescopic-section-configuration-light.png",

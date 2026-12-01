@@ -78,3 +78,23 @@ antlion:
       - { t: 1496, at: "24:56", name: "Sightline Analysis" }
       - { t: 1598, at: "26:38", name: "Drawings, Seat Map and Seat View" }
       - { t: 1732, at: "28:52", name: "Results Back to Excel" }
+  - id: LtKs_pqZdIA
+    title: "How to Design Retractable Arena Seating in Grasshopper (Antlion 1.2.3)"
+    length: "39 min"
+    thumb: /assets/img/antlion/tutorials/arena-retractable.jpg
+    thumb_alt: "An ice hockey and basketball arena modeled with Antlion, with retractable seating banks rolled out"
+    summary: "An arena for ice hockey and basketball, with retractable seating banks from Telescopic Section and one Value List that switches the whole model between the two nights."
+    chapters:
+      - { t: 0, at: "0:00", name: "Intro" }
+      - { t: 18, at: "0:18", name: "Two fields, two focal lines" }
+      - { t: 165, at: "2:45", name: "The fixed stand in section" }
+      - { t: 445, at: "7:25", name: "Seats and the 3D stand" }
+      - { t: 687, at: "11:27", name: "Wheelchair decks, in plan" }
+      - { t: 779, at: "12:59", name: "Three zones" }
+      - { t: 1009, at: "16:49", name: "Basketball banks" }
+      - { t: 1111, at: "18:31", name: "Hockey banks" }
+      - { t: 1206, at: "20:06", name: "One list picks the night" }
+      - { t: 1347, at: "22:27", name: "Tunnels through the banks" }
+      - { t: 1496, at: "24:56", name: "Rails and the frames underneath" }
+      - { t: 1550, at: "25:50", name: "Measured twice" }
+      - { t: 1848, at: "30:48", name: "Materials, and the whole chain" }
