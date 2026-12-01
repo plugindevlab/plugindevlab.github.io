@@ -61,10 +61,10 @@
    ]
   }
  },
- "assets/img/antlion/changelog/deck-auto-section-in-riser-thickness": {
+ "assets/img/antlion/changelog/comp-telescopic-section": {
   "kind": "band",
-  "src": "_tools/img_src/antlion/changelog/deck-auto-section-in-riser-thickness-light.png",
-  "sha1": "168b7081b24fc5b8f1efa6ecf374cd4bddbd3695",
+  "src": "_tools/img_src/antlion/changelog/comp-telescopic-section-light.png",
+  "sha1": "88d4cd0655b110fe317b1a8312ac454500f187e0",
   "bg": null,
   "w": 900,
   "h": 600,
@@ -73,21 +73,83 @@
     [
      900,
      600,
-     13205
+     4302
     ]
    ],
    "webp": [
     [
      900,
      600,
-     20034
+     9234
     ]
    ],
    "jpg": [
     [
      900,
      600,
-     43496
+     24299
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/comp-telescopic-section-dark": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/comp-telescopic-section-dark.png",
+  "sha1": "ea6beb20c591d391ebc9d60dc862659f20a3e01d",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     8069
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     18292
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     33536
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/deck-auto-section-in-riser-thickness": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/deck-auto-section-in-riser-thickness-light.png",
+  "sha1": "b492e5d811a18203ff25dcdec9f2b139b27bf78e",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     11517
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     17606
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     40216
     ]
    ]
   }
@@ -95,7 +157,7 @@
  "assets/img/antlion/changelog/deck-auto-section-in-riser-thickness-dark": {
   "kind": "band",
   "src": "_tools/img_src/antlion/changelog/deck-auto-section-in-riser-thickness-dark.png",
-  "sha1": "debb1953c0442a16395cdc751a0f468a1ced9fe9",
+  "sha1": "64c0a93ad3951d32f966e8fe39cee8dae5ead55c",
   "bg": null,
   "w": 900,
   "h": 600,
@@ -104,21 +166,21 @@
     [
      900,
      600,
-     11494
+     13038
     ]
    ],
    "webp": [
     [
      900,
      600,
-     17406
+     19820
     ]
    ],
    "jpg": [
     [
      900,
      600,
-     39797
+     43023
     ]
    ]
   }
@@ -433,6 +495,68 @@
    ]
   }
  },
+ "assets/img/antlion/changelog/port-field-field-markings-out": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/port-field-field-markings-out-light.png",
+  "sha1": "3710852f24529352f28886eaf357460598050e19",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     3755
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     7432
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     17847
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/port-field-field-markings-out-dark": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/port-field-field-markings-out-dark.png",
+  "sha1": "a3a38c02ab746836c949f38a8606587133bbc7e0",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     3128
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     6414
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     16492
+    ]
+   ]
+  }
+ },
  "assets/img/antlion/changelog/port-seat-zones": {
   "kind": "band",
   "src": "_tools/img_src/antlion/changelog/port-seat-zones-light.png",
@@ -491,6 +615,68 @@
      900,
      600,
      68712
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/port-telescopic-section-configuration": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/port-telescopic-section-configuration-light.png",
+  "sha1": "36031e8343561e422146504b76b9f62d24daafb0",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     765
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     1728
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     7727
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/port-telescopic-section-configuration-dark": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/port-telescopic-section-configuration-dark.png",
+  "sha1": "e32ef02c065ffcd237a5e4834b4cf1b68f2a67ac",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     747
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     1646
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     7297
     ]
    ]
   }
@@ -560,7 +746,7 @@
  "assets/img/antlion/changelog/port-vomitory-vom-type-mode": {
   "kind": "band",
   "src": "_tools/img_src/antlion/changelog/port-vomitory-vom-type-mode-light.png",
-  "sha1": "1c3494c041bd540b9dc237c0e349059e08e83230",
+  "sha1": "2da76eda53a2cd6016b4cd442e9b502540f3ed90",
   "bg": null,
   "w": 900,
   "h": 600,
@@ -569,21 +755,21 @@
     [
      900,
      600,
-     1581
+     2977
     ]
    ],
    "webp": [
     [
      900,
      600,
-     3506
+     5476
     ]
    ],
    "jpg": [
     [
      900,
      600,
-     11230
+     27666
     ]
    ]
   }
@@ -591,7 +777,7 @@
  "assets/img/antlion/changelog/port-vomitory-vom-type-mode-dark": {
   "kind": "band",
   "src": "_tools/img_src/antlion/changelog/port-vomitory-vom-type-mode-dark.png",
-  "sha1": "75edec7212d071ea416cfc681a78703ad8d6354e",
+  "sha1": "ab4908580af7f454912382dd4f92d5041554c6a2",
   "bg": null,
   "w": 900,
   "h": 600,
@@ -600,21 +786,21 @@
     [
      900,
      600,
-     1386
+     2733
     ]
    ],
    "webp": [
     [
      900,
      600,
-     3220
+     5100
     ]
    ],
    "jpg": [
     [
      900,
      600,
-     10214
+     25130
     ]
    ]
   }

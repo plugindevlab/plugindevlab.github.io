@@ -1,4 +1,17 @@
 antlion:
+  "1.2.3":
+    - title: Telescopic seating banks
+      text: Telescopic Section builds pull-out banks in front of the fixed stand - open, with the front rows folded, or closed - and the rest of the chain seats and checks them like any tier. Cut and Opening Cut can work on the fixed stand or the banks alone, and Stand 3D Plus shows the steel frame under each bank.
+      img: comp-telescopic-section
+      ports:
+        - {kind: new, comp: Telescopic Section}
+        - {kind: add, comp: [Cut, Opening Cut], side: input, port: Structure Mode}
+        - {kind: add, comp: Stand 3D Plus, side: output, port: Telescopic Frames}
+    - title: Lines painted inside the field
+      text: Field now gives the lines the sport paints inside the field - halfway line, circles, boxes and courts - ready to draw in plans and views.
+      img: port-field--field-markings--out
+      ports:
+        - {kind: add, comp: Field, side: output, port: Field Markings}
   "1.2.0":
     - title: Bowl zones and section variants
       text: Bowl Zone marks part of the bowl, where Seat and Custom Seat can take seats out or change their width and Cut can read its spans. Section Variant changes the section inside a zone tier by tier, and Combine Sections brings the variants of every zone into one chain.

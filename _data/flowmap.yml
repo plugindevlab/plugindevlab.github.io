@@ -15,6 +15,7 @@ antlion:
     - {id: section-variant,       col: 4,  row: 0, kind: main}
     - {id: combine-sections,      col: 5,  row: 1, kind: main}
     - {id: view-axis,             col: 4,  row: 3, kind: guide}
+    - {id: telescopic-section,    col: 4,  row: 4, kind: main}
     - {id: stand-2d,              col: 5,  row: 2, kind: main}
     - {id: vomitory,              col: 6,  row: 2, kind: main}
     - {id: seat,                  col: 7,  row: 2, kind: main}
@@ -77,6 +78,11 @@ antlion:
     - table-section > section-variant
     - section-variant > combine-sections
     - combine-sections > stand-2d
+    - section-plus > telescopic-section
+    - axis > telescopic-section
+    - bowl-zone > telescopic-section
+    - telescopic-section > combine-sections
+    - telescopic-section > stand-2d
 
   swaps:
     - custom-startline ~ startline-rect

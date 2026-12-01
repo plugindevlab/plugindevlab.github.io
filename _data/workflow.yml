@@ -14,13 +14,14 @@ antlion:
   bowl-section-2:
     path: "Bowl / Section 2"
     page: "02-section"
-    count: 6
+    count: 7
     components:
       - { name: "Section", anchor: "section", id: "SECTION-002", page: "02-section" }
       - { name: "Auto Section", anchor: "auto-section", id: "SECTION-001", page: "02-section" }
       - { name: "Section Plus", anchor: "section-plus", id: "HANDRAIL-001", page: "02-section" }
       - { name: "Section Variant", anchor: "section-variant", id: "SECTION-004", page: "02-section" }
       - { name: "Table Section", anchor: "table-section", id: "SECTION-003", page: "02-section" }
+      - { name: "Telescopic Section", anchor: "telescopic-section", id: "SECTION-006", page: "02-section" }
       - { name: "Combine Sections", anchor: "combine-sections", id: "SECTION-005", page: "02-section" }
   bowl-section-3:
     path: "Bowl / Section 3"

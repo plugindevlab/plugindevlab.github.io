@@ -1,4 +1,60 @@
 antlion:
+  - version: "1.2.3"
+    date: "2026-12-01"
+    title: Telescopic seating and field markings
+    body: |
+      **Added**
+
+      - **Telescopic Section** - New. Builds pull-out seating banks in front of the fixed stand, one per
+        zone, and hands them to Combine Sections like any section. Each bank works its riser out from the
+        C-values, can stay open, fold its front rows or close under the fixed stand, and checks that the
+        fixed stand's first row still sees over it. Rows can be given or left empty to fit as many as the
+        space allows, banks can share one riser, end at a set top height or rise over a front barrier, and
+        their front or back can follow lines you draw. Bank Info says what each bank came out as and why.
+        Seat Map and C-value Map draw the banks on a sheet of their own as tier 0, in front of tier 1, and
+        Seat View picks them with Tier 0.
+      - **Seat Map**, **C-value Map** - New input Telescopic With Tier 1: draw the telescopic banks on the
+        tier 1 sheet instead of their own. Where a bank's seats overlap the tier 1 seats in plan, the banks
+        keep their own sheet and a warning says why. Off by default.
+      - **Field** - New output Field Markings: the lines the sport paints inside the field - halfway line,
+        circles, boxes and courts - ready to draw in plans and views.
+      - **Cut**, **Opening Cut** - New input Structure Mode: cut the fixed stand and the telescopic banks
+        together, or only one of them. Axis numbers stay the ones View Axis shows.
+      - **Stand 3D Plus** - New output Telescopic Frames: the steel frame under each open bank, kept light
+        in objects. Folded banks are drawn as stacks under the fixed stand.
+      - **Rail 3D** - Rails for telescopic banks: open rails at the open sides of a bank, in front of a bank
+        that starts high, and where two banks of different sections meet.
+      - **Section Analysis** - Row numbers now stand like dimensions and turn with the section; new inputs
+        Row Number Offset X and Row Number Offset Y move them. With Both, the second label moves clear of
+        the row in front. A bank folded away completely now gets one white message instead of red errors
+        for its rows.
+      - **Stand 3D Plus**, **Seat**, **Custom Seat**, **Seat Map**, **C-value Tread** - Faster, with the same
+        results. Zone Outlines and Cell Outlines now come out as polylines with the same shape and fewer
+        points.
+
+      **Fixed**
+
+      - **Axis** - On a straight stretch of the start line, the axes sat a little off the middle of the
+        straight, so one end of the stretch could get a narrow strip that does not fit a seat. They are now
+        centred on the straight. The number of axes and their numbers stay the same.
+      - **Cut** - Where a cut line runs through a vomitory, the seats that fill its place could reach over
+        the line and overlap the seats of the next zone. They now stay on their side of the line.
+      - **Stand 3D Plus** - With an open Cut curve laid exactly on an axis line, a wheelchair deck piece past
+        the line could stay in the stand. It is now cut away with the rest.
+      - **C-value Seat** - A row in front could be missed where the point checked sat right on the edge of
+        a tread, so the value was measured over a rail instead of the row. The row is now found.
+      - **C-value Tread**, **C-value Section Check** - The row just behind a vomitory that takes out whole
+        rows measured over the heads several rows in front, past the opening, and could show a C-value far
+        too large. It is now measured over the vomitory wall or rail in front of it, as C-value Seat does.
+      - **Section Analysis**, **Section Plus**, **Auto Section** - Where the stand's section stands to one
+        side of the field point, as at the end of an open start line, its drawing laid flat could float
+        above the ground. It now lies on the ground, with every sightline.
+
+      Older files open as they are, with no rewiring. Results change when they recalculate where the fixes
+      above apply: axes on straight stretches move to the middle (and seats near them follow), seats that
+      fill a vomitory along a cut line, wheelchair decks along an open Cut on an axis line, and C-values at
+      the edge of a tread, the row behind a vomitory in C-value Tread, and flat section drawings that floated
+      now lie on the ground. Section Analysis row numbers are drawn in their new place.
   - version: "1.2.2"
     date: "2026-11-21"
     title: Most Seats corners and Max Seat Width

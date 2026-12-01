@@ -1,8 +1,8 @@
 {
  "_about": "Generated from a Grasshopper capture run - do not edit by hand. Coordinates are CSS pixels (1x); the PNG is rendered at 'scale'.",
- "captured": "2026-11-19T13:55:37.5571452+09:00",
+ "captured": "2026-12-01T15:26:45.6865736+09:00",
  "gh": "8.36.26296.17001",
- "source": "req-20261119-135536-473.json",
+ "source": "req-20261201-152644-340.json",
  "components": {
   "Auto Section": {
    "id": "auto-section",
@@ -282,7 +282,7 @@
   "C-value Map": {
    "id": "c-value-map",
    "product": "antlion",
-   "w": 126,
+   "w": 131,
    "h": 168,
    "scale": 2,
    "inputs": [
@@ -290,68 +290,74 @@
      "name": "C-value Map Data",
      "nick": "CMD",
      "x": 4,
-     "y": 30
+     "y": 24
     },
     {
      "name": "Origin",
      "nick": "Origin",
      "x": 4,
-     "y": 83
+     "y": 64
     },
     {
      "name": "Sheet Data",
      "nick": "SHD",
      "x": 4,
-     "y": 137
+     "y": 104
+    },
+    {
+     "name": "Telescopic With Tier 1",
+     "nick": "Tele T1",
+     "x": 4,
+     "y": 144
     }
    ],
    "outputs": [
     {
      "name": "Sheets",
      "nick": "Sheets",
-     "x": 122,
+     "x": 127,
      "y": 14
     },
     {
      "name": "Map Hatches",
      "nick": "Hatches",
-     "x": 122,
+     "x": 127,
      "y": 34
     },
     {
      "name": "Map Outlines",
      "nick": "Outlines",
-     "x": 122,
+     "x": 127,
      "y": 54
     },
     {
      "name": "Drawing Curves",
      "nick": "Drawing",
-     "x": 122,
+     "x": 127,
      "y": 74
     },
     {
      "name": "Labels",
      "nick": "Labels",
-     "x": 122,
+     "x": 127,
      "y": 94
     },
     {
      "name": "Sheet Labels",
      "nick": "Sh Label",
-     "x": 122,
+     "x": 127,
      "y": 114
     },
     {
      "name": "Report",
      "nick": "Report",
-     "x": 122,
+     "x": 127,
      "y": 134
     },
     {
      "name": "Debug",
      "nick": "Debug",
-     "x": 122,
+     "x": 127,
      "y": 154
     }
    ]
@@ -360,7 +366,7 @@
    "id": "section-analysis",
    "product": "antlion",
    "w": 153,
-   "h": 228,
+   "h": 268,
    "scale": 2,
    "inputs": [
     {
@@ -424,10 +430,22 @@
      "y": 194
     },
     {
+     "name": "Row Number Offset X",
+     "nick": "Row X",
+     "x": 4,
+     "y": 214
+    },
+    {
+     "name": "Row Number Offset Y",
+     "nick": "Row Y",
+     "x": 4,
+     "y": 234
+    },
+    {
      "name": "Panel Values",
      "nick": "Panel",
      "x": 4,
-     "y": 214
+     "y": 254
     }
    ],
    "outputs": [
@@ -435,61 +453,61 @@
      "name": "Analysis Reports",
      "nick": "Reports ⊞",
      "x": 149,
-     "y": 15
+     "y": 17
     },
     {
      "name": "OK Dimensions",
      "nick": "OK Dims",
      "x": 149,
-     "y": 37
+     "y": 43
     },
     {
      "name": "Poor Dimensions",
      "nick": "Poor Dim",
      "x": 149,
-     "y": 59
+     "y": 69
     },
     {
      "name": "Riser Dimensions",
      "nick": "Riser Dm",
      "x": 149,
-     "y": 81
+     "y": 95
     },
     {
      "name": "OK Sightlines",
      "nick": "OK Sight",
      "x": 149,
-     "y": 103
+     "y": 121
     },
     {
      "name": "Poor Sightlines",
      "nick": "Poor Sgt",
      "x": 149,
-     "y": 125
+     "y": 147
     },
     {
      "name": "Barrier Dimensions",
      "nick": "Barr Dim",
      "x": 149,
-     "y": 147
+     "y": 173
     },
     {
      "name": "Row Numbers",
      "nick": "Row No",
      "x": 149,
-     "y": 169
+     "y": 199
     },
     {
      "name": "Report",
      "nick": "Report",
      "x": 149,
-     "y": 191
+     "y": 225
     },
     {
      "name": "Debug",
      "nick": "Debug",
      "x": 149,
-     "y": 213
+     "y": 251
     }
    ]
   },
@@ -1184,7 +1202,7 @@
   "Field": {
    "id": "field",
    "product": "antlion",
-   "w": 149,
+   "w": 158,
    "h": 188,
    "scale": 2,
    "inputs": [
@@ -1247,38 +1265,44 @@
     {
      "name": "Field Info",
      "nick": "Field",
-     "x": 145,
-     "y": 19
+     "x": 154,
+     "y": 16
     },
     {
      "name": "Field Outline",
      "nick": "Outline",
-     "x": 145,
-     "y": 49
+     "x": 154,
+     "y": 42
     },
     {
      "name": "Focal Curve",
      "nick": "Focal C",
-     "x": 145,
-     "y": 79
+     "x": 154,
+     "y": 68
     },
     {
      "name": "Focal Point",
      "nick": "Focal",
-     "x": 145,
-     "y": 109
+     "x": 154,
+     "y": 93
     },
     {
      "name": "Base Point",
      "nick": "Base Pt",
-     "x": 145,
-     "y": 139
+     "x": 154,
+     "y": 119
+    },
+    {
+     "name": "Field Markings",
+     "nick": "Markings",
+     "x": 154,
+     "y": 145
     },
     {
      "name": "Debug",
      "nick": "Debug",
-     "x": 145,
-     "y": 169
+     "x": 154,
+     "y": 170
     }
    ]
   },
@@ -2136,7 +2160,7 @@
   "Seat Map": {
    "id": "seat-map",
    "product": "antlion",
-   "w": 128,
+   "w": 133,
    "h": 228,
    "scale": 2,
    "inputs": [
@@ -2144,92 +2168,98 @@
      "name": "Build Result",
      "nick": "BRD",
      "x": 4,
-     "y": 31
+     "y": 26
     },
     {
      "name": "Origin",
      "nick": "Origin",
      "x": 4,
-     "y": 86
+     "y": 70
     },
     {
      "name": "Sheet Data",
      "nick": "SHD",
      "x": 4,
-     "y": 141
+     "y": 114
     },
     {
      "name": "Zone Prefix",
      "nick": "Prefix",
      "x": 4,
-     "y": 196
+     "y": 158
+    },
+    {
+     "name": "Telescopic With Tier 1",
+     "nick": "Tele T1",
+     "x": 4,
+     "y": 202
     }
    ],
    "outputs": [
     {
      "name": "Seat Map Data",
      "nick": "SMD ⊞",
-     "x": 124,
+     "x": 129,
      "y": 14
     },
     {
      "name": "Sheets",
      "nick": "Sheets",
-     "x": 124,
+     "x": 129,
      "y": 34
     },
     {
      "name": "Zone Hatches",
      "nick": "Hatches",
-     "x": 124,
+     "x": 129,
      "y": 54
     },
     {
      "name": "Zone Outlines",
      "nick": "Zones",
-     "x": 124,
+     "x": 129,
      "y": 74
     },
     {
      "name": "Drawing Curves",
      "nick": "Drawing",
-     "x": 124,
+     "x": 129,
      "y": 94
     },
     {
      "name": "Labels",
      "nick": "Labels",
-     "x": 124,
+     "x": 129,
      "y": 114
     },
     {
      "name": "Sheet Labels",
      "nick": "Sh Label",
-     "x": 124,
+     "x": 129,
      "y": 134
     },
     {
      "name": "Zone Table",
      "nick": "Zone Tbl",
-     "x": 124,
+     "x": 129,
      "y": 154
     },
     {
      "name": "Seat Table",
      "nick": "Seat Tbl",
-     "x": 124,
+     "x": 129,
      "y": 174
     },
     {
      "name": "Report",
      "nick": "Report",
-     "x": 124,
+     "x": 129,
      "y": 194
     },
     {
      "name": "Debug",
      "nick": "Debug",
-     "x": 124,
+     "x": 129,
      "y": 214
     }
    ]
@@ -3025,7 +3055,7 @@
    "id": "cut",
    "product": "antlion",
    "w": 145,
-   "h": 288,
+   "h": 308,
    "scale": 2,
    "inputs": [
     {
@@ -3107,10 +3137,16 @@
      "y": 254
     },
     {
+     "name": "Structure Mode",
+     "nick": "▾ Struct",
+     "x": 4,
+     "y": 274
+    },
+    {
      "name": "Panel Values",
      "nick": "Panel",
      "x": 4,
-     "y": 274
+     "y": 294
     }
    ],
    "outputs": [
@@ -3118,55 +3154,55 @@
      "name": "Seat Result",
      "nick": "SRD",
      "x": 141,
-     "y": 19
+     "y": 20
     },
     {
      "name": "Cut Lines",
      "nick": "Cut Lns",
      "x": 141,
-     "y": 50
+     "y": 53
     },
     {
      "name": "Cut Records",
      "nick": "Records",
      "x": 141,
-     "y": 81
+     "y": 86
     },
     {
      "name": "Removed Seat Rects",
      "nick": "Removed",
      "x": 141,
-     "y": 112
+     "y": 120
     },
     {
      "name": "Tread Rings",
      "nick": "Rings",
      "x": 141,
-     "y": 143
+     "y": 153
     },
     {
      "name": "Seat Rects",
      "nick": "Seats",
      "x": 141,
-     "y": 174
+     "y": 186
     },
     {
      "name": "Vom Rects",
      "nick": "Voms",
      "x": 141,
-     "y": 205
+     "y": 220
     },
     {
      "name": "Aisles",
      "nick": "Aisles",
      "x": 141,
-     "y": 236
+     "y": 253
     },
     {
      "name": "Debug",
      "nick": "Debug",
      "x": 141,
-     "y": 268
+     "y": 286
     }
    ]
   },
@@ -3697,7 +3733,7 @@
    "id": "opening-cut",
    "product": "antlion",
    "w": 147,
-   "h": 268,
+   "h": 288,
    "scale": 2,
    "inputs": [
     {
@@ -3773,10 +3809,16 @@
      "y": 234
     },
     {
+     "name": "Structure Mode",
+     "nick": "▾ Struct",
+     "x": 4,
+     "y": 254
+    },
+    {
      "name": "Panel Values",
      "nick": "Panel",
      "x": 4,
-     "y": 254
+     "y": 274
     }
    ],
    "outputs": [
@@ -3784,67 +3826,67 @@
      "name": "Seat Result",
      "nick": "SRD",
      "x": 143,
-     "y": 15
+     "y": 16
     },
     {
      "name": "Railing Lines",
      "nick": "Rail Lns",
      "x": 143,
-     "y": 39
+     "y": 41
     },
     {
      "name": "Opening Rects",
      "nick": "Openings",
      "x": 143,
-     "y": 62
+     "y": 67
     },
     {
      "name": "Cut Records",
      "nick": "Records",
      "x": 143,
-     "y": 86
+     "y": 92
     },
     {
      "name": "Removed Seat Rects",
      "nick": "Removed",
      "x": 143,
-     "y": 110
+     "y": 118
     },
     {
      "name": "Tread Rings",
      "nick": "Rings",
      "x": 143,
-     "y": 133
+     "y": 143
     },
     {
      "name": "Seat Rects",
      "nick": "Seats",
      "x": 143,
-     "y": 157
+     "y": 169
     },
     {
      "name": "Vom Rects",
      "nick": "Voms",
      "x": 143,
-     "y": 181
+     "y": 194
     },
     {
      "name": "Aisles",
      "nick": "Aisles",
      "x": 143,
-     "y": 204
+     "y": 220
     },
     {
      "name": "Wheelchair Units",
      "nick": "♿ Units",
      "x": 143,
-     "y": 228
+     "y": 245
     },
     {
      "name": "Debug",
      "nick": "Debug",
      "x": 143,
-     "y": 252
+     "y": 271
     }
    ]
   },
@@ -4310,42 +4352,251 @@
     }
    ]
   },
+  "Telescopic Section": {
+   "id": "telescopic-section",
+   "product": "antlion",
+   "w": 166,
+   "h": 508,
+   "scale": 2,
+   "inputs": [
+    {
+     "name": "Main Section",
+     "nick": "Main",
+     "x": 4,
+     "y": 14
+    },
+    {
+     "name": "Field Info",
+     "nick": "Field",
+     "x": 4,
+     "y": 34
+    },
+    {
+     "name": "Focal Point",
+     "nick": "Focal",
+     "x": 4,
+     "y": 54
+    },
+    {
+     "name": "Focal Curve",
+     "nick": "Focal C",
+     "x": 4,
+     "y": 74
+    },
+    {
+     "name": "Axis",
+     "nick": "Axis",
+     "x": 4,
+     "y": 94
+    },
+    {
+     "name": "Zones",
+     "nick": "Zones",
+     "x": 4,
+     "y": 114
+    },
+    {
+     "name": "Front Lines",
+     "nick": "Front",
+     "x": 4,
+     "y": 134
+    },
+    {
+     "name": "Back Lines",
+     "nick": "Back",
+     "x": 4,
+     "y": 154
+    },
+    {
+     "name": "Rows",
+     "nick": "Rows",
+     "x": 4,
+     "y": 174
+    },
+    {
+     "name": "Row Depth",
+     "nick": "Depth",
+     "x": 4,
+     "y": 194
+    },
+    {
+     "name": "Minimum C-Value",
+     "nick": "Min C",
+     "x": 4,
+     "y": 214
+    },
+    {
+     "name": "Minimum Riser",
+     "nick": "Min Rise",
+     "x": 4,
+     "y": 234
+    },
+    {
+     "name": "Maximum Riser",
+     "nick": "Max Rise",
+     "x": 4,
+     "y": 254
+    },
+    {
+     "name": "Riser Step",
+     "nick": "Rise Stp",
+     "x": 4,
+     "y": 274
+    },
+    {
+     "name": "Fixed Riser",
+     "nick": "Fix Rise",
+     "x": 4,
+     "y": 294
+    },
+    {
+     "name": "Shared Riser",
+     "nick": "Shared",
+     "x": 4,
+     "y": 314
+    },
+    {
+     "name": "First Tread Height",
+     "nick": "First H",
+     "x": 4,
+     "y": 334
+    },
+    {
+     "name": "Top Height",
+     "nick": "Top H",
+     "x": 4,
+     "y": 354
+    },
+    {
+     "name": "Configuration",
+     "nick": "▾ Config",
+     "x": 4,
+     "y": 374
+    },
+    {
+     "name": "Folded Rows",
+     "nick": "Folded",
+     "x": 4,
+     "y": 394
+    },
+    {
+     "name": "Floor Row",
+     "nick": "Row 0",
+     "x": 4,
+     "y": 414
+    },
+    {
+     "name": "Setback",
+     "nick": "Setback",
+     "x": 4,
+     "y": 434
+    },
+    {
+     "name": "Front Barrier",
+     "nick": "Barrier",
+     "x": 4,
+     "y": 454
+    },
+    {
+     "name": "Closed Depth",
+     "nick": "Closed D",
+     "x": 4,
+     "y": 474
+    },
+    {
+     "name": "Panel Values",
+     "nick": "Panel",
+     "x": 4,
+     "y": 494
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Stand Sections",
+     "nick": "SSD",
+     "x": 162,
+     "y": 35
+    },
+    {
+     "name": "Open Sections",
+     "nick": "Open SSD",
+     "x": 162,
+     "y": 97
+    },
+    {
+     "name": "Section Profiles",
+     "nick": "Profile",
+     "x": 162,
+     "y": 160
+    },
+    {
+     "name": "Open Profiles",
+     "nick": "Open",
+     "x": 162,
+     "y": 222
+    },
+    {
+     "name": "Folded Profiles",
+     "nick": "Folded",
+     "x": 162,
+     "y": 285
+    },
+    {
+     "name": "Folded Bodies",
+     "nick": "Folded 3D",
+     "x": 162,
+     "y": 347
+    },
+    {
+     "name": "Bank Info",
+     "nick": "Info",
+     "x": 162,
+     "y": 410
+    },
+    {
+     "name": "Debug",
+     "nick": "Debug",
+     "x": 162,
+     "y": 472
+    }
+   ]
+  },
   "Stand 3D Plus": {
    "id": "stand-3d-plus",
    "product": "antlion",
    "w": 136,
-   "h": 128,
+   "h": 148,
    "scale": 2,
    "inputs": [
     {
      "name": "Stand Body",
      "nick": "SBD",
      "x": 4,
-     "y": 16
+     "y": 18
     },
     {
      "name": "Seat Result",
      "nick": "SRD",
      "x": 4,
-     "y": 40
+     "y": 46
     },
     {
      "name": "Wheelchair Deck Mode",
      "nick": "▾ Deck",
      "x": 4,
-     "y": 64
+     "y": 74
     },
     {
      "name": "Tier Enabled",
      "nick": "Tiers",
      "x": 4,
-     "y": 88
+     "y": 102
     },
     {
      "name": "Panel Values",
      "nick": "Panel",
      "x": 4,
-     "y": 112
+     "y": 130
     }
    ],
    "outputs": [
@@ -4380,10 +4631,16 @@
      "y": 94
     },
     {
+     "name": "Telescopic Frames",
+     "nick": "Frames",
+     "x": 132,
+     "y": 114
+    },
+    {
      "name": "Debug",
      "nick": "Debug",
      "x": 132,
-     "y": 114
+     "y": 134
     }
    ]
   },
