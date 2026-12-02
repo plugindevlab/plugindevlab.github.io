@@ -7209,7 +7209,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-11-22",
+     "checked": "2026-12-02",
      "summary": "Sweeps each tier section around the axis planes and flattens it into tread rings in plan. Everything downstream — seats, vomitories, cuts — works on these rings.",
      "inputs": [
       {
@@ -7459,7 +7459,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-11-22",
+     "checked": "2026-12-02",
      "summary": "Places the vomitories — the tunnels spectators enter the bowl through — in the tread rings, and sets how each one gets down to the concourse: flat, stepped, stair or ramp.",
      "inputs": [
       {
@@ -8353,7 +8353,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-11-22",
+     "checked": "2026-12-02",
      "summary": "Fills the tread rings with seats, breaking each row at the vomitories and aisles, and flags rows that break the egress limits. Wheelchair spaces are placed here too.",
      "inputs": [
       {
@@ -9334,8 +9334,8 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-11-22",
-     "summary": "Same seat placement as Seat, but the vomitories, aisles and even the seats come from curves you draw instead of being generated. Use it where the automatic layout cannot express what you want.",
+     "checked": "2026-12-02",
+     "summary": "Same seat placement as Seat, but the vomitories, aisles and even the seats come from curves you draw instead of being generated. Use it where the automatic layout cannot express what you want. With telescopic banks from Telescopic Section, the trees follow Stand 2D - one branch {part;tier} per bank and tier. A bank you give no curves at all is laid out automatically, the same as Seat.",
      "inputs": [
       {
        "index": 0,
@@ -10303,7 +10303,7 @@
       ]
      },
      "indexHead": "Same seat placement as Seat, but the vomitories, aisles and even the seats come from curves you draw instead of...",
-     "indexMore": "being generated. Use it where the automatic layout cannot express what you want."
+     "indexMore": "being generated. Use it where the automatic layout cannot express what you want. With telescopic banks from Telescopic Section, the trees follow Stand 2D - one branch {part;tier} per bank and tier. A bank you give no curves at all is laid out automatically, the same as Seat."
     },
     {
      "id": "bowl-zone",
@@ -10315,7 +10315,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-11-22",
+     "checked": "2026-12-02",
      "summary": "Names one zone of the bowl - spans between axis numbers, read off View Axis the same way as Cut. It builds nothing by itself. On Seat and Custom Seat it only puts seats in or takes them out - no wheelchair places, empty front or top rows, its own seat width - and never changes the stand or the vomitory mouths; merge as many zones as you like into Zones there. Cut and Section Variant read only its span - Section Variant is where rows of the stand itself are left out or merged.",
      "inputs": [
       {
@@ -10865,7 +10865,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-11-22",
+     "checked": "2026-12-02",
      "summary": "Cuts the bowl to shape — keep or remove a whole span between two axis numbers, or everything on one side of each curve you draw. Seats, aisles, vomitories and rings are all filtered together.",
      "inputs": [
       {
@@ -11586,7 +11586,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-11-22",
+     "checked": "2026-12-02",
      "summary": "Punches local entrance openings through the stand — between two axis numbers, or under a closed curve you draw. Unlike Cut it removes only what the opening covers, and it records the new edges as railing lines.",
      "inputs": [
       {
@@ -29099,7 +29099,7 @@
      ]
     }
    },
-   "version": "1.2.3"
+   "version": "1.2.4"
   }
  }
 }

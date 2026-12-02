@@ -1,4 +1,53 @@
 antlion:
+  - version: "1.2.4"
+    date: "2026-12-02"
+    title: Fixes for telescopic banks, Custom Seat and Cut
+    body: |
+      **Fixed**
+
+      - **Custom Seat** - With telescopic banks, a bank you gave no curves at all got no seats. It is now
+        laid out automatically, the same as Seat, and a message says so. The component description now says
+        how the trees follow Stand 2D with telescopic banks.
+      - **Custom Seat** - Wheelchair spaces you drew came on top of the automatic wheelchair units at the
+        vomitory mouths, so the same places got two sets. A tier with drawn wheelchair spaces now gets only
+        yours; the deck in front of the vomitory is still built.
+      - **Custom Seat** - With seats given for a telescopic bank, seats and aisle cells drawn past the open
+        end of a row, where there is no tread, were kept without a word. They are now left out with a
+        warning.
+      - **Custom Seat** - With seats given, rows beside a vomitory were cut and marked poor even where the
+        vomitory did not reach them. Only the rows the vomitory covers are cut now, as in Seat.
+      - **Custom Seat** - Aisle cells moved inside a vomitory were removed with only a count; a warning now
+        names the tier and place. When Event Mode or Configuration brings a bank's front rows forward, empty
+        front rows in a bank you gave seats for now get a warning to bake Seat Rects again. Two messages also
+        said the wrong thing: a tier with no vomitory no longer says automatic aisles were used, and the
+        count of cells removed in vomitories leaves out the ones you drew.
+      - **Cut** - A cut curve ending in an outer tier that is turned off was left as drawn, so seats beyond
+        its end in the tiers that are on stayed on the side being removed. That end is now extended as if it
+        ended outside the bowl.
+      - **Rail 3D** - Rails of telescopic banks could stand on a floor-level row where two banks meet, cut
+        across the corner of an opening, or stand over an opening. They now stop at the corner of an
+        opening, go round it when the corner is inside the bank and break at its edges when it is not, and
+        floor-level rows get no side rail.
+      - **Stand 3D Plus** - In Telescopic Frames, a thin piece of a bank left between a slanted opening edge
+        and the bank's end could float with no post under it. It now gets a post where one fits.
+      - **Telescopic Section** - A bank's riser was worked out toward the nearest point of the Focal Curve,
+        while C-value Seat measures each row toward the Focal Curve edge it faces, so banks at corners or at
+        an angle could fall short of their own C-value. Both now use the same point.
+      - **Telescopic Section** - With Floor Row on, First Tread Height lifts the whole bank, floor row
+        included. The bank keeps that shape, and an orange warning now says so; the Floor row line of Bank
+        Info gives the height.
+      - **Assemble Bowl** - Where a zone meets the rest of the bowl on an axis line, both parts built aisle
+        steps on that axis, so the steps were counted and built twice. They are now built once, by the zone.
+      - **Seat**, **Custom Seat** - The note that the seats between two vomitories stay as an island now
+        appears only when an island is actually left.
+      - **Section Plus** - The message about rows moved back behind the front guard now adds that C-values
+        measured afterwards, for example in Section Analysis, can differ a little from the ones Auto Section
+        reports.
+
+      Older files open as they are, with no rewiring. Results change when they recalculate where the fixes
+      above apply: Custom Seat with telescopic banks, Cut curves that end in a tier that is off, telescopic
+      rails and frames at openings, telescopic risers at corners, and aisle steps where a zone meets the
+      rest of the bowl.
   - version: "1.2.3"
     date: "2026-12-01"
     title: Telescopic seating and field markings
