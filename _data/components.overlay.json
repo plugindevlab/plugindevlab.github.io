@@ -17,6 +17,10 @@
     "Main": {
       "source": "antlion",
       "note": "Stand Sections from the Auto Section or Section Plus of the main section, or items picked from them with List Item."
+    },
+    "Cust SSD": {
+      "source": "antlion",
+      "note": "The bank's own rows, wired from Table Section when they are given row by row. Leave it unwired and Telescopic Seat works the bank out."
     }
   },
 

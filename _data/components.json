@@ -2062,6 +2062,7 @@
      ],
      "after": [
       "telescopic-section",
+      "tier-fronts",
       "stand-2d",
       "vomitory",
       "seat",
@@ -2468,6 +2469,7 @@
      ],
      "after": [
       "telescopic-section",
+      "tier-fronts",
       "stand-2d",
       "vomitory",
       "seat",
@@ -2655,7 +2657,7 @@
      ],
      "group": "bowl-section-2",
      "page": "02-section",
-     "checked": "2026-11-28",
+     "checked": "2026-12-08",
      "summary": "Turns the tread lines you draw into a tier section — rows, nosing and eye points, and the closed profile the stand is swept from. Draw one line per step; the component sorts them and works out the tiers.",
      "inputs": [
       {
@@ -2863,6 +2865,7 @@
       "section-plus",
       "section-variant",
       "combine-sections",
+      "tier-fronts",
       "stand-2d",
       "vomitory",
       "seat",
@@ -3124,7 +3127,7 @@
      ],
      "group": "bowl-section-2",
      "page": "02-section",
-     "checked": "2026-11-28",
+     "checked": "2026-12-08",
      "summary": "Works out the risers for you. Give it the tread depths and the minimum C-value you want to hold, and it raises each step by the smallest Riser Step increment that still clears that C-value - the shallowest bowl that meets the target. The front row starts on the base line - the start line as the axes facet it - so wire the same field, focal point and Base Line that Section takes. Bake tread_lines if you want to fine-tune the steps by hand in Section afterwards.",
      "inputs": [
       {
@@ -3709,6 +3712,7 @@
       "section-plus",
       "section-variant",
       "combine-sections",
+      "tier-fronts",
       "stand-2d",
       "vomitory",
       "seat",
@@ -4405,7 +4409,7 @@
      ],
      "group": "bowl-section-2",
      "page": "02-section",
-     "checked": "2026-11-28",
+     "checked": "2026-12-08",
      "summary": "Adds the things a bare section does not have: the front barrier or handrail, accessible (wheelchair) rows, and the sightline check over the barrier. Sits between Section and Stand 2D — pure section geometry stays in Section.",
      "inputs": [
       {
@@ -4705,6 +4709,7 @@
      "after": [
       "section-variant",
       "combine-sections",
+      "tier-fronts",
       "stand-2d",
       "vomitory",
       "seat",
@@ -5071,7 +5076,7 @@
      ],
      "group": "bowl-section-2",
      "page": "02-section",
-     "checked": "2026-11-28",
+     "checked": "2026-12-08",
      "summary": "Keeps the main section and changes it inside a zone, tier by tier - leaves out rows at the front or the back, merges every two rows into one deep row, or both. The rows that stay do not move, so one chain builds the whole bowl and follows the main section. For changes in several zones, give each zone its own Section Variant on the same main sections, merge them, and wire the result into Combine Sections. For a stand with other risers, take a second Auto Section (with Main Section) through its own Section Plus, set ZONE_ONLY here, and join it with the main sections in Combine Sections.",
      "inputs": [
       {
@@ -5334,6 +5339,7 @@
      ],
      "after": [
       "combine-sections",
+      "tier-fronts",
       "stand-2d",
       "vomitory",
       "seat",
@@ -5655,7 +5661,7 @@
      ],
      "group": "bowl-section-2",
      "page": "02-section",
-     "checked": "2026-11-28",
+     "checked": "2026-12-08",
      "summary": "Builds the tier sections from the numbers in your workbook instead of lines you draw. Wire the book from Table In, plus the same field, focal point and Base Line that Section takes. The barrier settings live in the workbook too, so this one component does what Section and Section Plus do together - the outputs are the same.",
      "inputs": [
       {
@@ -5840,6 +5846,7 @@
       "section-plus",
       "section-variant",
       "combine-sections",
+      "tier-fronts",
       "stand-2d",
       "vomitory",
       "seat",
@@ -6071,7 +6078,7 @@
      ],
      "group": "bowl-section-2",
      "page": "02-section",
-     "checked": "2026-11-28",
+     "checked": "2026-12-08",
      "summary": "Telescopic seating banks - rows that fold into a stack and pull out again, set in front of a fixed stand or a wall. Each zone from Bowl Zone gets its own bank; with no zones the whole axis is one bank. The C-values set one riser per bank, as on telescopic products, and the riser stays between Minimum Riser and Maximum Riser. Pick a configuration per zone - open, front rows folded or folded away - check the banks here in section, then wire Stand Sections through Section Plus into Combine Sections with the fixed stand's sections: each bank carries its own place, so one chain builds the whole bowl. Rail 3D sets open steel guards at each bank where the drop asks for them, and Opening Cut cuts passages through a bank; Vomitory leaves banks alone. Stand 3D Plus builds each bank's steel frame after any cuts; Folded Bodies here shows where each bank goes when folded away.",
      "inputs": [
       {
@@ -6515,6 +6522,7 @@
      "after": [
       "section-variant",
       "combine-sections",
+      "tier-fronts",
       "stand-2d",
       "vomitory",
       "seat",
@@ -7046,7 +7054,7 @@
      ],
      "group": "bowl-section-2",
      "page": "02-section",
-     "checked": "2026-11-28",
+     "checked": "2026-12-08",
      "summary": "Gathers every set of sections for one chain. Variants of the same main section become one set. Sections that Section Variant keeps to a zone (ZONE_ONLY) become one branch per zone, and sections with no zone take the rest of the bowl. Wire the output into Stand 2D: the chain runs once per branch, Seat keeps each branch to its zone, and Assemble Bowl joins them.",
      "inputs": [
       {
@@ -7113,6 +7121,7 @@
       "telescopic-section"
      ],
      "after": [
+      "tier-fronts",
       "stand-2d",
       "vomitory",
       "seat",
@@ -7200,6 +7209,256 @@
      "indexMore": "Variant keeps to a zone (ZONE_ONLY) become one branch per zone, and sections with no zone take the rest of the bowl. Wire the output into Stand 2D: the chain runs once per branch, Seat keeps each branch to its zone, and Assemble Bowl joins them."
     },
     {
+     "id": "tier-fronts",
+     "name": "Tier Fronts",
+     "compId": "SECTION-007",
+     "ribbon": [
+      "Bowl",
+      "Section 2"
+     ],
+     "group": "bowl-section-2",
+     "page": "02-section",
+     "checked": "2026-12-08",
+     "summary": "Gives a tier its own front line in plan. Draw where each upper tier starts - its front edge on the drawing - and every axis plane moves that tier out to the curve, so the sides, ends and corners can sit at different distances while one chain builds the whole bowl. Wire it between Section Plus and Stand 2D, with the same Axis. Heights stay as the section has them.",
+     "inputs": [
+      {
+       "index": 0,
+       "name": "Stand Sections",
+       "nick": "SSD",
+       "ghType": "Object",
+       "access": "list",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "The tier sections, from Section Plus or a Section component",
+       "flow": true,
+       "type": "SSD"
+      },
+      {
+       "index": 1,
+       "name": "Axis",
+       "nick": "",
+       "ghType": "Object",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "The axis system the bowl is laid out on - the same one wired into Stand 2D",
+       "flow": true,
+       "type": "Axis"
+      },
+      {
+       "index": 2,
+       "name": "Front Lines",
+       "nick": "Fronts",
+       "ghType": "Curve",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Where each tier starts in plan - one curve per tier, like the start line is for the bottom tier. Each axis line moves that tier to where it crosses the curve; height is ignored",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 3,
+       "name": "Tier Numbers",
+       "nick": "Tier No",
+       "ghType": "Integer",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Which tier each curve belongs to, counting from 1 at the bottom, item for item. Empty = curve 1 for tier 1, curve 2 for tier 2 and so on",
+       "flow": false,
+       "type": null
+      }
+     ],
+     "outputs": [
+      {
+       "index": 0,
+       "name": "Stand Sections",
+       "nick": "SSD",
+       "ghType": "Object",
+       "access": "list",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "The sections with each tier's front carried along. Wire into Stand 2D, and on to Stand 3D through the chain",
+       "flow": true,
+       "type": "SSD"
+      },
+      {
+       "index": 1,
+       "name": "Front Points",
+       "nick": "Front Pts",
+       "ghType": "Point",
+       "access": "list",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "Where each axis line crosses a front curve - the tier front on that axis. For preview",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 2,
+       "name": "Debug",
+       "nick": "",
+       "ghType": "Text",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "Developer diagnostic output for tracking down bugs. Copy this when reporting a problem",
+       "flow": false,
+       "type": null
+      }
+     ],
+     "before": [
+      "section",
+      "auto-section",
+      "section-plus",
+      "section-variant",
+      "table-section",
+      "telescopic-section",
+      "combine-sections",
+      "axis",
+      "custom-axis"
+     ],
+     "after": [
+      "stand-2d",
+      "vomitory",
+      "seat",
+      "custom-seat",
+      "stand-3d",
+      "section-analysis"
+     ],
+     "tier": "core",
+     "figure": {
+      "w": 1057,
+      "h": 304,
+      "callW": 340,
+      "callH": 63,
+      "lead": 88,
+      "imgX": 428,
+      "imgY": 86,
+      "imgW": 201,
+      "imgH": 132,
+      "img": "/assets/img/antlion/components/tier-fronts.png",
+      "pending": false,
+      "ports": [
+       {
+        "side": "in",
+        "index": 0,
+        "name": "Stand Sections",
+        "nick": "SSD",
+        "ghType": "Object",
+        "access": "list",
+        "flow": true,
+        "blurb": "The tier sections, from Section Plus or a Section component",
+        "callX": 0,
+        "callY": 20,
+        "gripX": 434,
+        "gripY": 107,
+        "d": "M340 51 H354 L422 107 H434"
+       },
+       {
+        "side": "in",
+        "index": 1,
+        "name": "Axis",
+        "nick": "",
+        "ghType": "Object",
+        "access": "item",
+        "flow": true,
+        "blurb": "The axis system the bowl is laid out on",
+        "callX": 0,
+        "callY": 87,
+        "gripX": 434,
+        "gripY": 137,
+        "d": "M340 118 H354 L422 137 H434"
+       },
+       {
+        "side": "in",
+        "index": 2,
+        "name": "Front Lines",
+        "nick": "Fronts",
+        "ghType": "Curve",
+        "access": "list",
+        "flow": false,
+        "blurb": "Where each tier starts in plan",
+        "callX": 0,
+        "callY": 154,
+        "gripX": 434,
+        "gripY": 167,
+        "d": "M340 185 H354 L422 167 H434"
+       },
+       {
+        "side": "in",
+        "index": 3,
+        "name": "Tier Numbers",
+        "nick": "Tier No",
+        "ghType": "Integer",
+        "access": "list",
+        "flow": false,
+        "blurb": "Which tier each curve belongs to, counting from 1 at the bottom, item for item",
+        "callX": 0,
+        "callY": 221,
+        "gripX": 434,
+        "gripY": 197,
+        "d": "M340 252 H354 L422 197 H434"
+       },
+       {
+        "side": "out",
+        "index": 0,
+        "name": "Stand Sections",
+        "nick": "SSD",
+        "ghType": "Object",
+        "access": "list",
+        "flow": true,
+        "blurb": "The sections with each tier's front carried along",
+        "callX": 717,
+        "callY": 80,
+        "gripX": 623,
+        "gripY": 112,
+        "d": "M717 111 H703 L635 112 H623"
+       },
+       {
+        "side": "out",
+        "index": 1,
+        "name": "Front Points",
+        "nick": "Front Pts",
+        "ghType": "Point",
+        "access": "list",
+        "flow": false,
+        "blurb": "Where each axis line crosses a front curve",
+        "callX": 717,
+        "callY": 148,
+        "gripX": 623,
+        "gripY": 150,
+        "d": "M717 179 H703 L635 150 H623"
+       },
+       {
+        "side": "out",
+        "index": 2,
+        "name": "Debug",
+        "nick": "",
+        "ghType": "Text",
+        "access": "item",
+        "flow": false,
+        "blurb": "Developer diagnostic output for tracking down bugs",
+        "callX": 717,
+        "callY": 214,
+        "gripX": 623,
+        "gripY": 191,
+        "d": "M717 245 H703 L635 191 H623"
+       }
+      ]
+     },
+     "indexHead": "Gives a tier its own front line in plan. Draw where each upper tier starts - its front edge on...",
+     "indexMore": "the drawing - and every axis plane moves that tier out to the curve, so the sides, ends and corners can sit at different distances while one chain builds the whole bowl. Wire it between Section Plus and Stand 2D, with the same Axis. Heights stay as the section has them."
+    },
+    {
      "id": "stand-2d",
      "name": "Stand 2D",
      "compId": "STAND2D-002",
@@ -7209,7 +7468,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-02",
+     "checked": "2026-12-14",
      "summary": "Sweeps each tier section around the axis planes and flattens it into tread rings in plan. Everything downstream — seats, vomitories, cuts — works on these rings.",
      "inputs": [
       {
@@ -7314,6 +7573,7 @@
       "table-section",
       "telescopic-section",
       "combine-sections",
+      "tier-fronts",
       "axis",
       "custom-axis"
      ],
@@ -7459,7 +7719,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-02",
+     "checked": "2026-12-14",
      "summary": "Places the vomitories — the tunnels spectators enter the bowl through — in the tread rings, and sets how each one gets down to the concourse: flat, stepped, stair or ramp.",
      "inputs": [
       {
@@ -7601,7 +7861,7 @@
        "optional": true,
        "dropdown": false,
        "default": null,
-       "desc": "How far the vomitory drops to reach the concourse - one per tier. Types 3 and 4, and on 5-7 a ramp down from where the vomitory starts behind the deck (default 0)",
+       "desc": "How far the vomitory drops to reach the concourse - one per tier. Types 3 and 4 (negative = rises to a concourse above the mouth), and on 5-7 a ramp down from where the vomitory starts behind the deck. On 3 and 4 Concourse Levels win over it (default 0)",
        "flow": false,
        "type": null
       },
@@ -7711,6 +7971,19 @@
       },
       {
        "index": 19,
+       "name": "Concourse Levels",
+       "nick": "Conc Lvl",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Height of the concourse floor the vomitories reach, as a Z coordinate in model units - one per tier. Vom Type Mode 3 and 4 only: each vomitory then drops (or rises) from the row it starts on to this height, so vomitories that start on different rows all end at the same level. Wins over Vom Drops. Empty = Vom Drops: leave it empty, or leave a tier empty in Input Panel, to use Vom Drops there",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 20,
        "name": "Panel Values",
        "nick": "Panel",
        "ghType": "Object",
@@ -7863,6 +8136,7 @@
       "table-section",
       "telescopic-section",
       "combine-sections",
+      "tier-fronts",
       "stand-2d",
       "axis",
       "custom-axis"
@@ -7877,14 +8151,14 @@
      "tier": "core",
      "figure": {
       "w": 1078,
-      "h": 1376,
+      "h": 1443,
       "callW": 340,
       "callH": 63,
       "lead": 88,
       "imgX": 428,
-      "imgY": 382,
+      "imgY": 400,
       "imgW": 222,
-      "imgH": 612,
+      "imgH": 642,
       "img": "/assets/img/antlion/components/vomitory.png",
       "pending": false,
       "ports": [
@@ -7900,8 +8174,8 @@
         "callX": 0,
         "callY": 20,
         "gripX": 434,
-        "gripY": 403,
-        "d": "M340 51 H354 L422 403 H434"
+        "gripY": 421,
+        "d": "M340 51 H354 L422 421 H434"
        },
        {
         "side": "in",
@@ -7915,8 +8189,8 @@
         "callX": 0,
         "callY": 87,
         "gripX": 434,
-        "gripY": 433,
-        "d": "M340 118 H354 L422 433 H434"
+        "gripY": 451,
+        "d": "M340 118 H354 L422 451 H434"
        },
        {
         "side": "in",
@@ -7930,8 +8204,8 @@
         "callX": 0,
         "callY": 154,
         "gripX": 434,
-        "gripY": 463,
-        "d": "M340 185 H354 L422 463 H434"
+        "gripY": 481,
+        "d": "M340 185 H354 L422 481 H434"
        },
        {
         "side": "in",
@@ -7945,8 +8219,8 @@
         "callX": 0,
         "callY": 221,
         "gripX": 434,
-        "gripY": 493,
-        "d": "M340 252 H354 L422 493 H434"
+        "gripY": 511,
+        "d": "M340 252 H354 L422 511 H434"
        },
        {
         "side": "in",
@@ -7960,8 +8234,8 @@
         "callX": 0,
         "callY": 288,
         "gripX": 434,
-        "gripY": 523,
-        "d": "M340 319 H354 L422 523 H434"
+        "gripY": 541,
+        "d": "M340 319 H354 L422 541 H434"
        },
        {
         "side": "in",
@@ -7975,8 +8249,8 @@
         "callX": 0,
         "callY": 355,
         "gripX": 434,
-        "gripY": 553,
-        "d": "M340 386 H354 L422 553 H434"
+        "gripY": 571,
+        "d": "M340 386 H354 L422 571 H434"
        },
        {
         "side": "in",
@@ -7990,8 +8264,8 @@
         "callX": 0,
         "callY": 422,
         "gripX": 434,
-        "gripY": 583,
-        "d": "M340 453 H354 L422 583 H434"
+        "gripY": 601,
+        "d": "M340 453 H354 L422 601 H434"
        },
        {
         "side": "in",
@@ -8005,8 +8279,8 @@
         "callX": 0,
         "callY": 489,
         "gripX": 434,
-        "gripY": 613,
-        "d": "M340 520 H354 L422 613 H434"
+        "gripY": 631,
+        "d": "M340 520 H354 L422 631 H434"
        },
        {
         "side": "in",
@@ -8020,8 +8294,8 @@
         "callX": 0,
         "callY": 556,
         "gripX": 434,
-        "gripY": 643,
-        "d": "M340 587 H354 L422 643 H434"
+        "gripY": 661,
+        "d": "M340 587 H354 L422 661 H434"
        },
        {
         "side": "in",
@@ -8035,8 +8309,8 @@
         "callX": 0,
         "callY": 623,
         "gripX": 434,
-        "gripY": 673,
-        "d": "M340 654 H354 L422 673 H434"
+        "gripY": 691,
+        "d": "M340 654 H354 L422 691 H434"
        },
        {
         "side": "in",
@@ -8050,8 +8324,8 @@
         "callX": 0,
         "callY": 690,
         "gripX": 434,
-        "gripY": 703,
-        "d": "M340 721 H354 L422 703 H434"
+        "gripY": 721,
+        "d": "M340 721 H434"
        },
        {
         "side": "in",
@@ -8065,8 +8339,8 @@
         "callX": 0,
         "callY": 757,
         "gripX": 434,
-        "gripY": 733,
-        "d": "M340 788 H354 L422 733 H434"
+        "gripY": 751,
+        "d": "M340 788 H354 L422 751 H434"
        },
        {
         "side": "in",
@@ -8080,8 +8354,8 @@
         "callX": 0,
         "callY": 824,
         "gripX": 434,
-        "gripY": 763,
-        "d": "M340 855 H354 L422 763 H434"
+        "gripY": 781,
+        "d": "M340 855 H354 L422 781 H434"
        },
        {
         "side": "in",
@@ -8095,8 +8369,8 @@
         "callX": 0,
         "callY": 891,
         "gripX": 434,
-        "gripY": 793,
-        "d": "M340 922 H354 L422 793 H434"
+        "gripY": 811,
+        "d": "M340 922 H354 L422 811 H434"
        },
        {
         "side": "in",
@@ -8110,8 +8384,8 @@
         "callX": 0,
         "callY": 958,
         "gripX": 434,
-        "gripY": 823,
-        "d": "M340 989 H354 L422 823 H434"
+        "gripY": 841,
+        "d": "M340 989 H354 L422 841 H434"
        },
        {
         "side": "in",
@@ -8125,8 +8399,8 @@
         "callX": 0,
         "callY": 1025,
         "gripX": 434,
-        "gripY": 853,
-        "d": "M340 1056 H354 L422 853 H434"
+        "gripY": 871,
+        "d": "M340 1056 H354 L422 871 H434"
        },
        {
         "side": "in",
@@ -8140,8 +8414,8 @@
         "callX": 0,
         "callY": 1092,
         "gripX": 434,
-        "gripY": 883,
-        "d": "M340 1123 H354 L422 883 H434"
+        "gripY": 901,
+        "d": "M340 1123 H354 L422 901 H434"
        },
        {
         "side": "in",
@@ -8155,8 +8429,8 @@
         "callX": 0,
         "callY": 1159,
         "gripX": 434,
-        "gripY": 913,
-        "d": "M340 1190 H354 L422 913 H434"
+        "gripY": 931,
+        "d": "M340 1190 H354 L422 931 H434"
        },
        {
         "side": "in",
@@ -8170,12 +8444,27 @@
         "callX": 0,
         "callY": 1226,
         "gripX": 434,
-        "gripY": 943,
-        "d": "M340 1257 H354 L422 943 H434"
+        "gripY": 961,
+        "d": "M340 1257 H354 L422 961 H434"
        },
        {
         "side": "in",
         "index": 19,
+        "name": "Concourse Levels",
+        "nick": "Conc Lvl",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "Height of the concourse floor the vomitories reach, as a Z coordinate in model units",
+        "callX": 0,
+        "callY": 1293,
+        "gripX": 434,
+        "gripY": 991,
+        "d": "M340 1324 H354 L422 991 H434"
+       },
+       {
+        "side": "in",
+        "index": 20,
         "name": "Panel Values",
         "nick": "Panel",
         "ghType": "Object",
@@ -8183,10 +8472,10 @@
         "flow": false,
         "blurb": "Every value from Input Panel, as one bundle",
         "callX": 0,
-        "callY": 1293,
+        "callY": 1360,
         "gripX": 434,
-        "gripY": 973,
-        "d": "M340 1324 H354 L422 973 H434"
+        "gripY": 1021,
+        "d": "M340 1391 H354 L422 1021 H434"
        },
        {
         "side": "out",
@@ -8198,10 +8487,10 @@
         "flow": true,
         "blurb": "The vomitories as one object",
         "callX": 738,
-        "callY": 386,
+        "callY": 406,
         "gripX": 644,
-        "gripY": 418,
-        "d": "M738 417 H724 L656 418 H644"
+        "gripY": 438,
+        "d": "M738 437 H724 L656 438 H644"
        },
        {
         "side": "out",
@@ -8213,10 +8502,10 @@
         "flow": true,
         "blurb": "Pass-through of the 2D bowl, unchanged",
         "callX": 738,
-        "callY": 454,
+        "callY": 474,
         "gripX": 644,
-        "gripY": 478,
-        "d": "M738 485 H724 L656 478 H644"
+        "gripY": 500,
+        "d": "M738 505 H724 L656 500 H644"
        },
        {
         "side": "out",
@@ -8228,10 +8517,10 @@
         "flow": true,
         "blurb": "Pass-through of the sections, unchanged",
         "callX": 738,
-        "callY": 520,
+        "callY": 540,
         "gripX": 644,
-        "gripY": 538,
-        "d": "M738 551 H724 L656 538 H644"
+        "gripY": 564,
+        "d": "M738 571 H724 L656 564 H644"
        },
        {
         "side": "out",
@@ -8243,10 +8532,10 @@
         "flow": true,
         "blurb": "Pass-through of the axis, unchanged",
         "callX": 738,
-        "callY": 588,
+        "callY": 608,
         "gripX": 644,
-        "gripY": 598,
-        "d": "M738 619 H724 L656 598 H644"
+        "gripY": 626,
+        "d": "M738 639 H724 L656 626 H644"
        },
        {
         "side": "out",
@@ -8258,10 +8547,10 @@
         "flow": false,
         "blurb": "One branch per tier",
         "callX": 738,
-        "callY": 654,
+        "callY": 674,
         "gripX": 644,
-        "gripY": 658,
-        "d": "M738 685 H724 L656 658 H644"
+        "gripY": 690,
+        "d": "M738 705 H724 L656 690 H644"
        },
        {
         "side": "out",
@@ -8273,10 +8562,10 @@
         "flow": false,
         "blurb": "The tier section lines the descent was worked out against",
         "callX": 738,
-        "callY": 722,
+        "callY": 742,
         "gripX": 644,
-        "gripY": 718,
-        "d": "M738 753 H724 L656 718 H644"
+        "gripY": 752,
+        "d": "M738 773 H724 L656 752 H644"
        },
        {
         "side": "out",
@@ -8288,10 +8577,10 @@
         "flow": false,
         "blurb": "The vomitory opening seen in section",
         "callX": 738,
-        "callY": 788,
+        "callY": 808,
         "gripX": 644,
-        "gripY": 778,
-        "d": "M738 819 H724 L656 778 H644"
+        "gripY": 816,
+        "d": "M738 839 H724 L656 816 H644"
        },
        {
         "side": "out",
@@ -8303,10 +8592,10 @@
         "flow": false,
         "blurb": "With a wheelchair deck at a vomitory mouth (Vom Type Mode 5-7): the closed section of every tier as it is at…",
         "callX": 738,
-        "callY": 856,
+        "callY": 876,
         "gripX": 644,
-        "gripY": 838,
-        "d": "M738 887 H724 L656 838 H644"
+        "gripY": 878,
+        "d": "M738 907 H724 L656 878 H644"
        },
        {
         "side": "out",
@@ -8318,10 +8607,10 @@
         "flow": true,
         "blurb": "The same sections for Section Analysis",
         "callX": 738,
-        "callY": 922,
+        "callY": 942,
         "gripX": 644,
-        "gripY": 898,
-        "d": "M738 953 H724 L656 898 H644"
+        "gripY": 942,
+        "d": "M738 973 H724 L656 942 H644"
        },
        {
         "side": "out",
@@ -8333,10 +8622,10 @@
         "flow": false,
         "blurb": "Developer diagnostic output for tracking down bugs",
         "callX": 738,
-        "callY": 990,
+        "callY": 1010,
         "gripX": 644,
-        "gripY": 958,
-        "d": "M738 1021 H724 L656 958 H644"
+        "gripY": 1004,
+        "d": "M738 1041 H724 L656 1004 H644"
        }
       ]
      },
@@ -8353,7 +8642,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-02",
+     "checked": "2026-12-14",
      "summary": "Fills the tread rings with seats, breaking each row at the vomitories and aisles, and flags rows that break the egress limits. Wheelchair spaces are placed here too.",
      "inputs": [
       {
@@ -8469,7 +8758,7 @@
        "optional": false,
        "dropdown": false,
        "default": "500 mm / 20 in",
-       "desc": "Width of one seat - this sets how many fit per row (default 500 mm)",
+       "desc": "Width of one seat - this sets how many fit per row. To give each tier its own width, give one branch per tier - Graft a list of widths (default 500 mm)",
        "flow": false,
        "type": null
       },
@@ -8482,7 +8771,7 @@
        "optional": true,
        "dropdown": false,
        "default": null,
-       "desc": "Lets seats widen up to this width so each row fills out between its aisles - Seat Width becomes the narrowest. Each row between two aisles keeps the seat count Seat Width gives and takes the widest standard width those seats fit in, from Seat Width up to this one, in steps of 1 in (inch files) or 10 mm (metric files). Rows are fitted one by one, so with Aligned the columns can drift where rows widen. Only rows with a straight aisle, an end aisle, a seat width zone line or a vomitory at both ends widen. Inside a zone from Bowl Zone that sets its own Seat Width or Max Seat Width, the zone's values are used instead. Leave empty to keep one width",
+       "desc": "Lets seats widen up to this width so each row fills out between its aisles - Seat Width becomes the narrowest. Each row between two aisles keeps the seat count Seat Width gives and takes the widest standard width those seats fit in, from Seat Width up to this one, in steps of 1 in (inch files) or 10 mm (metric files). Rows are fitted one by one, so with Aligned the columns can drift where rows widen. Only rows with a straight aisle, an end aisle, a seat width zone line or a vomitory at both ends widen. Inside a zone from Bowl Zone that sets its own Seat Width or Max Seat Width, the zone's values are used instead. One branch per tier gives each tier its own, as on Seat Width. Leave empty to keep one width",
        "flow": false,
        "type": null
       },
@@ -8798,13 +9087,16 @@
       "table-section",
       "telescopic-section",
       "combine-sections",
+      "tier-fronts",
       "axis",
       "custom-axis",
       "bowl-zone"
      ],
      "after": [
+      "clear-seats",
       "cut",
       "opening-cut",
+      "telescopic-seat",
       "vom-3d",
       "stand-3d-plus",
       "assemble-bowl",
@@ -9334,8 +9626,8 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-02",
-     "summary": "Same seat placement as Seat, but the vomitories, aisles and even the seats come from curves you draw instead of being generated. Use it where the automatic layout cannot express what you want. With telescopic banks from Telescopic Section, the trees follow Stand 2D - one branch {part;tier} per bank and tier. A bank you give no curves at all is laid out automatically, the same as Seat.",
+     "checked": "2026-12-14",
+     "summary": "Same seat placement as Seat, but the vomitories, aisles and even the seats come from curves you draw instead of being generated. Use it where the automatic layout cannot express what you want. With telescopic banks from Telescopic Section, the trees follow Stand 2D - one branch {part;tier} per bank and tier - the same for a bowl put together from Section Variant zones. A tier, bank or part you give no curves at all is laid out automatically, the same as Seat - unless you give no curves anywhere.",
      "inputs": [
       {
        "index": 0,
@@ -9489,7 +9781,7 @@
        "optional": false,
        "dropdown": false,
        "default": "500 mm / 20 in",
-       "desc": "Width of one seat (default 500 mm)",
+       "desc": "Width of one seat. To give each tier its own width, give one branch per tier - Graft a list of widths (default 500 mm)",
        "flow": false,
        "type": null
       },
@@ -9502,7 +9794,7 @@
        "optional": true,
        "dropdown": false,
        "default": null,
-       "desc": "Lets the seats Custom Seat places widen up to this width so each row fills out between its aisles - Seat Width becomes the narrowest. Each row between two aisles keeps the seat count Seat Width gives and takes the widest standard width those seats fit in, from Seat Width up to this one, in steps of 1 in (inch files) or 10 mm (metric files). Rows are fitted one by one, so with Aligned the columns can drift where rows widen. Only rows with a straight aisle, an end aisle or a seat width zone line at both ends widen - rows that end at a vomitory keep one width, and seats you drew keep theirs. Inside a zone from Bowl Zone that sets its own Seat Width or Max Seat Width, the zone's values are used instead. Leave empty to keep one width",
+       "desc": "Lets the seats Custom Seat places widen up to this width so each row fills out between its aisles - Seat Width becomes the narrowest. Each row between two aisles keeps the seat count Seat Width gives and takes the widest standard width those seats fit in, from Seat Width up to this one, in steps of 1 in (inch files) or 10 mm (metric files). Rows are fitted one by one, so with Aligned the columns can drift where rows widen. Only rows with a straight aisle, an end aisle or a seat width zone line at both ends widen - rows that end at a vomitory keep one width, and seats you drew keep theirs. Inside a zone from Bowl Zone that sets its own Seat Width or Max Seat Width, the zone's values are used instead. One branch per tier gives each tier its own, as on Seat Width. Leave empty to keep one width",
        "flow": false,
        "type": null
       },
@@ -9777,6 +10069,7 @@
       "table-section",
       "telescopic-section",
       "combine-sections",
+      "tier-fronts",
       "stand-2d",
       "vomitory",
       "axis",
@@ -9784,8 +10077,10 @@
       "bowl-zone"
      ],
      "after": [
+      "clear-seats",
       "cut",
       "opening-cut",
+      "telescopic-seat",
       "vom-3d",
       "stand-3d-plus",
       "assemble-bowl",
@@ -10303,7 +10598,7 @@
       ]
      },
      "indexHead": "Same seat placement as Seat, but the vomitories, aisles and even the seats come from curves you draw instead of...",
-     "indexMore": "being generated. Use it where the automatic layout cannot express what you want. With telescopic banks from Telescopic Section, the trees follow Stand 2D - one branch {part;tier} per bank and tier. A bank you give no curves at all is laid out automatically, the same as Seat."
+     "indexMore": "being generated. Use it where the automatic layout cannot express what you want. With telescopic banks from Telescopic Section, the trees follow Stand 2D - one branch {part;tier} per bank and tier - the same for a bowl put together from Section Variant zones. A tier, bank or part you give no curves at all is laid out automatically, the same as Seat - unless you give no curves anywhere."
     },
     {
      "id": "bowl-zone",
@@ -10315,7 +10610,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-02",
+     "checked": "2026-12-14",
      "summary": "Names one zone of the bowl - spans between axis numbers, read off View Axis the same way as Cut. It builds nothing by itself. On Seat and Custom Seat it only puts seats in or takes them out - no wheelchair places, empty front or top rows, its own seat width - and never changes the stand or the vomitory mouths; merge as many zones as you like into Zones there. Cut and Section Variant read only its span - Section Variant is where rows of the stand itself are left out or merged.",
      "inputs": [
       {
@@ -10564,7 +10859,8 @@
       "telescopic-section",
       "seat",
       "custom-seat",
-      "cut"
+      "cut",
+      "telescopic-seat"
      ],
      "tier": "core",
      "figure": {
@@ -10856,6 +11152,222 @@
      "indexMore": "It builds nothing by itself. On Seat and Custom Seat it only puts seats in or takes them out - no wheelchair places, empty front or top rows, its own seat width - and never changes the stand or the vomitory mouths; merge as many zones as you like into Zones there. Cut and Section Variant read only its span - Section Variant is where rows of the stand itself are left out or merged."
     },
     {
+     "id": "clear-seats",
+     "name": "Clear Seats",
+     "compId": "SEAT-003",
+     "ribbon": [
+      "Bowl",
+      "Section 3"
+     ],
+     "group": "bowl-section-3",
+     "page": "03-plan2d",
+     "checked": "2026-12-14",
+     "summary": "Leaves the seats inside closed curves empty, after Seat. Only the seats go - treads, aisles, vomitories, wheelchair places and the stand stay, so the rows show as empty steps. Use it where a whole zone or whole rows are too coarse: the ends of a few rows, a slanted edge, a patch in front of a core. Wire the result into Cut, Opening Cut or Stand 3D Plus.",
+     "inputs": [
+      {
+       "index": 0,
+       "name": "Seat Result",
+       "nick": "SRD",
+       "ghType": "Object",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "The layout to clear seats from. Wire from Seat, Custom Seat, Assemble Bowl or a cut",
+       "flow": true,
+       "type": "SRD"
+      },
+      {
+       "index": 1,
+       "name": "Area Curves",
+       "nick": "Curves",
+       "ghType": "Curve",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Closed curves drawn in plan. Every seat whose middle falls inside one is left empty; height is ignored",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 2,
+       "name": "Tier Numbers",
+       "nick": "Tier No",
+       "ghType": "Integer",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Which tier each curve clears, item for item, counting from 1 at the bottom of the seat's own branch from Combine Sections - the same numbers as Tier Enabled on Cut, so a new branch does not shift them. 0 or empty = every tier under the curve - give a tier where one tier runs over another in plan",
+       "flow": false,
+       "type": null
+      }
+     ],
+     "outputs": [
+      {
+       "index": 0,
+       "name": "Seat Result",
+       "nick": "SRD",
+       "ghType": "Object",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "The layout with the seats inside the curves taken out. Wire into Cut, Opening Cut or Stand 3D Plus",
+       "flow": true,
+       "type": "SRD"
+      },
+      {
+       "index": 1,
+       "name": "Cleared Seat Points",
+       "nick": "Cleared",
+       "ghType": "Point",
+       "access": "list",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "The middle of every seat that was left empty, in plan. For preview",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 2,
+       "name": "Debug",
+       "nick": "",
+       "ghType": "Text",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "Developer diagnostic output for tracking down bugs. Copy this when reporting a problem",
+       "flow": false,
+       "type": null
+      }
+     ],
+     "before": [
+      "seat",
+      "custom-seat"
+     ],
+     "after": [
+      "cut",
+      "opening-cut",
+      "telescopic-seat",
+      "vom-3d",
+      "stand-3d-plus",
+      "assemble-bowl",
+      "view-limit"
+     ],
+     "tier": "core",
+     "figure": {
+      "w": 1048,
+      "h": 237,
+      "callW": 340,
+      "callH": 63,
+      "lead": 88,
+      "imgX": 428,
+      "imgY": 68,
+      "imgW": 192,
+      "imgH": 102,
+      "img": "/assets/img/antlion/components/clear-seats.png",
+      "pending": false,
+      "ports": [
+       {
+        "side": "in",
+        "index": 0,
+        "name": "Seat Result",
+        "nick": "SRD",
+        "ghType": "Object",
+        "access": "item",
+        "flow": true,
+        "blurb": "The layout to clear seats from",
+        "callX": 0,
+        "callY": 20,
+        "gripX": 434,
+        "gripY": 89,
+        "d": "M340 51 H354 L422 89 H434"
+       },
+       {
+        "side": "in",
+        "index": 1,
+        "name": "Area Curves",
+        "nick": "Curves",
+        "ghType": "Curve",
+        "access": "list",
+        "flow": false,
+        "blurb": "Closed curves drawn in plan",
+        "callX": 0,
+        "callY": 87,
+        "gripX": 434,
+        "gripY": 119,
+        "d": "M340 118 H354 L422 119 H434"
+       },
+       {
+        "side": "in",
+        "index": 2,
+        "name": "Tier Numbers",
+        "nick": "Tier No",
+        "ghType": "Integer",
+        "access": "list",
+        "flow": false,
+        "blurb": "Which tier each curve clears, item for item, counting from 1 at the bottom of the seat's own branch from…",
+        "callX": 0,
+        "callY": 154,
+        "gripX": 434,
+        "gripY": 149,
+        "d": "M340 185 H354 L422 149 H434"
+       },
+       {
+        "side": "out",
+        "index": 0,
+        "name": "Seat Result",
+        "nick": "SRD",
+        "ghType": "Object",
+        "access": "item",
+        "flow": true,
+        "blurb": "The layout with the seats inside the curves taken out",
+        "callX": 708,
+        "callY": 20,
+        "gripX": 614,
+        "gripY": 89,
+        "d": "M708 51 H694 L626 89 H614"
+       },
+       {
+        "side": "out",
+        "index": 1,
+        "name": "Cleared Seat Points",
+        "nick": "Cleared",
+        "ghType": "Point",
+        "access": "list",
+        "flow": false,
+        "blurb": "The middle of every seat that was left empty, in plan",
+        "callX": 708,
+        "callY": 87,
+        "gripX": 614,
+        "gripY": 119,
+        "d": "M708 118 H694 L626 119 H614"
+       },
+       {
+        "side": "out",
+        "index": 2,
+        "name": "Debug",
+        "nick": "",
+        "ghType": "Text",
+        "access": "item",
+        "flow": false,
+        "blurb": "Developer diagnostic output for tracking down bugs",
+        "callX": 708,
+        "callY": 154,
+        "gripX": 614,
+        "gripY": 149,
+        "d": "M708 185 H694 L626 149 H614"
+       }
+      ]
+     },
+     "indexHead": "Leaves the seats inside closed curves empty, after Seat. Only the seats go - treads, aisles, vomitories, wheelchair places and...",
+     "indexMore": "the stand stay, so the rows show as empty steps. Use it where a whole zone or whole rows are too coarse: the ends of a few rows, a slanted edge, a patch in front of a core. Wire the result into Cut, Opening Cut or Stand 3D Plus."
+    },
+    {
      "id": "cut",
      "name": "Cut",
      "compId": "CUT-001",
@@ -10865,7 +11377,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-02",
+     "checked": "2026-12-14",
      "summary": "Cuts the bowl to shape — keep or remove a whole span between two axis numbers, or everything on one side of each curve you draw. Seats, aisles, vomitories and rings are all filtered together.",
      "inputs": [
       {
@@ -11186,11 +11698,13 @@
      "before": [
       "seat",
       "custom-seat",
+      "clear-seats",
       "bowl-zone",
       "cut"
      ],
      "after": [
       "opening-cut",
+      "telescopic-seat",
       "vom-3d",
       "stand-3d-plus",
       "assemble-bowl",
@@ -11586,7 +12100,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-02",
+     "checked": "2026-12-14",
      "summary": "Punches local entrance openings through the stand — between two axis numbers, or under a closed curve you draw. Unlike Cut it removes only what the opening covers, and it records the new edges as railing lines.",
      "inputs": [
       {
@@ -11920,10 +12434,12 @@
      "before": [
       "seat",
       "custom-seat",
+      "clear-seats",
       "cut",
       "opening-cut"
      ],
      "after": [
+      "telescopic-seat",
       "vom-3d",
       "stand-3d-plus",
       "assemble-bowl",
@@ -12325,6 +12841,896 @@
      "indexMore": "Cut it removes only what the opening covers, and it records the new edges as railing lines."
     },
     {
+     "id": "telescopic-seat",
+     "name": "Telescopic Seat",
+     "compId": "",
+     "ribbon": [
+      "Bowl",
+      "Section 3"
+     ],
+     "group": "bowl-section-3",
+     "page": "03-plan2d",
+     "checked": "2026-12-14",
+     "summary": "Swaps the front rows of the fixed stand for a telescopic bank over an axis span, after Seat - like Cut. Inside each span (Axis From / Axis To, or a zone from Bowl Zone), the front rows of the tier the zone stands on are cut away - tier 1, or in a bowl built from Section Variant zones the branch whose zone holds it. A bank is laid out in their place, its back on the first row that is left and its top row at the height of the last row cut - or lower, where that height would block the view of the first fixed row behind it. Its rows, risers and sightlines are worked out and checked the same way as Telescopic Section, its seats are laid out the same way as Seat, and both come out as one layout. Wire the result into Cut, Opening Cut or Stand 3D Plus.",
+     "inputs": [
+      {
+       "index": 0,
+       "name": "Seat Result",
+       "nick": "SRD",
+       "ghType": "Object",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "The layout to swap rows in. Wire from Seat, Assemble Bowl or a cut",
+       "flow": true,
+       "type": "SRD"
+      },
+      {
+       "index": 1,
+       "name": "Axis From",
+       "nick": "From",
+       "ghType": "Integer",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Start axis number of each bank's span - one bank per span. Read the numbers off View Axis. Each span counts as one zone for the one-per-zone inputs below",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 2,
+       "name": "Axis To",
+       "nick": "To",
+       "ghType": "Integer",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "End axis number of each span, matching Axis From item for item (no default)",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 3,
+       "name": "Cut Front Rows",
+       "nick": "Cut F",
+       "ghType": "Integer",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "How many front rows of the fixed stand are cut away inside each zone, one per zone. Empty = as many as Rows. 0 = none - the bank stands in front of the first row",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 4,
+       "name": "Rows",
+       "nick": "",
+       "ghType": "Integer",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "How many rows each bank has when fully open, one per zone. Empty = as many as were cut. Given without Cut Front Rows, the same number of fixed rows is cut to make room",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 5,
+       "name": "Configuration",
+       "nick": "▾ Config",
+       "ghType": "Text",
+       "access": "list",
+       "optional": true,
+       "dropdown": true,
+       "default": "OPEN",
+       "desc": "One per zone. OPEN = every row pulled out. FOLD_FRONT_ROWS = the front rows stay folded. CLOSED = the whole bank folded away (default OPEN)",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 6,
+       "name": "Row Depths",
+       "nick": "Depth",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Depth of every row of each bank, one per zone in the order the zones arrive - one value = every zone. Empty or 0 = the median tread depth of the fixed rows the bank replaces (850 mm where none are cut)",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 7,
+       "name": "Setback",
+       "nick": "",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": "0",
+       "desc": "How far in front of the first fixed row that is left each bank's top row stops, one per zone in the order the zones arrive - one value = every zone. Room between the bank and the fixed stand (default 0). With room given, the bank's heights are worked out from the C-values instead of matching the fixed rows it replaces, so the fixed stand behind keeps its view",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 8,
+       "name": "Fixed Riser",
+       "nick": "Fix Rise",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "The riser every row of each bank is built with, as the maker makes it, one per zone in the order the zones arrive - one value = every zone. The C-values are then checked against it instead of setting it. Where front rows are cut, the top row still stands at the height of the last row cut, so the first row moves up or down to meet it. Empty or 0 = the heights of the fixed rows the bank replaces, or worked out from the C-values where another riser input is given or Rows differs from the rows cut",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 9,
+       "name": "Riser Group Rows",
+       "nick": "Group",
+       "ghType": "Integer",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Groups each bank's rows from the front in blocks of this many and gives each block one riser height, the one its most demanding row needs - one per zone in the order the zones arrive, one value = every zone. 2 or more = a bank with two or more riser heights, 1 = every row on its own. Empty or 0 = the heights of the fixed rows the bank replaces, or one riser for the whole bank where its risers are worked out. Not used where Fixed Riser is given",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 10,
+       "name": "Seat Widths",
+       "nick": "Seat W",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Seat width of each bank, one per zone in the order the zones arrive - one value = every zone. Empty or 0 = the zone's own Seat Width from Bowl Zone, or else the width of the fixed seats the bank replaces",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 11,
+       "name": "Max Seat Widths",
+       "nick": "Max W",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Lets each bank's seats widen up to this width so each row fills out between its aisles, one per zone in the order the zones arrive - one value = every zone. Each row keeps the seat count Seat Widths gives and takes the widest standard width those seats fit in, in steps of 1 in (inch files) or 10 mm (metric files). Empty or 0 = the zone's own Max Seat Width from Bowl Zone, or else one width",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 12,
+       "name": "Minimum C-Value",
+       "nick": "Min C",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "The C-value every row of each bank must hold, one per zone in the order the zones arrive - one value = every zone. Given, the bank's risers are worked out from it instead of matching the fixed rows it replaces. Empty or 0 = the heights of the fixed rows the bank replaces, or 90 mm where its risers are worked out",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 13,
+       "name": "Minimum Riser",
+       "nick": "Min Rise",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Lowest riser each bank may be built with, one per zone in the order the zones arrive - one value = every zone. A bank whose sightlines need less is raised to it. Empty or 0 = 200 mm",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 14,
+       "name": "Maximum Riser",
+       "nick": "Max Rise",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Tallest riser each bank may be built with, one per zone in the order the zones arrive - one value = every zone. A bank that needs more is capped and warned. Empty or 0 = 540 mm",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 15,
+       "name": "Riser Step",
+       "nick": "Rise Stp",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Each bank's riser rounds up to a whole multiple of this, one per zone in the order the zones arrive - one value = every zone. Empty or 0 = 10 mm",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 16,
+       "name": "From Offsets",
+       "nick": "From Off",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Move the start of each span off its axis, matching Axis From item for item - one value = every span: + takes in more past the axis, - stops short of it, 0 = on the axis (default 0). Not used when Zones is wired - the zones carry their own",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 17,
+       "name": "To Offsets",
+       "nick": "To Off",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Same for the end of each span, matching Axis To item for item (default 0)",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 18,
+       "name": "Zones",
+       "nick": "",
+       "ghType": "Object",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Optional. Zones from Bowl Zone in place of Axis From / Axis To and the offsets given here - one bank per zone, over the zone's spans and offsets on tier 1 (or on the branch whose zone holds it)",
+       "flow": true,
+       "type": "Zone"
+      },
+      {
+       "index": 19,
+       "name": "Custom Bank Sections",
+       "nick": "Cust SSD",
+       "ghType": "Object",
+       "access": "tree",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Each bank's own section, one branch per zone in the order the zones arrive - one branch = every zone. Wire from Table Section when the bank's rows are given row by row. Given, the bank is built with those rows as they are. Its front stands where the section says it starts from the start line (Table Section with a start line) - otherwise its back stands on the first fixed row that is left, Setback in front of it. Rows, Row Depths, Fixed Riser and Riser Group Rows are not used for it. An empty branch = worked out as without it",
+       "flow": true,
+       "type": "Cust SSD"
+      },
+      {
+       "index": 20,
+       "name": "Focal Curve",
+       "nick": "Focal C",
+       "ghType": "Curve",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "The Focal Curve of the Field this bank is for - its sightlines aim at it, and the bank is checked to stay off that field. Wire it when the bank serves another event than the fixed stand, such as basketball in a hockey arena, or stands at a corner. Empty = the same focal point as the fixed stand, and no field check",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 21,
+       "name": "Stand Body",
+       "nick": "SBD",
+       "ghType": "Object",
+       "access": "item",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "The stand solids that go with Seat Result - from Assemble Bowl or Stand 3D. Given, the banks' solids are added and it comes out with them for Stand 3D Plus",
+       "flow": true,
+       "type": "SBD"
+      },
+      {
+       "index": 22,
+       "name": "Panel Values",
+       "nick": "Panel",
+       "ghType": "Object",
+       "access": "item",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Every value from Input Panel, as one bundle. Anything you wire in yourself wins over it",
+       "flow": false,
+       "type": null
+      }
+     ],
+     "outputs": [
+      {
+       "index": 0,
+       "name": "Seat Result",
+       "nick": "SRD",
+       "ghType": "Object",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "The fixed stand with its front rows swapped, and the banks, as one layout",
+       "flow": true,
+       "type": "SRD"
+      },
+      {
+       "index": 1,
+       "name": "Bank Sections",
+       "nick": "Bank SSD",
+       "ghType": "Object",
+       "access": "tree",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "Each bank's sections, one branch per bank - for Section Analysis",
+       "flow": true,
+       "type": "Bank SSD"
+      },
+      {
+       "index": 2,
+       "name": "Bank Info",
+       "nick": "Info",
+       "ghType": "Text",
+       "access": "tree",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "What each bank worked out - rows, riser, heights and checks",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 3,
+       "name": "Stand Body",
+       "nick": "SBD",
+       "ghType": "Object",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "The stand solids with the banks' added - only when Stand Body is wired in",
+       "flow": true,
+       "type": "SBD"
+      },
+      {
+       "index": 4,
+       "name": "Removed Seat Rects",
+       "nick": "Removed",
+       "ghType": "Curve",
+       "access": "list",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "The fixed seats cut away to make room for the banks, drawn in plan",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 5,
+       "name": "Bank Seat Rects",
+       "nick": "Bank Seats",
+       "ghType": "Curve",
+       "access": "tree",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "The banks' seats, drawn in plan - one branch per bank, like Bank Sections. Empty for a bank folded away (CLOSED)",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 6,
+       "name": "Debug",
+       "nick": "",
+       "ghType": "Text",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "Developer diagnostic output for tracking down bugs. Copy this when reporting a problem",
+       "flow": false,
+       "type": null
+      }
+     ],
+     "before": [
+      "seat",
+      "custom-seat",
+      "clear-seats",
+      "cut",
+      "opening-cut",
+      "bowl-zone",
+      "stand-3d"
+     ],
+     "after": [
+      "vom-3d",
+      "stand-3d-plus",
+      "assemble-bowl",
+      "view-limit"
+     ],
+     "tier": "core",
+     "figure": {
+      "w": 1084,
+      "h": 1577,
+      "callW": 340,
+      "callH": 63,
+      "lead": 88,
+      "imgX": 428,
+      "imgY": 438,
+      "imgW": 228,
+      "imgH": 702,
+      "img": "/assets/img/antlion/components/telescopic-seat.png",
+      "pending": false,
+      "ports": [
+       {
+        "side": "in",
+        "index": 0,
+        "name": "Seat Result",
+        "nick": "SRD",
+        "ghType": "Object",
+        "access": "item",
+        "flow": true,
+        "blurb": "The layout to swap rows in",
+        "callX": 0,
+        "callY": 20,
+        "gripX": 434,
+        "gripY": 459,
+        "d": "M340 51 H354 L422 459 H434"
+       },
+       {
+        "side": "in",
+        "index": 1,
+        "name": "Axis From",
+        "nick": "From",
+        "ghType": "Integer",
+        "access": "list",
+        "flow": false,
+        "blurb": "Start axis number of each bank's span",
+        "callX": 0,
+        "callY": 87,
+        "gripX": 434,
+        "gripY": 489,
+        "d": "M340 118 H354 L422 489 H434"
+       },
+       {
+        "side": "in",
+        "index": 2,
+        "name": "Axis To",
+        "nick": "To",
+        "ghType": "Integer",
+        "access": "list",
+        "flow": false,
+        "blurb": "End axis number of each span, matching Axis From item for item",
+        "callX": 0,
+        "callY": 154,
+        "gripX": 434,
+        "gripY": 519,
+        "d": "M340 185 H354 L422 519 H434"
+       },
+       {
+        "side": "in",
+        "index": 3,
+        "name": "Cut Front Rows",
+        "nick": "Cut F",
+        "ghType": "Integer",
+        "access": "list",
+        "flow": false,
+        "blurb": "How many front rows of the fixed stand are cut away inside each zone, one per zone",
+        "callX": 0,
+        "callY": 221,
+        "gripX": 434,
+        "gripY": 549,
+        "d": "M340 252 H354 L422 549 H434"
+       },
+       {
+        "side": "in",
+        "index": 4,
+        "name": "Rows",
+        "nick": "",
+        "ghType": "Integer",
+        "access": "list",
+        "flow": false,
+        "blurb": "How many rows each bank has when fully open, one per zone",
+        "callX": 0,
+        "callY": 288,
+        "gripX": 434,
+        "gripY": 579,
+        "d": "M340 319 H354 L422 579 H434"
+       },
+       {
+        "side": "in",
+        "index": 5,
+        "name": "Configuration",
+        "nick": "▾ Config",
+        "ghType": "Text",
+        "access": "list",
+        "flow": false,
+        "blurb": "One per zone",
+        "callX": 0,
+        "callY": 355,
+        "gripX": 434,
+        "gripY": 609,
+        "d": "M340 386 H354 L422 609 H434"
+       },
+       {
+        "side": "in",
+        "index": 6,
+        "name": "Row Depths",
+        "nick": "Depth",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "Depth of every row of each bank, one per zone in the order the zones arrive",
+        "callX": 0,
+        "callY": 422,
+        "gripX": 434,
+        "gripY": 639,
+        "d": "M340 453 H354 L422 639 H434"
+       },
+       {
+        "side": "in",
+        "index": 7,
+        "name": "Setback",
+        "nick": "",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "How far in front of the first fixed row that is left each bank's top row stops, one per zone in the order the…",
+        "callX": 0,
+        "callY": 489,
+        "gripX": 434,
+        "gripY": 669,
+        "d": "M340 520 H354 L422 669 H434"
+       },
+       {
+        "side": "in",
+        "index": 8,
+        "name": "Fixed Riser",
+        "nick": "Fix Rise",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "The riser every row of each bank is built with, as the maker makes it, one per zone in the order the zones…",
+        "callX": 0,
+        "callY": 556,
+        "gripX": 434,
+        "gripY": 699,
+        "d": "M340 587 H354 L422 699 H434"
+       },
+       {
+        "side": "in",
+        "index": 9,
+        "name": "Riser Group Rows",
+        "nick": "Group",
+        "ghType": "Integer",
+        "access": "list",
+        "flow": false,
+        "blurb": "Groups each bank's rows from the front in blocks of this many and gives each block one riser height, the one…",
+        "callX": 0,
+        "callY": 623,
+        "gripX": 434,
+        "gripY": 729,
+        "d": "M340 654 H354 L422 729 H434"
+       },
+       {
+        "side": "in",
+        "index": 10,
+        "name": "Seat Widths",
+        "nick": "Seat W",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "Seat width of each bank, one per zone in the order the zones arrive",
+        "callX": 0,
+        "callY": 690,
+        "gripX": 434,
+        "gripY": 759,
+        "d": "M340 721 H354 L422 759 H434"
+       },
+       {
+        "side": "in",
+        "index": 11,
+        "name": "Max Seat Widths",
+        "nick": "Max W",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "Lets each bank's seats widen up to this width so each row fills out between its aisles, one per zone in the…",
+        "callX": 0,
+        "callY": 757,
+        "gripX": 434,
+        "gripY": 789,
+        "d": "M340 788 H354 L422 789 H434"
+       },
+       {
+        "side": "in",
+        "index": 12,
+        "name": "Minimum C-Value",
+        "nick": "Min C",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "The C-value every row of each bank must hold, one per zone in the order the zones arrive",
+        "callX": 0,
+        "callY": 824,
+        "gripX": 434,
+        "gripY": 819,
+        "d": "M340 855 H354 L422 819 H434"
+       },
+       {
+        "side": "in",
+        "index": 13,
+        "name": "Minimum Riser",
+        "nick": "Min Rise",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "Lowest riser each bank may be built with, one per zone in the order the zones arrive",
+        "callX": 0,
+        "callY": 891,
+        "gripX": 434,
+        "gripY": 849,
+        "d": "M340 922 H354 L422 849 H434"
+       },
+       {
+        "side": "in",
+        "index": 14,
+        "name": "Maximum Riser",
+        "nick": "Max Rise",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "Tallest riser each bank may be built with, one per zone in the order the zones arrive",
+        "callX": 0,
+        "callY": 958,
+        "gripX": 434,
+        "gripY": 879,
+        "d": "M340 989 H354 L422 879 H434"
+       },
+       {
+        "side": "in",
+        "index": 15,
+        "name": "Riser Step",
+        "nick": "Rise Stp",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "Each bank's riser rounds up to a whole multiple of this, one per zone in the order the zones arrive",
+        "callX": 0,
+        "callY": 1025,
+        "gripX": 434,
+        "gripY": 909,
+        "d": "M340 1056 H354 L422 909 H434"
+       },
+       {
+        "side": "in",
+        "index": 16,
+        "name": "From Offsets",
+        "nick": "From Off",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "Move the start of each span off its axis, matching Axis From item for item",
+        "callX": 0,
+        "callY": 1092,
+        "gripX": 434,
+        "gripY": 939,
+        "d": "M340 1123 H354 L422 939 H434"
+       },
+       {
+        "side": "in",
+        "index": 17,
+        "name": "To Offsets",
+        "nick": "To Off",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "Same for the end of each span, matching Axis To item for item",
+        "callX": 0,
+        "callY": 1159,
+        "gripX": 434,
+        "gripY": 969,
+        "d": "M340 1190 H354 L422 969 H434"
+       },
+       {
+        "side": "in",
+        "index": 18,
+        "name": "Zones",
+        "nick": "",
+        "ghType": "Object",
+        "access": "list",
+        "flow": true,
+        "blurb": "Optional",
+        "callX": 0,
+        "callY": 1226,
+        "gripX": 434,
+        "gripY": 999,
+        "d": "M340 1257 H354 L422 999 H434"
+       },
+       {
+        "side": "in",
+        "index": 19,
+        "name": "Custom Bank Sections",
+        "nick": "Cust SSD",
+        "ghType": "Object",
+        "access": "tree",
+        "flow": true,
+        "blurb": "Each bank's own section, one branch per zone in the order the zones arrive",
+        "callX": 0,
+        "callY": 1293,
+        "gripX": 434,
+        "gripY": 1029,
+        "d": "M340 1324 H354 L422 1029 H434"
+       },
+       {
+        "side": "in",
+        "index": 20,
+        "name": "Focal Curve",
+        "nick": "Focal C",
+        "ghType": "Curve",
+        "access": "list",
+        "flow": false,
+        "blurb": "The Focal Curve of the Field this bank is for",
+        "callX": 0,
+        "callY": 1360,
+        "gripX": 434,
+        "gripY": 1059,
+        "d": "M340 1391 H354 L422 1059 H434"
+       },
+       {
+        "side": "in",
+        "index": 21,
+        "name": "Stand Body",
+        "nick": "SBD",
+        "ghType": "Object",
+        "access": "item",
+        "flow": true,
+        "blurb": "The stand solids that go with Seat Result",
+        "callX": 0,
+        "callY": 1427,
+        "gripX": 434,
+        "gripY": 1089,
+        "d": "M340 1458 H354 L422 1089 H434"
+       },
+       {
+        "side": "in",
+        "index": 22,
+        "name": "Panel Values",
+        "nick": "Panel",
+        "ghType": "Object",
+        "access": "item",
+        "flow": false,
+        "blurb": "Every value from Input Panel, as one bundle",
+        "callX": 0,
+        "callY": 1494,
+        "gripX": 434,
+        "gripY": 1119,
+        "d": "M340 1525 H354 L422 1119 H434"
+       },
+       {
+        "side": "out",
+        "index": 0,
+        "name": "Seat Result",
+        "nick": "SRD",
+        "ghType": "Object",
+        "access": "item",
+        "flow": true,
+        "blurb": "The fixed stand with its front rows swapped, and the banks, as one layout",
+        "callX": 744,
+        "callY": 460,
+        "gripX": 650,
+        "gripY": 492,
+        "d": "M744 491 H730 L662 492 H650"
+       },
+       {
+        "side": "out",
+        "index": 1,
+        "name": "Bank Sections",
+        "nick": "Bank SSD",
+        "ghType": "Object",
+        "access": "tree",
+        "flow": true,
+        "blurb": "Each bank's sections, one branch per bank",
+        "callX": 744,
+        "callY": 560,
+        "gripX": 650,
+        "gripY": 591,
+        "d": "M744 591 H650"
+       },
+       {
+        "side": "out",
+        "index": 2,
+        "name": "Bank Info",
+        "nick": "Info",
+        "ghType": "Text",
+        "access": "tree",
+        "flow": false,
+        "blurb": "What each bank worked out",
+        "callX": 744,
+        "callY": 658,
+        "gripX": 650,
+        "gripY": 690,
+        "d": "M744 689 H730 L662 690 H650"
+       },
+       {
+        "side": "out",
+        "index": 3,
+        "name": "Stand Body",
+        "nick": "SBD",
+        "ghType": "Object",
+        "access": "item",
+        "flow": true,
+        "blurb": "The stand solids with the banks' added",
+        "callX": 744,
+        "callY": 756,
+        "gripX": 650,
+        "gripY": 788,
+        "d": "M744 787 H730 L662 788 H650"
+       },
+       {
+        "side": "out",
+        "index": 4,
+        "name": "Removed Seat Rects",
+        "nick": "Removed",
+        "ghType": "Curve",
+        "access": "list",
+        "flow": false,
+        "blurb": "The fixed seats cut away to make room for the banks, drawn in plan",
+        "callX": 744,
+        "callY": 854,
+        "gripX": 650,
+        "gripY": 886,
+        "d": "M744 885 H730 L662 886 H650"
+       },
+       {
+        "side": "out",
+        "index": 5,
+        "name": "Bank Seat Rects",
+        "nick": "Bank Seats",
+        "ghType": "Curve",
+        "access": "tree",
+        "flow": false,
+        "blurb": "The banks' seats, drawn in plan",
+        "callX": 744,
+        "callY": 954,
+        "gripX": 650,
+        "gripY": 986,
+        "d": "M744 985 H730 L662 986 H650"
+       },
+       {
+        "side": "out",
+        "index": 6,
+        "name": "Debug",
+        "nick": "",
+        "ghType": "Text",
+        "access": "item",
+        "flow": false,
+        "blurb": "Developer diagnostic output for tracking down bugs",
+        "callX": 744,
+        "callY": 1052,
+        "gripX": 650,
+        "gripY": 1084,
+        "d": "M744 1083 H730 L662 1084 H650"
+       }
+      ]
+     },
+     "indexHead": "Swaps the front rows of the fixed stand for a telescopic bank over an axis span, after Seat - like...",
+     "indexMore": "Cut. Inside each span (Axis From / Axis To, or a zone from Bowl Zone), the front rows of the tier the zone stands on are cut away - tier 1, or in a bowl built from Section Variant zones the branch whose zone holds it. A bank is laid out in their place, its back on the first row that is left and its top row at the height of the last row cut - or lower, where that height would block the view of the first fixed row behind it. Its rows, risers and sightlines are worked out and checked the same way as Telescopic Section, its seats are laid out the same way as Seat, and both come out as one layout. Wire the result into Cut, Opening Cut or Stand 3D Plus."
+    },
+    {
      "id": "stand-3d",
      "name": "Stand 3D",
      "compId": "STAND-001",
@@ -12334,7 +13740,7 @@
      ],
      "group": "bowl-section-4",
      "page": "04-body3d",
-     "checked": "2026-11-22",
+     "checked": "2026-12-07",
      "summary": "Sweeps the closed section profile around the axis planes into the solid tier bodies. This is the raw stand — cuts and openings are applied later by Stand 3D Plus.",
      "inputs": [
       {
@@ -12491,12 +13897,14 @@
       "table-section",
       "telescopic-section",
       "combine-sections",
+      "tier-fronts",
       "stand-2d",
       "vomitory",
       "axis",
       "custom-axis"
      ],
      "after": [
+      "telescopic-seat",
       "stand-3d-plus",
       "assemble-bowl"
      ],
@@ -12694,7 +14102,7 @@
      ],
      "group": "bowl-section-4",
      "page": "04-body3d",
-     "checked": "2026-11-22",
+     "checked": "2026-12-07",
      "summary": "Builds the vomitories as solids — the side and end walls, the portal opening punched through, and the stair or ramp down to the concourse.",
      "inputs": [
       {
@@ -12745,7 +14153,7 @@
        "optional": true,
        "dropdown": false,
        "default": null,
-       "desc": "Clear width of the portal through the end wall - one per tier (default 2700 mm)",
+       "desc": "Clear width of the portal through the end wall - one per tier. Empty = a vomitory you drew opens as wide as the far edge you drew; an automatic one opens 2700 mm",
        "flow": false,
        "type": null
       },
@@ -12872,8 +14280,10 @@
      "before": [
       "seat",
       "custom-seat",
+      "clear-seats",
       "cut",
-      "opening-cut"
+      "opening-cut",
+      "telescopic-seat"
      ],
      "after": [
       "stand-3d-plus",
@@ -13104,7 +14514,7 @@
      ],
      "group": "bowl-section-4",
      "page": "04-body3d",
-     "checked": "2026-11-22",
+     "checked": "2026-12-07",
      "summary": "Builds the 3D bowl: cuts the stand solids with everything the 2D chain decided — shape cuts, entrance openings, vomitories — and lifts the seats and aisle steps to their real tread heights.",
      "inputs": [
       {
@@ -13267,10 +14677,12 @@
       }
      ],
      "before": [
+      "telescopic-seat",
       "stand-3d",
       "assemble-bowl",
       "seat",
       "custom-seat",
+      "clear-seats",
       "cut",
       "opening-cut",
       "vom-3d"
@@ -13491,7 +14903,7 @@
      ],
      "group": "bowl-section-4",
      "page": "04-body3d",
-     "checked": "2026-11-22",
+     "checked": "2026-12-07",
      "summary": "Builds the railings and parapets as solids — the front barrier, the rear parapet, the edges left by a cut, and the walls around entrance openings. In a bowl assembled from several stands, a per-tier list shorter than the assembled tier count is read per stand: three values set tiers 1, 2 and 3 of every stand. Give one per assembled tier to set each on its own.",
      "inputs": [
       {
@@ -14065,7 +15477,7 @@
      ],
      "group": "bowl-section-4",
      "page": "04-body3d",
-     "checked": "2026-11-22",
+     "checked": "2026-12-07",
      "summary": "Assembles the final bowl plan before Stand 3D Plus: merges parallel seat layouts (tiers renumbered) with their stand solids - stands built from different sections can go in together - and previews the finished plan. Cut ends are pulled where they are cut - Cut, Opening Cut and Seat each carry their own offset.",
      "inputs": [
       {
@@ -14189,9 +15601,11 @@
       }
      ],
      "before": [
+      "telescopic-seat",
       "stand-3d",
       "seat",
       "custom-seat",
+      "clear-seats",
       "cut",
       "opening-cut",
       "vom-3d"
@@ -14364,7 +15778,7 @@
      ],
      "group": "bowl-section-4",
      "page": "04-body3d",
-     "checked": "2026-11-22",
+     "checked": "2026-12-07",
      "summary": "Puts a chair and a seated spectator target on every seat of the built bowl. Wire the Stand 3D Plus BRD output. The ports carry one merged preview mesh per tier so twenty thousand seats stay light; bake the component itself (right-click, Bake) to plant real block instances - one definition, one instance per seat - so the document stays light too. The spectator is a flat target whose eye mark sits exactly on the eye point the C-value analysis measures from.",
      "inputs": [
       {
@@ -14851,7 +16265,7 @@
      ],
      "group": "util",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "Pick an Antlion component and set every value it takes, with sensible defaults shown. For when you are not sure what to wire in.",
      "inputs": [],
      "outputs": [
@@ -14914,7 +16328,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "Checks the sightline over the row in front, row by row, and reports the C-value. Draws the sightlines and dimensions so you can see where the view fails.",
      "inputs": [
       {
@@ -15227,6 +16641,7 @@
       "table-section",
       "telescopic-section",
       "combine-sections",
+      "tier-fronts",
       "stand-2d",
       "vomitory"
      ],
@@ -15604,7 +17019,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "Paints every seat with its own C-value, measured in 3D from that seat's eye to its own focus. Wire the Stand 3D Plus BRD output. A railing or vomitory wall in front of a seat counts as the obstruction too; add Rail 3D RLD for the railings' exact built tops.",
      "inputs": [
       {
@@ -15668,7 +17083,7 @@
        "optional": false,
        "dropdown": true,
        "default": "THROUGH_CORNER",
-       "desc": "Which point on the pitch each seat is measured against. THROUGH_CORNER walks the boundary to the first point the row in front hides, so corners come out right on a closed bowl. PERPENDICULAR takes the point straight ahead of the seat, at the focal line's real height - use it on open stands and on a focal line that rises and falls, like a ballpark's infield to outfield (default THROUGH_CORNER)",
+       "desc": "Which point on the pitch each seat is measured against. Through corner walks the boundary to the first point the row in front hides, so corners come out right on a closed bowl. Perpendicular takes the point straight ahead of the seat, at the focal line's real height - use it on open stands and on a focal line that rises and falls, like a ballpark's infield to outfield (default Through corner)",
        "flow": false,
        "type": null
       },
@@ -16290,7 +17705,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "Paints each tread band with the C-value of one representative section taken between two axes. One value per axis gap, so it is light enough to leave on while you tune the section. C-value Seat measures every seat instead - the two differ most on curves, where one section cannot stand for the whole band.",
      "inputs": [
       {
@@ -16354,7 +17769,7 @@
        "optional": false,
        "dropdown": true,
        "default": "THROUGH_CORNER",
-       "desc": "Which point on the pitch each band is measured against. THROUGH_CORNER walks the boundary to the first point the row in front hides, so corners come out right on a closed bowl. PERPENDICULAR takes the point straight ahead of the band's section, at the focal line's real height - use it on open stands and on a focal line that rises and falls, like a ballpark's infield to outfield (default THROUGH_CORNER)",
+       "desc": "Which point on the pitch each band is measured against. Through corner walks the boundary to the first point the row in front hides, so corners come out right on a closed bowl. Perpendicular takes the point straight ahead of the band's section, at the focal line's real height - use it on open stands and on a focal line that rises and falls, like a ballpark's infield to outfield (default Through corner)",
        "flow": false,
        "type": null
       },
@@ -17033,7 +18448,7 @@
      ],
      "group": "util",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "Builds an explicit color legend for the C-value maps. Set the first number, the last number and the band size - the bands become <min, min to min+step, ... , >=max, each with its own color. Leave colors unwired for the built-in ramp, or supply your own (interpolated when fewer than the band count). Wire scheme into C-value Seat or C-value Tread; the map is then colored by these bands and C-value Map prints this legend on every sheet. Detail Mode on lists the two view-cut states (a seat row or a railing hiding the focal point, C<0) in their own colors; off folds them into the lowest band. It also carries the not-graded states - OPEN, FRONT, EMPTY and NA - as a fixed gray series, so every gray patch on the map is named on the sheet; the report output explains why each state appears and how to clear it. The component itself shows the legend on the canvas.",
      "inputs": [
       {
@@ -17324,7 +18739,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "Lays every axis section out on its own sheet so you can flip through them. One scale for the whole set, chosen so the largest section fits, and every section sits at the same place on its sheet.",
      "inputs": [
       {
@@ -17414,7 +18829,7 @@
        "optional": false,
        "dropdown": true,
        "default": "C_ONLY",
-       "desc": "C_ONLY, C_AND_TR adds tread and riser, NONE draws none (default C_ONLY)",
+       "desc": "C only labels the C-value, C and TR adds tread and riser, None draws none (default C only)",
        "flow": false,
        "type": null
       },
@@ -17707,7 +19122,7 @@
         "ghType": "Text",
         "access": "item",
         "flow": false,
-        "blurb": "C_ONLY, C_AND_TR adds tread and riser, NONE draws none",
+        "blurb": "C only labels the C-value, C and TR adds tread and riser, None draws none",
         "callX": 0,
         "callY": 632,
         "gripX": 434,
@@ -17923,7 +19338,7 @@
      ],
      "group": "util",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "Holds the sheet layout settings in one place - the paper size, how many sheets per row, the scale rounding, margins and the text style. Wire the SHD output into C-value Section Check, C-value Map and Seat Map so every sheet component lays out the same way from a single setup. Leave SHD unwired and each of them uses the defaults this component starts with. Where the sheets start is not part of it - each sheet component keeps its own Origin, so their sheets do not land on top of each other.",
      "inputs": [
       {
@@ -18159,7 +19574,7 @@
      ],
      "group": "util",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "A stack of sliders in one component — each row Dk drives output Rk. Zoom in to see the small + and - buttons: the ones beside the sliders add or remove rows, the ones on the right add or remove outputs. Double-click a row label to set the range all rows share, or double-click a value to type it. Saves wiring a dozen separate sliders into per-tier inputs.",
      "inputs": [],
      "outputs": [
@@ -18222,7 +19637,7 @@
      ],
      "group": "util",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "A stack of toggles in one component — each row Dk drives output Rk. Click a row to flip it. Zoom in to see the small + and - buttons: the ones beside the toggles add or remove rows, the ones on the right add or remove outputs. Saves wiring a dozen separate toggles into per-tier inputs.",
      "inputs": [],
      "outputs": [
@@ -18285,7 +19700,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "Lays the C-value map out flat - one sheet per tier, named TIER 1, TIER 2 and so on, with the seat layout drawing, the colored map and the tier's minimum, average and pass rate written top-left. In a bowl merged from several stands, tiers with the same tier label share one sheet named after it - by default that is the same tier number in each stand, or give Table Section tier_label values such as LOW. Wire the CMD output of C-value Seat for a seat map, or of C-value Tread for a tread map - one at a time.",
      "inputs": [
       {
@@ -18661,7 +20076,7 @@
      ],
      "group": "util",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "Holds the wire shut. Whatever changes upstream, nothing downstream recomputes until you press PASS - then the data at D goes through R once and stays there. Put it between the 2D bowl chain and the heavy 3D build or analysis components: edit the bowl lag-free, press to update. The Gate Switch component opens and closes every gate on the canvas at once. Reopening a file behaves like the moment it was saved: a gate that was holding data picks it up again on load (one full compute, like opening any normal file), and a gate that was empty stays shut.",
      "inputs": [
       {
@@ -18753,7 +20168,7 @@
      ],
      "group": "util",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "One switch for every Data Gate on the canvas - no wires needed. LIVE holds every gate open, so data flows as if PASS were held down and the whole chain stays current. HOLD closes them all again; each gate keeps the last data that went through. Keep a single switch per document.",
      "inputs": [],
      "outputs": [],
@@ -18786,7 +20201,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "Groups the seats into zones - the pieces left when the aisles, vomitories and cuts are taken out of the tier - and gives every seat a readable address like \"T1 05 S 25\": prefix and tier number, zone number counted around the bowl in the axis direction, then the seat number running from the lowest tread up. In a bowl merged from several stands, tiers with the same tier label - by default the same tier number in each stand - count as one tier: one number, one run of zones around the bowl, one sheet. Wheelchair units belong to their zone too, numbered \"W 1\", \"W 2\". Outputs the SMD bundle for Seat View and Seat 3D, a zone map laid out one sheet per tier, and flat tables ready for a spreadsheet. Wire the BRD output of Stand 3D Plus; wire SHD from Sheet Setup to place the sheets",
      "inputs": [
       {
@@ -19276,7 +20691,7 @@
      ],
      "group": "util",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "Register your Antlion license key. Enter the key once — every definition on this computer is unlocked.",
      "inputs": [
       {
@@ -19424,7 +20839,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "Looks through a spectator's eyes. Wire the Seat Map SMD and pick a seat by tier, zone and seat number - or type its address like \"T1 05 S 25\" - press apply, and the perspective viewport jumps to that seat's analysis eye point looking at its own focal point - the same eye and focus the C-value map measures. Turn live on and the yaw and pitch sliders let you look around from the fixed eye point, so you can judge a vomitory rail or a cut-edge railing exactly as the seated spectator would see it.",
      "inputs": [
       {
@@ -19882,7 +21297,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "Tags every axis with its number — a guide line running out from each axis point into a circle holding the axis name (A0, A1, ...). The numbers are the same ones Cut and Opening Cut expect in Axis From / Opening From, so you can read them here and leave those heavy previews off.",
      "inputs": [
       {
@@ -20203,7 +21618,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-11-29",
+     "checked": "2026-12-12",
      "summary": "Draws the optimum and maximum viewing distance circles for a sport and counts how many seats fall outside. Reference only — it never removes a seat; wire Limit Curves into Cut if you want it enforced.",
      "inputs": [
       {
@@ -20395,8 +21810,10 @@
       "field",
       "seat",
       "custom-seat",
+      "clear-seats",
       "cut",
       "opening-cut",
+      "telescopic-seat",
       "vom-3d",
       "assemble-bowl"
      ],
@@ -21885,6 +23302,7 @@
      ],
      "consumers": [
       "telescopic-section",
+      "tier-fronts",
       "stand-2d",
       "vomitory",
       "seat",
@@ -21907,6 +23325,7 @@
       "table-section",
       "telescopic-section",
       "combine-sections",
+      "tier-fronts",
       "stand-2d",
       "vomitory"
      ],
@@ -21914,6 +23333,7 @@
       "section-plus",
       "section-variant",
       "combine-sections",
+      "tier-fronts",
       "stand-2d",
       "vomitory",
       "seat",
@@ -21961,7 +23381,8 @@
       "telescopic-section",
       "seat",
       "custom-seat",
-      "cut"
+      "cut",
+      "telescopic-seat"
      ]
     },
     "Book": {
@@ -22037,14 +23458,18 @@
      "producers": [
       "seat",
       "custom-seat",
+      "clear-seats",
       "cut",
       "opening-cut",
+      "telescopic-seat",
       "vom-3d",
       "assemble-bowl"
      ],
      "consumers": [
+      "clear-seats",
       "cut",
       "opening-cut",
+      "telescopic-seat",
       "vom-3d",
       "stand-3d-plus",
       "assemble-bowl",
@@ -22061,6 +23486,16 @@
      ],
      "consumers": []
     },
+    "Bank SSD": {
+     "key": "Bank SSD",
+     "labels": [
+      "Bank Sections"
+     ],
+     "producers": [
+      "telescopic-seat"
+     ],
+     "consumers": []
+    },
     "SBD": {
      "key": "SBD",
      "labels": [
@@ -22068,13 +23503,29 @@
       "Stand Bodies"
      ],
      "producers": [
+      "telescopic-seat",
       "stand-3d",
       "assemble-bowl"
      ],
      "consumers": [
+      "telescopic-seat",
       "stand-3d-plus",
       "assemble-bowl"
      ]
+    },
+    "Cust SSD": {
+     "key": "Cust SSD",
+     "labels": [
+      "Custom Bank Sections"
+     ],
+     "producers": [],
+     "consumers": [
+      "telescopic-seat"
+     ],
+     "unproduced": {
+      "source": "antlion",
+      "note": "The bank's own rows, wired from Table Section when they are given row by row. Leave it unwired and Telescopic Seat works the bank out."
+     }
     },
     "BRD": {
      "key": "BRD",
@@ -22404,6 +23855,7 @@
       "span": 1,
       "types": [
        "Axis",
+       "SBD",
        "SRD",
        "SSD"
       ]
@@ -22425,6 +23877,7 @@
       "kind": "back",
       "span": -1,
       "types": [
+       "SBD",
        "SRD"
       ]
      },
@@ -22482,7 +23935,7 @@
        "y": 114,
        "w": 220,
        "h": 74,
-       "count": 7,
+       "count": 8,
        "step": 2
       },
       {
@@ -22493,7 +23946,7 @@
        "y": 10,
        "w": 220,
        "h": 74,
-       "count": 7,
+       "count": 9,
        "step": 3
       },
       {
@@ -22582,14 +24035,14 @@
        "kind": "main",
        "from": "bowl-section-3",
        "to": "bowl-section-4",
-       "types": "Axis, SRD, SSD"
+       "types": "Axis, SBD, SRD, SSD"
       },
       {
        "d": "M655 84 V104 H460 V84",
        "kind": "back",
        "from": "bowl-section-4",
        "to": "bowl-section-3",
-       "types": "SRD"
+       "types": "SBD, SRD"
       },
       {
        "d": "M814 47 C853 47 847 47 886 47",
@@ -22622,6 +24075,7 @@
     },
     "external": {
      "Main": "Stand Sections from the Auto Section or Section Plus of the main section, or items picked from them with List Item.",
+     "Cust SSD": "The bank's own rows, wired from Table Section when they are given row by row. Leave it unwired and Telescopic Seat works the bank out.",
      "Dim Styl": "A Rhino dimension style, wired from a Rhino object parameter. Leave it unwired for the default style.",
      "D": "Data Gate holds a wire shut, so this input takes whatever the component upstream of it makes.",
      "Results": "Table Out takes any mix of result objects - section, analysis, seat map or C-value map. Anything with no table form is skipped."
@@ -22669,6 +24123,7 @@
        "table-section",
        "telescopic-section",
        "combine-sections",
+       "tier-fronts",
        "stand-2d",
        "vomitory"
       ]
@@ -22747,8 +24202,10 @@
       "producers": [
        "seat",
        "custom-seat",
+       "clear-seats",
        "cut",
        "opening-cut",
+       "telescopic-seat",
        "vom-3d",
        "assemble-bowl"
       ]
@@ -22761,15 +24218,30 @@
        "bowl-zone"
       ]
      },
+     "Bank SSD": {
+      "labels": [
+       "Bank Sections"
+      ],
+      "producers": [
+       "telescopic-seat"
+      ]
+     },
      "SBD": {
       "labels": [
        "Stand Body",
        "Stand Bodies"
       ],
       "producers": [
+       "telescopic-seat",
        "stand-3d",
        "assemble-bowl"
       ]
+     },
+     "Cust SSD": {
+      "labels": [
+       "Custom Bank Sections"
+      ],
+      "producers": []
      },
      "BRD": {
       "labels": [
@@ -23243,6 +24715,36 @@
       ]
      },
      {
+      "id": "tier-fronts",
+      "name": "Tier Fronts",
+      "cid": "SECTION-007",
+      "group": "bowl-section-2",
+      "tier": "core",
+      "summary": "Gives a tier its own front line in plan.",
+      "in": [
+       {
+        "n": "Stand Sections",
+        "t": "SSD",
+        "a": "list",
+        "opt": false
+       },
+       {
+        "n": "Axis",
+        "t": "Axis",
+        "a": "item",
+        "opt": false
+       }
+      ],
+      "out": [
+       {
+        "n": "Stand Sections",
+        "t": "SSD",
+        "a": "list",
+        "opt": false
+       }
+      ]
+     },
+     {
       "id": "stand-2d",
       "name": "Stand 2D",
       "cid": "STAND2D-002",
@@ -23471,6 +24973,30 @@
       ]
      },
      {
+      "id": "clear-seats",
+      "name": "Clear Seats",
+      "cid": "SEAT-003",
+      "group": "bowl-section-3",
+      "tier": "core",
+      "summary": "Leaves the seats inside closed curves empty, after Seat.",
+      "in": [
+       {
+        "n": "Seat Result",
+        "t": "SRD",
+        "a": "item",
+        "opt": false
+       }
+      ],
+      "out": [
+       {
+        "n": "Seat Result",
+        "t": "SRD",
+        "a": "item",
+        "opt": false
+       }
+      ]
+     },
+     {
       "id": "cut",
       "name": "Cut",
       "cid": "CUT-001",
@@ -23519,6 +25045,60 @@
        {
         "n": "Seat Result",
         "t": "SRD",
+        "a": "item",
+        "opt": false
+       }
+      ]
+     },
+     {
+      "id": "telescopic-seat",
+      "name": "Telescopic Seat",
+      "cid": "",
+      "group": "bowl-section-3",
+      "tier": "core",
+      "summary": "Swaps the front rows of the fixed stand for a telescopic bank over an axis span, after Seat - like Cut.",
+      "in": [
+       {
+        "n": "Seat Result",
+        "t": "SRD",
+        "a": "item",
+        "opt": false
+       },
+       {
+        "n": "Zones",
+        "t": "Zone",
+        "a": "list",
+        "opt": true
+       },
+       {
+        "n": "Custom Bank Sections",
+        "t": "Cust SSD",
+        "a": "tree",
+        "opt": true
+       },
+       {
+        "n": "Stand Body",
+        "t": "SBD",
+        "a": "item",
+        "opt": true
+       }
+      ],
+      "out": [
+       {
+        "n": "Seat Result",
+        "t": "SRD",
+        "a": "item",
+        "opt": false
+       },
+       {
+        "n": "Bank Sections",
+        "t": "Bank SSD",
+        "a": "tree",
+        "opt": false
+       },
+       {
+        "n": "Stand Body",
+        "t": "SBD",
         "a": "item",
         "opt": false
        }
@@ -26717,13 +28297,13 @@
       "section-plus",
       "table-section"
      ],
-     "w": 1504,
+     "w": 1604,
      "h": 704,
      "nodeW": 44,
      "nodeH": 44,
      "r": 22,
      "iconRx": 11,
-     "cols": 15,
+     "cols": 16,
      "rows": 7,
      "nodes": [
       {
@@ -27205,6 +28785,44 @@
        "ly1": 190
       },
       {
+       "key": "tier-fronts",
+       "id": "tier-fronts",
+       "kind": "main",
+       "label": "Tier Fronts",
+       "col": 6,
+       "row": 1,
+       "members": "Tier Fronts",
+       "tier": "core",
+       "summary": "Gives a tier its own front line in plan.",
+       "x": 614,
+       "y": 114,
+       "icon": "/assets/img/antlion/icons/tier-fronts.svg",
+       "table": false,
+       "cx": 652,
+       "bx": 630,
+       "by": 114,
+       "cy": 136,
+       "iw": 26,
+       "ih": 26,
+       "ix": 639,
+       "iy": 123,
+       "lines": [
+        {
+         "t": "Tier",
+         "y": 174
+        },
+        {
+         "t": "Fronts",
+         "y": 186
+        }
+       ],
+       "lw": 36,
+       "lx0": 630,
+       "lx1": 673,
+       "ly0": 163,
+       "ly1": 190
+      },
+      {
        "key": "view-axis",
        "id": "view-axis",
        "kind": "guide",
@@ -27285,22 +28903,22 @@
        "id": "stand-2d",
        "kind": "main",
        "label": "Stand 2D",
-       "col": 5,
+       "col": 6,
        "row": 2,
        "members": "Stand 2D",
        "tier": "core",
        "summary": "Sweeps each tier section around the axis planes and flattens it into tread rings in plan.",
-       "x": 514,
+       "x": 614,
        "y": 214,
        "icon": "/assets/img/antlion/icons/stand-2d.svg",
        "table": false,
-       "cx": 552,
-       "bx": 530,
+       "cx": 652,
+       "bx": 630,
        "by": 214,
        "cy": 236,
        "iw": 26,
        "ih": 26,
-       "ix": 539,
+       "ix": 639,
        "iy": 223,
        "lines": [
         {
@@ -27313,8 +28931,8 @@
         }
        ],
        "lw": 30,
-       "lx0": 533,
-       "lx1": 570,
+       "lx0": 633,
+       "lx1": 670,
        "ly0": 263,
        "ly1": 290
       },
@@ -27323,22 +28941,22 @@
        "id": "vomitory",
        "kind": "main",
        "label": "Vomitory",
-       "col": 6,
+       "col": 7,
        "row": 2,
        "members": "Vomitory",
        "tier": "core",
        "summary": "Places the vomitories — the tunnels spectators enter the bowl through — in the tread rings, and sets how each one gets down to the concourse: flat...",
-       "x": 614,
+       "x": 714,
        "y": 214,
        "icon": "/assets/img/antlion/icons/vomitory.svg",
        "table": false,
-       "cx": 652,
-       "bx": 630,
+       "cx": 752,
+       "bx": 730,
        "by": 214,
        "cy": 236,
        "iw": 26,
        "ih": 26,
-       "ix": 639,
+       "ix": 739,
        "iy": 223,
        "lines": [
         {
@@ -27347,8 +28965,8 @@
         }
        ],
        "lw": 48,
-       "lx0": 624,
-       "lx1": 679,
+       "lx0": 724,
+       "lx1": 779,
        "ly0": 263,
        "ly1": 278
       },
@@ -27357,22 +28975,22 @@
        "id": "seat",
        "kind": "main",
        "label": "Seat",
-       "col": 7,
+       "col": 8,
        "row": 2,
        "members": "Seat",
        "tier": "core",
        "summary": "Fills the tread rings with seats, breaking each row at the vomitories and aisles, and flags rows that break the egress limits.",
-       "x": 714,
+       "x": 814,
        "y": 214,
        "icon": "/assets/img/antlion/icons/seat.svg",
        "table": false,
-       "cx": 752,
-       "bx": 730,
+       "cx": 852,
+       "bx": 830,
        "by": 214,
        "cy": 236,
        "iw": 26,
        "ih": 26,
-       "ix": 739,
+       "ix": 839,
        "iy": 223,
        "lines": [
         {
@@ -27381,8 +28999,8 @@
         }
        ],
        "lw": 24,
-       "lx0": 736,
-       "lx1": 767,
+       "lx0": 836,
+       "lx1": 867,
        "ly0": 263,
        "ly1": 278
       },
@@ -27391,22 +29009,22 @@
        "id": "custom-seat",
        "kind": "pick",
        "label": "Custom Seat",
-       "col": 7,
+       "col": 8,
        "row": 4,
        "members": "Custom Seat",
        "tier": "core",
        "summary": "Same seat placement as Seat, but the vomitories, aisles and even the seats come from curves you draw instead of being generated.",
-       "x": 714,
+       "x": 814,
        "y": 414,
        "icon": "/assets/img/antlion/icons/custom-seat.svg",
        "table": false,
-       "cx": 752,
-       "bx": 730,
+       "cx": 852,
+       "bx": 830,
        "by": 414,
        "cy": 436,
        "iw": 26,
        "ih": 26,
-       "ix": 739,
+       "ix": 839,
        "iy": 423,
        "lines": [
         {
@@ -27419,32 +29037,70 @@
         }
        ],
        "lw": 36,
-       "lx0": 730,
-       "lx1": 773,
+       "lx0": 830,
+       "lx1": 873,
        "ly0": 463,
        "ly1": 490
+      },
+      {
+       "key": "clear-seats",
+       "id": "clear-seats",
+       "kind": "main",
+       "label": "Clear Seats",
+       "col": 9,
+       "row": 3,
+       "members": "Clear Seats",
+       "tier": "core",
+       "summary": "Leaves the seats inside closed curves empty, after Seat.",
+       "x": 914,
+       "y": 314,
+       "icon": "/assets/img/antlion/icons/clear-seats.svg",
+       "table": false,
+       "cx": 952,
+       "bx": 930,
+       "by": 314,
+       "cy": 336,
+       "iw": 26,
+       "ih": 26,
+       "ix": 939,
+       "iy": 323,
+       "lines": [
+        {
+         "t": "Clear",
+         "y": 374
+        },
+        {
+         "t": "Seats",
+         "y": 386
+        }
+       ],
+       "lw": 30,
+       "lx0": 933,
+       "lx1": 970,
+       "ly0": 363,
+       "ly1": 390
       },
       {
        "key": "stand-3d",
        "id": "stand-3d",
        "kind": "main",
        "label": "Stand 3D",
-       "col": 8,
+       "col": 9,
        "row": 1,
        "members": "Stand 3D",
        "tier": "core",
        "summary": "Sweeps the closed section profile around the axis planes into the solid tier bodies.",
-       "x": 814,
+       "x": 914,
        "y": 114,
        "icon": "/assets/img/antlion/icons/stand-3d.svg",
        "table": false,
-       "cx": 852,
-       "bx": 830,
+       "cx": 952,
+       "bx": 930,
        "by": 114,
        "cy": 136,
        "iw": 26,
        "ih": 26,
-       "ix": 839,
+       "ix": 939,
        "iy": 123,
        "lines": [
         {
@@ -27457,8 +29113,8 @@
         }
        ],
        "lw": 30,
-       "lx0": 833,
-       "lx1": 870,
+       "lx0": 933,
+       "lx1": 970,
        "ly0": 163,
        "ly1": 190
       },
@@ -27467,48 +29123,14 @@
        "id": "cut",
        "kind": "main",
        "label": "Cut",
-       "col": 8,
+       "col": 9,
        "row": 2,
        "members": "Cut",
        "tier": "core",
        "summary": "Cuts the bowl to shape — keep or remove a whole span between two axis numbers, or everything on one side of each curve you draw.",
-       "x": 814,
-       "y": 214,
-       "icon": "/assets/img/antlion/icons/cut.svg",
-       "table": false,
-       "cx": 852,
-       "bx": 830,
-       "by": 214,
-       "cy": 236,
-       "iw": 26,
-       "ih": 26,
-       "ix": 839,
-       "iy": 223,
-       "lines": [
-        {
-         "t": "Cut",
-         "y": 274
-        }
-       ],
-       "lw": 18,
-       "lx0": 839,
-       "lx1": 864,
-       "ly0": 263,
-       "ly1": 278
-      },
-      {
-       "key": "opening-cut",
-       "id": "opening-cut",
-       "kind": "main",
-       "label": "Opening Cut",
-       "col": 9,
-       "row": 2,
-       "members": "Opening Cut",
-       "tier": "core",
-       "summary": "Punches local entrance openings through the stand — between two axis numbers, or under a closed curve you draw.",
        "x": 914,
        "y": 214,
-       "icon": "/assets/img/antlion/icons/opening-cut.svg",
+       "icon": "/assets/img/antlion/icons/cut.svg",
        "table": false,
        "cx": 952,
        "bx": 930,
@@ -27517,6 +29139,40 @@
        "iw": 26,
        "ih": 26,
        "ix": 939,
+       "iy": 223,
+       "lines": [
+        {
+         "t": "Cut",
+         "y": 274
+        }
+       ],
+       "lw": 18,
+       "lx0": 939,
+       "lx1": 964,
+       "ly0": 263,
+       "ly1": 278
+      },
+      {
+       "key": "opening-cut",
+       "id": "opening-cut",
+       "kind": "main",
+       "label": "Opening Cut",
+       "col": 10,
+       "row": 2,
+       "members": "Opening Cut",
+       "tier": "core",
+       "summary": "Punches local entrance openings through the stand — between two axis numbers, or under a closed curve you draw.",
+       "x": 1014,
+       "y": 214,
+       "icon": "/assets/img/antlion/icons/opening-cut.svg",
+       "table": false,
+       "cx": 1052,
+       "bx": 1030,
+       "by": 214,
+       "cy": 236,
+       "iw": 26,
+       "ih": 26,
+       "ix": 1039,
        "iy": 223,
        "lines": [
         {
@@ -27529,32 +29185,70 @@
         }
        ],
        "lw": 42,
-       "lx0": 927,
-       "lx1": 976,
+       "lx0": 1027,
+       "lx1": 1076,
        "ly0": 263,
        "ly1": 290
+      },
+      {
+       "key": "telescopic-seat",
+       "id": "telescopic-seat",
+       "kind": "main",
+       "label": "Telescopic Seat",
+       "col": 11,
+       "row": 3,
+       "members": "Telescopic Seat",
+       "tier": "core",
+       "summary": "Swaps the front rows of the fixed stand for a telescopic bank over an axis span, after Seat - like Cut.",
+       "x": 1114,
+       "y": 314,
+       "icon": "/assets/img/antlion/icons/telescopic-seat.svg",
+       "table": false,
+       "cx": 1152,
+       "bx": 1130,
+       "by": 314,
+       "cy": 336,
+       "iw": 26,
+       "ih": 26,
+       "ix": 1139,
+       "iy": 323,
+       "lines": [
+        {
+         "t": "Telescopic",
+         "y": 374
+        },
+        {
+         "t": "Seat",
+         "y": 386
+        }
+       ],
+       "lw": 61,
+       "lx0": 1118,
+       "lx1": 1185,
+       "ly0": 363,
+       "ly1": 390
       },
       {
        "key": "vom-3d",
        "id": "vom-3d",
        "kind": "main",
        "label": "Vom 3D",
-       "col": 10,
+       "col": 11,
        "row": 2,
        "members": "Vom 3D",
        "tier": "core",
        "summary": "Builds the vomitories as solids — the side and end walls, the portal opening punched through, and the stair or ramp down to the concourse.",
-       "x": 1014,
+       "x": 1114,
        "y": 214,
        "icon": "/assets/img/antlion/icons/vom-3d.svg",
        "table": false,
-       "cx": 1052,
-       "bx": 1030,
+       "cx": 1152,
+       "bx": 1130,
        "by": 214,
        "cy": 236,
        "iw": 26,
        "ih": 26,
-       "ix": 1039,
+       "ix": 1139,
        "iy": 223,
        "lines": [
         {
@@ -27567,8 +29261,8 @@
         }
        ],
        "lw": 18,
-       "lx0": 1039,
-       "lx1": 1064,
+       "lx0": 1139,
+       "lx1": 1164,
        "ly0": 263,
        "ly1": 290
       },
@@ -27577,22 +29271,22 @@
        "id": "assemble-bowl",
        "kind": "main",
        "label": "Assemble Bowl",
-       "col": 11,
+       "col": 12,
        "row": 2,
        "members": "Assemble Bowl",
        "tier": "core",
        "summary": "Assembles the final bowl plan before Stand 3D Plus: merges parallel seat layouts (tiers renumbered) with their stand solids - stands built from...",
-       "x": 1114,
+       "x": 1214,
        "y": 214,
        "icon": "/assets/img/antlion/icons/assemble-bowl.svg",
        "table": false,
-       "cx": 1152,
-       "bx": 1130,
+       "cx": 1252,
+       "bx": 1230,
        "by": 214,
        "cy": 236,
        "iw": 26,
        "ih": 26,
-       "ix": 1139,
+       "ix": 1239,
        "iy": 223,
        "lines": [
         {
@@ -27605,8 +29299,8 @@
         }
        ],
        "lw": 48,
-       "lx0": 1124,
-       "lx1": 1179,
+       "lx0": 1224,
+       "lx1": 1279,
        "ly0": 263,
        "ly1": 290
       },
@@ -27615,22 +29309,22 @@
        "id": "view-limit",
        "kind": "guide",
        "label": "View Limit",
-       "col": 11,
+       "col": 12,
        "row": 5,
        "members": "View Limit",
        "tier": "core",
        "summary": "Draws the optimum and maximum viewing distance circles for a sport and counts how many seats fall outside.",
-       "x": 1114,
+       "x": 1214,
        "y": 514,
        "icon": "/assets/img/antlion/icons/view-limit.svg",
        "table": false,
-       "cx": 1152,
-       "bx": 1130,
+       "cx": 1252,
+       "bx": 1230,
        "by": 514,
        "cy": 536,
        "iw": 26,
        "ih": 26,
-       "ix": 1139,
+       "ix": 1239,
        "iy": 523,
        "lines": [
         {
@@ -27643,8 +29337,8 @@
         }
        ],
        "lw": 30,
-       "lx0": 1133,
-       "lx1": 1170,
+       "lx0": 1233,
+       "lx1": 1270,
        "ly0": 563,
        "ly1": 590
       },
@@ -27653,22 +29347,22 @@
        "id": "rail-3d",
        "kind": "main",
        "label": "Rail 3D",
-       "col": 12,
+       "col": 13,
        "row": 1,
        "members": "Rail 3D",
        "tier": "core",
        "summary": "Builds the railings and parapets as solids — the front barrier, the rear parapet, the edges left by a cut, and the walls around entrance openings.",
-       "x": 1214,
+       "x": 1314,
        "y": 114,
        "icon": "/assets/img/antlion/icons/rail-3d.svg",
        "table": false,
-       "cx": 1252,
-       "bx": 1230,
+       "cx": 1352,
+       "bx": 1330,
        "by": 114,
        "cy": 136,
        "iw": 26,
        "ih": 26,
-       "ix": 1239,
+       "ix": 1339,
        "iy": 123,
        "lines": [
         {
@@ -27681,8 +29375,8 @@
         }
        ],
        "lw": 24,
-       "lx0": 1236,
-       "lx1": 1267,
+       "lx0": 1336,
+       "lx1": 1367,
        "ly0": 163,
        "ly1": 190
       },
@@ -27691,22 +29385,22 @@
        "id": "stand-3d-plus",
        "kind": "main",
        "label": "Stand 3D Plus",
-       "col": 12,
+       "col": 13,
        "row": 2,
        "members": "Stand 3D Plus",
        "tier": "core",
        "summary": "Builds the 3D bowl: cuts the stand solids with everything the 2D chain decided — shape cuts, entrance openings, vomitories — and lifts the seats and...",
-       "x": 1214,
+       "x": 1314,
        "y": 214,
        "icon": "/assets/img/antlion/icons/stand-3d-plus.svg",
        "table": false,
-       "cx": 1252,
-       "bx": 1230,
+       "cx": 1352,
+       "bx": 1330,
        "by": 214,
        "cy": 236,
        "iw": 26,
        "ih": 26,
-       "ix": 1239,
+       "ix": 1339,
        "iy": 223,
        "lines": [
         {
@@ -27723,8 +29417,8 @@
         }
        ],
        "lw": 30,
-       "lx0": 1233,
-       "lx1": 1270,
+       "lx0": 1333,
+       "lx1": 1370,
        "ly0": 263,
        "ly1": 302
       },
@@ -27733,22 +29427,22 @@
        "id": "c-value-seat",
        "kind": "main",
        "label": "C-value Seat",
-       "col": 13,
+       "col": 14,
        "row": 1,
        "members": "C-value Seat",
        "tier": "core",
        "summary": "Paints every seat with its own C-value, measured in 3D from that seat's eye to its own focus.",
-       "x": 1314,
+       "x": 1414,
        "y": 114,
        "icon": "/assets/img/antlion/icons/c-value-seat.svg",
        "table": true,
-       "cx": 1352,
-       "bx": 1330,
+       "cx": 1452,
+       "bx": 1430,
        "by": 114,
        "cy": 136,
        "iw": 26,
        "ih": 26,
-       "ix": 1339,
+       "ix": 1439,
        "iy": 123,
        "lines": [
         {
@@ -27761,8 +29455,8 @@
         }
        ],
        "lw": 42,
-       "lx0": 1327,
-       "lx1": 1376,
+       "lx0": 1427,
+       "lx1": 1476,
        "ly0": 163,
        "ly1": 190
       },
@@ -27771,22 +29465,22 @@
        "id": "c-value-tread",
        "kind": "main",
        "label": "C-value Tread",
-       "col": 13,
+       "col": 14,
        "row": 2,
        "members": "C-value Tread",
        "tier": "core",
        "summary": "Paints each tread band with the C-value of one representative section taken between two axes.",
-       "x": 1314,
+       "x": 1414,
        "y": 214,
        "icon": "/assets/img/antlion/icons/c-value-tread.svg",
        "table": true,
-       "cx": 1352,
-       "bx": 1330,
+       "cx": 1452,
+       "bx": 1430,
        "by": 214,
        "cy": 236,
        "iw": 26,
        "ih": 26,
-       "ix": 1339,
+       "ix": 1439,
        "iy": 223,
        "lines": [
         {
@@ -27799,8 +29493,8 @@
         }
        ],
        "lw": 42,
-       "lx0": 1327,
-       "lx1": 1376,
+       "lx0": 1427,
+       "lx1": 1476,
        "ly0": 263,
        "ly1": 290
       },
@@ -27809,22 +29503,22 @@
        "id": "seat-map",
        "kind": "main",
        "label": "Seat Map",
-       "col": 13,
+       "col": 14,
        "row": 4,
        "members": "Seat Map",
        "tier": "core",
        "summary": "Groups the seats into zones - the pieces left when the aisles, vomitories and cuts are taken out of the tier - and gives every seat a readable...",
-       "x": 1314,
+       "x": 1414,
        "y": 414,
        "icon": "/assets/img/antlion/icons/seat-map.svg",
        "table": true,
-       "cx": 1352,
-       "bx": 1330,
+       "cx": 1452,
+       "bx": 1430,
        "by": 414,
        "cy": 436,
        "iw": 26,
        "ih": 26,
-       "ix": 1339,
+       "ix": 1439,
        "iy": 423,
        "lines": [
         {
@@ -27837,8 +29531,8 @@
         }
        ],
        "lw": 24,
-       "lx0": 1336,
-       "lx1": 1367,
+       "lx0": 1436,
+       "lx1": 1467,
        "ly0": 463,
        "ly1": 490
       },
@@ -27847,22 +29541,22 @@
        "id": "c-value-map",
        "kind": "main",
        "label": "C-value Map",
-       "col": 14,
+       "col": 15,
        "row": 1,
        "members": "C-value Map",
        "tier": "core",
        "summary": "Lays the C-value map out flat - one sheet per tier, named TIER 1, TIER 2 and so on, with the seat layout drawing, the colored map and the tier's...",
-       "x": 1414,
+       "x": 1514,
        "y": 114,
        "icon": "/assets/img/antlion/icons/c-value-map.svg",
        "table": false,
-       "cx": 1452,
-       "bx": 1430,
+       "cx": 1552,
+       "bx": 1530,
        "by": 114,
        "cy": 136,
        "iw": 26,
        "ih": 26,
-       "ix": 1439,
+       "ix": 1539,
        "iy": 123,
        "lines": [
         {
@@ -27875,8 +29569,8 @@
         }
        ],
        "lw": 42,
-       "lx0": 1427,
-       "lx1": 1476,
+       "lx0": 1527,
+       "lx1": 1576,
        "ly0": 163,
        "ly1": 190
       },
@@ -27885,22 +29579,22 @@
        "id": "c-value-section-check",
        "kind": "main",
        "label": "C-value Section Check",
-       "col": 14,
+       "col": 15,
        "row": 2,
        "members": "C-value Section Check",
        "tier": "core",
        "summary": "Lays every axis section out on its own sheet so you can flip through them.",
-       "x": 1414,
+       "x": 1514,
        "y": 214,
        "icon": "/assets/img/antlion/icons/c-value-section-check.svg",
        "table": false,
-       "cx": 1452,
-       "bx": 1430,
+       "cx": 1552,
+       "bx": 1530,
        "by": 214,
        "cy": 236,
        "iw": 26,
        "ih": 26,
-       "ix": 1439,
+       "ix": 1539,
        "iy": 223,
        "lines": [
         {
@@ -27917,8 +29611,8 @@
         }
        ],
        "lw": 42,
-       "lx0": 1427,
-       "lx1": 1476,
+       "lx0": 1527,
+       "lx1": 1576,
        "ly0": 263,
        "ly1": 302
       },
@@ -27927,22 +29621,22 @@
        "id": "seat-view",
        "kind": "main",
        "label": "Seat View",
-       "col": 14,
+       "col": 15,
        "row": 4,
        "members": "Seat View",
        "tier": "core",
        "summary": "Looks through a spectator's eyes.",
-       "x": 1414,
+       "x": 1514,
        "y": 414,
        "icon": "/assets/img/antlion/icons/seat-view.svg",
        "table": false,
-       "cx": 1452,
-       "bx": 1430,
+       "cx": 1552,
+       "bx": 1530,
        "by": 414,
        "cy": 436,
        "iw": 26,
        "ih": 26,
-       "ix": 1439,
+       "ix": 1539,
        "iy": 423,
        "lines": [
         {
@@ -27955,8 +29649,8 @@
         }
        ],
        "lw": 24,
-       "lx0": 1436,
-       "lx1": 1467,
+       "lx0": 1536,
+       "lx1": 1567,
        "ly0": 463,
        "ly1": 490
       }
@@ -28035,7 +29729,7 @@
        "title": "Table Section → Section Analysis"
       },
       {
-       "d": "M274 236 H530",
+       "d": "M274 236 H630",
        "a": "axis",
        "b": "stand-2d",
        "real": true,
@@ -28053,7 +29747,7 @@
        "title": "Axis → View Axis"
       },
       {
-       "d": "M374 143 H380 Q386 143 386 149 V223 Q386 229 392 229 H530",
+       "d": "M374 143 H380 Q386 143 386 149 V223 Q386 229 392 229 H630",
        "a": "section-plus",
        "b": "stand-2d",
        "real": true,
@@ -28062,7 +29756,7 @@
        "title": "Section Plus → Stand 2D"
       },
       {
-       "d": "M274 429 H280 Q286 429 286 423 V249 Q286 243 292 243 H530",
+       "d": "M274 429 H280 Q286 429 286 423 V249 Q286 243 292 243 H630",
        "a": "custom-axis",
        "b": "stand-2d",
        "real": true,
@@ -28071,7 +29765,7 @@
        "title": "Custom Axis → Stand 2D"
       },
       {
-       "d": "M74 243 H80 Q86 243 86 249 V523 Q86 529 92 529 H1130",
+       "d": "M74 243 H80 Q86 243 86 249 V523 Q86 529 92 529 H1230",
        "a": "field",
        "b": "view-limit",
        "real": true,
@@ -28080,7 +29774,7 @@
        "title": "Field → View Limit"
       },
       {
-       "d": "M574 236 H630",
+       "d": "M674 236 H730",
        "a": "stand-2d",
        "b": "vomitory",
        "real": true,
@@ -28089,7 +29783,7 @@
        "title": "Stand 2D → Vomitory"
       },
       {
-       "d": "M574 229 H580 Q586 229 586 223 V149 Q586 143 592 143 H830",
+       "d": "M674 229 H680 Q686 229 686 223 V149 Q686 143 692 143 H930",
        "a": "stand-2d",
        "b": "stand-3d",
        "real": true,
@@ -28098,7 +29792,7 @@
        "title": "Stand 2D → Stand 3D"
       },
       {
-       "d": "M574 243 H580 Q586 243 586 249 V423 Q586 429 592 429 H730",
+       "d": "M674 243 H680 Q686 243 686 249 V423 Q686 429 692 429 H830",
        "a": "stand-2d",
        "b": "custom-seat",
        "real": true,
@@ -28107,7 +29801,7 @@
        "title": "Stand 2D → Custom Seat"
       },
       {
-       "d": "M674 236 H730",
+       "d": "M774 236 H830",
        "a": "vomitory",
        "b": "seat",
        "real": true,
@@ -28116,7 +29810,7 @@
        "title": "Vomitory → Seat"
       },
       {
-       "d": "M774 236 H830",
+       "d": "M874 236 H930",
        "a": "seat",
        "b": "cut",
        "real": true,
@@ -28125,7 +29819,7 @@
        "title": "Seat → Cut"
       },
       {
-       "d": "M774 429 H812 Q818 429 818 423 V249 Q818 243 824 243 H830",
+       "d": "M874 429 H912 Q918 429 918 423 V249 Q918 243 924 243 H930",
        "a": "custom-seat",
        "b": "cut",
        "real": true,
@@ -28134,7 +29828,7 @@
        "title": "Custom Seat → Cut"
       },
       {
-       "d": "M874 236 H930",
+       "d": "M974 236 H1030",
        "a": "cut",
        "b": "opening-cut",
        "real": true,
@@ -28143,7 +29837,7 @@
        "title": "Cut → Opening Cut"
       },
       {
-       "d": "M974 236 H1030",
+       "d": "M1074 236 H1130",
        "a": "opening-cut",
        "b": "vom-3d",
        "real": true,
@@ -28152,7 +29846,7 @@
        "title": "Opening Cut → Vom 3D"
       },
       {
-       "d": "M1074 236 H1130",
+       "d": "M1174 236 H1230",
        "a": "vom-3d",
        "b": "assemble-bowl",
        "real": true,
@@ -28161,7 +29855,7 @@
        "title": "Vom 3D → Assemble Bowl"
       },
       {
-       "d": "M874 143 H1112 Q1118 143 1118 149 V223 Q1118 229 1124 229 H1130",
+       "d": "M974 143 H1212 Q1218 143 1218 149 V223 Q1218 229 1224 229 H1230",
        "a": "stand-3d",
        "b": "assemble-bowl",
        "real": true,
@@ -28170,7 +29864,7 @@
        "title": "Stand 3D → Assemble Bowl"
       },
       {
-       "d": "M1174 236 H1230",
+       "d": "M1274 236 H1330",
        "a": "assemble-bowl",
        "b": "stand-3d-plus",
        "real": true,
@@ -28179,7 +29873,7 @@
        "title": "Assemble Bowl → Stand 3D Plus"
       },
       {
-       "d": "M1152 294 V514",
+       "d": "M1252 294 V514",
        "a": "assemble-bowl",
        "b": "view-limit",
        "real": true,
@@ -28188,7 +29882,7 @@
        "title": "Assemble Bowl → View Limit"
       },
       {
-       "d": "M1252 214 V194",
+       "d": "M1352 214 V194",
        "a": "stand-3d-plus",
        "b": "rail-3d",
        "real": true,
@@ -28197,7 +29891,7 @@
        "title": "Stand 3D Plus → Rail 3D"
       },
       {
-       "d": "M1274 229 H1312 Q1318 229 1318 223 V149 Q1318 143 1324 143 H1330",
+       "d": "M1374 229 H1412 Q1418 229 1418 223 V149 Q1418 143 1424 143 H1430",
        "a": "stand-3d-plus",
        "b": "c-value-seat",
        "real": true,
@@ -28206,7 +29900,7 @@
        "title": "Stand 3D Plus → C-value Seat"
       },
       {
-       "d": "M1274 236 H1330",
+       "d": "M1374 236 H1430",
        "a": "stand-3d-plus",
        "b": "c-value-tread",
        "real": true,
@@ -28215,7 +29909,7 @@
        "title": "Stand 3D Plus → C-value Tread"
       },
       {
-       "d": "M1274 243 H1312 Q1318 243 1318 249 V423 Q1318 429 1324 429 H1330",
+       "d": "M1374 243 H1412 Q1418 243 1418 249 V423 Q1418 429 1424 429 H1430",
        "a": "stand-3d-plus",
        "b": "seat-map",
        "real": true,
@@ -28224,7 +29918,7 @@
        "title": "Stand 3D Plus → Seat Map"
       },
       {
-       "d": "M1274 136 H1330",
+       "d": "M1374 136 H1430",
        "a": "rail-3d",
        "b": "c-value-seat",
        "real": true,
@@ -28233,7 +29927,7 @@
        "title": "Rail 3D → C-value Seat"
       },
       {
-       "d": "M1274 143 H1306 Q1312 143 1312 149 V223 Q1312 229 1318 229 H1330",
+       "d": "M1374 143 H1406 Q1412 143 1412 149 V223 Q1412 229 1418 229 H1430",
        "a": "rail-3d",
        "b": "c-value-tread",
        "real": true,
@@ -28242,7 +29936,7 @@
        "title": "Rail 3D → C-value Tread"
       },
       {
-       "d": "M1374 136 H1430",
+       "d": "M1474 136 H1530",
        "a": "c-value-seat",
        "b": "c-value-map",
        "real": true,
@@ -28251,7 +29945,7 @@
        "title": "C-value Seat → C-value Map"
       },
       {
-       "d": "M1374 229 H1412 Q1418 229 1418 223 V149 Q1418 143 1424 143 H1430",
+       "d": "M1474 229 H1512 Q1518 229 1518 223 V149 Q1518 143 1524 143 H1530",
        "a": "c-value-tread",
        "b": "c-value-map",
        "real": true,
@@ -28260,7 +29954,7 @@
        "title": "C-value Tread → C-value Map"
       },
       {
-       "d": "M1374 236 H1430",
+       "d": "M1474 236 H1530",
        "a": "c-value-tread",
        "b": "c-value-section-check",
        "real": true,
@@ -28269,7 +29963,7 @@
        "title": "C-value Tread → C-value Section Check"
       },
       {
-       "d": "M1374 436 H1430",
+       "d": "M1474 436 H1530",
        "a": "seat-map",
        "b": "seat-view",
        "real": true,
@@ -28278,7 +29972,7 @@
        "title": "Seat Map → Seat View"
       },
       {
-       "d": "M374 622 H712 Q718 622 718 616 V249 Q718 243 724 243 H730",
+       "d": "M374 622 H812 Q818 622 818 616 V249 Q818 243 824 243 H830",
        "a": "bowl-zone",
        "b": "seat",
        "real": true,
@@ -28287,7 +29981,7 @@
        "title": "Bowl Zone → Seat"
       },
       {
-       "d": "M374 622 H806 Q812 622 812 616 V256 Q812 250 818 250 H830",
+       "d": "M374 622 H906 Q912 622 912 616 V256 Q912 250 918 250 H930",
        "a": "bowl-zone",
        "b": "cut",
        "real": true,
@@ -28332,7 +30026,7 @@
        "title": "Section Variant → Combine Sections"
       },
       {
-       "d": "M552 194 V214",
+       "d": "M574 143 H612 Q618 143 618 149 V216 Q618 222 624 222 H630",
        "a": "combine-sections",
        "b": "stand-2d",
        "real": true,
@@ -28368,7 +30062,7 @@
        "title": "Bowl Zone → Telescopic Section"
       },
       {
-       "d": "M474 422 H506 Q512 422 512 416 V149 Q512 143 518 143 H530",
+       "d": "M474 422 H512 Q518 422 518 416 V149 Q518 143 524 143 H530",
        "a": "telescopic-section",
        "b": "combine-sections",
        "real": true,
@@ -28377,13 +30071,67 @@
        "title": "Telescopic Section → Combine Sections"
       },
       {
-       "d": "M474 429 H512 Q518 429 518 423 V256 Q518 250 524 250 H530",
+       "d": "M474 429 H612 Q618 429 618 423 V256 Q618 250 624 250 H630",
        "a": "telescopic-section",
        "b": "stand-2d",
        "real": true,
        "kind": "branch",
        "crooked": false,
        "title": "Telescopic Section → Stand 2D"
+      },
+      {
+       "d": "M574 136 H630",
+       "a": "combine-sections",
+       "b": "tier-fronts",
+       "real": true,
+       "kind": "row",
+       "crooked": false,
+       "title": "Combine Sections → Tier Fronts"
+      },
+      {
+       "d": "M652 194 V214",
+       "a": "tier-fronts",
+       "b": "stand-2d",
+       "real": true,
+       "kind": "branch",
+       "crooked": false,
+       "title": "Tier Fronts → Stand 2D"
+      },
+      {
+       "d": "M874 243 H918 Q924 243 924 249 V323 Q924 329 930 329 H930",
+       "a": "seat",
+       "b": "clear-seats",
+       "real": true,
+       "kind": "branch",
+       "crooked": false,
+       "title": "Seat → Clear Seats"
+      },
+      {
+       "d": "M952 314 V282",
+       "a": "clear-seats",
+       "b": "cut",
+       "real": true,
+       "kind": "branch",
+       "crooked": false,
+       "title": "Clear Seats → Cut"
+      },
+      {
+       "d": "M1074 243 H1112 Q1118 243 1118 249 V323 Q1118 329 1124 329 H1130",
+       "a": "opening-cut",
+       "b": "telescopic-seat",
+       "real": true,
+       "kind": "branch",
+       "crooked": false,
+       "title": "Opening Cut → Telescopic Seat"
+      },
+      {
+       "d": "M1152 314 V294",
+       "a": "telescopic-seat",
+       "b": "vom-3d",
+       "real": true,
+       "kind": "branch",
+       "crooked": false,
+       "title": "Telescopic Seat → Vom 3D"
       }
      ],
      "swaps": [
@@ -28404,7 +30152,7 @@
        "title": "Table Section stands in for Section Plus"
       },
       {
-       "d": "M752 414 V282",
+       "d": "M852 414 V282",
        "title": "Custom Seat stands in for Seat"
       }
      ],
@@ -28496,7 +30244,7 @@
       [
        274,
        236,
-       530,
+       630,
        236
       ],
       [
@@ -28532,7 +30280,7 @@
       [
        386,
        229,
-       530,
+       630,
        229
       ],
       [
@@ -28550,7 +30298,7 @@
       [
        286,
        243,
-       530,
+       630,
        243
       ],
       [
@@ -28568,50 +30316,8 @@
       [
        86,
        529,
-       1130,
+       1230,
        529
-      ],
-      [
-       574,
-       236,
-       630,
-       236
-      ],
-      [
-       574,
-       229,
-       586,
-       229
-      ],
-      [
-       586,
-       143,
-       586,
-       229
-      ],
-      [
-       586,
-       143,
-       830,
-       143
-      ],
-      [
-       574,
-       243,
-       586,
-       243
-      ],
-      [
-       586,
-       243,
-       586,
-       429
-      ],
-      [
-       586,
-       429,
-       730,
-       429
       ],
       [
        674,
@@ -28620,34 +30326,70 @@
        236
       ],
       [
+       674,
+       229,
+       686,
+       229
+      ],
+      [
+       686,
+       143,
+       686,
+       229
+      ],
+      [
+       686,
+       143,
+       930,
+       143
+      ],
+      [
+       674,
+       243,
+       686,
+       243
+      ],
+      [
+       686,
+       243,
+       686,
+       429
+      ],
+      [
+       686,
+       429,
+       830,
+       429
+      ],
+      [
        774,
        236,
        830,
        236
-      ],
-      [
-       774,
-       429,
-       818,
-       429
-      ],
-      [
-       818,
-       243,
-       818,
-       429
-      ],
-      [
-       818,
-       243,
-       830,
-       243
       ],
       [
        874,
        236,
        930,
        236
+      ],
+      [
+       874,
+       429,
+       918,
+       429
+      ],
+      [
+       918,
+       243,
+       918,
+       429
+      ],
+      [
+       918,
+       243,
+       930,
+       243
       ],
       [
        974,
@@ -28662,108 +30404,90 @@
        236
       ],
       [
-       874,
-       143,
-       1118,
-       143
-      ],
-      [
-       1118,
-       143,
-       1118,
-       229
-      ],
-      [
-       1118,
-       229,
-       1130,
-       229
-      ],
-      [
        1174,
        236,
        1230,
        236
       ],
       [
-       1152,
+       974,
+       143,
+       1218,
+       143
+      ],
+      [
+       1218,
+       143,
+       1218,
+       229
+      ],
+      [
+       1218,
+       229,
+       1230,
+       229
+      ],
+      [
+       1274,
+       236,
+       1330,
+       236
+      ],
+      [
+       1252,
        294,
-       1152,
+       1252,
        514
       ],
       [
-       1252,
+       1352,
        194,
-       1252,
+       1352,
        214
       ],
       [
-       1274,
+       1374,
        229,
-       1318,
+       1418,
        229
       ],
       [
-       1318,
+       1418,
        143,
-       1318,
+       1418,
        229
       ],
       [
-       1318,
+       1418,
        143,
-       1330,
+       1430,
        143
       ],
       [
-       1274,
+       1374,
        236,
-       1330,
+       1430,
        236
       ],
       [
-       1274,
+       1374,
        243,
-       1318,
+       1418,
        243
       ],
       [
-       1318,
+       1418,
        243,
-       1318,
+       1418,
        429
       ],
       [
-       1318,
+       1418,
        429,
-       1330,
+       1430,
        429
       ],
       [
-       1274,
-       136,
-       1330,
-       136
-      ],
-      [
-       1274,
-       143,
-       1312,
-       143
-      ],
-      [
-       1312,
-       143,
-       1312,
-       229
-      ],
-      [
-       1312,
-       229,
-       1330,
-       229
-      ],
-      [
        1374,
        136,
        1430,
@@ -28771,68 +30495,92 @@
       ],
       [
        1374,
-       229,
-       1418,
-       229
-      ],
-      [
-       1418,
        143,
-       1418,
-       229
-      ],
-      [
-       1418,
-       143,
-       1430,
+       1412,
        143
       ],
       [
-       1374,
+       1412,
+       143,
+       1412,
+       229
+      ],
+      [
+       1412,
+       229,
+       1430,
+       229
+      ],
+      [
+       1474,
+       136,
+       1530,
+       136
+      ],
+      [
+       1474,
+       229,
+       1518,
+       229
+      ],
+      [
+       1518,
+       143,
+       1518,
+       229
+      ],
+      [
+       1518,
+       143,
+       1530,
+       143
+      ],
+      [
+       1474,
        236,
-       1430,
+       1530,
        236
       ],
       [
-       1374,
+       1474,
        436,
-       1430,
+       1530,
        436
       ],
       [
        374,
        622,
-       718,
+       818,
        622
       ],
       [
-       718,
+       818,
        243,
-       718,
+       818,
        622
       ],
       [
-       718,
+       818,
        243,
-       730,
+       830,
        243
       ],
       [
        374,
        622,
-       812,
+       912,
        622
       ],
       [
-       812,
+       912,
        250,
-       812,
+       912,
        622
       ],
       [
-       812,
+       912,
        250,
-       830,
+       930,
        250
       ],
       [
@@ -28896,10 +30644,22 @@
        129
       ],
       [
-       552,
-       194,
-       552,
-       214
+       574,
+       143,
+       618,
+       143
+      ],
+      [
+       618,
+       143,
+       618,
+       222
+      ],
+      [
+       618,
+       222,
+       630,
+       222
       ],
       [
        374,
@@ -28958,17 +30718,17 @@
       [
        474,
        422,
-       512,
+       518,
        422
       ],
       [
-       512,
+       518,
        143,
-       512,
+       518,
        422
       ],
       [
-       512,
+       518,
        143,
        530,
        143
@@ -28976,22 +30736,82 @@
       [
        474,
        429,
-       518,
+       618,
        429
       ],
       [
-       518,
+       618,
        250,
-       518,
+       618,
        429
       ],
       [
-       518,
+       618,
        250,
-       530,
+       630,
        250
       ],
       [
+       574,
+       136,
+       630,
+       136
+      ],
+      [
+       652,
+       194,
+       652,
+       214
+      ],
+      [
+       874,
+       243,
+       924,
+       243
+      ],
+      [
+       924,
+       243,
+       924,
+       329
+      ],
+      [
+       924,
+       329,
+       930,
+       329
+      ],
+      [
+       952,
+       282,
+       952,
+       314
+      ],
+      [
+       1074,
+       243,
+       1118,
+       243
+      ],
+      [
+       1118,
+       243,
+       1118,
+       329
+      ],
+      [
+       1118,
+       329,
+       1130,
+       329
+      ],
+      [
+       1152,
+       294,
+       1152,
+       314
+      ],
+      [
        152,
        282,
        152,
@@ -29016,9 +30836,9 @@
        114
       ],
       [
-       752,
+       852,
        282,
-       752,
+       852,
        414
       ]
      ],
@@ -29042,7 +30862,7 @@
      "panels": [
       {
        "name": "Bowl",
-       "count": 27,
+       "count": 30,
        "bx": 16,
        "bw": 646,
        "by": 157,
@@ -29099,7 +30919,7 @@
      ]
     }
    },
-   "version": "1.2.4"
+   "version": "1.3.0"
   }
  }
 }

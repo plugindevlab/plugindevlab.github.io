@@ -1,4 +1,84 @@
 antlion:
+  - version: "1.3.0"
+    date: "2026-12-14"
+    title: Telescopic Seat, Clear Seats, Tier Fronts and built-in tutorials
+    body: |
+      **Added**
+
+      - **Telescopic Seat** - New. Swaps the front rows of the fixed stand for a telescopic bank, after
+        Seat. Give axis spans as on Cut, or zones from Bowl Zone, and a number of rows: the fixed rows
+        there are cut away and a bank takes their place. It follows the heights of the rows it replaces
+        unless you give it risers or a C-value of its own, and its top row comes down where it would block
+        the view of the first fixed row behind it. Bank seats can have their own width and widen to fill
+        each row between its aisles. Bank Info says what each bank came out as.
+      - **Clear Seats** - New. Leaves the seats inside closed curves empty, such as the ends of a few rows
+        or a slanted edge, on one tier or all of them. Treads, aisles, vomitories and the stand stay.
+      - **Tier Fronts** - New. Draw in plan where an upper tier starts, and its sides, ends and corners can
+        sit at different distances in one bowl.
+      - **Tutorials** - New in the Antlion menu in Grasshopper: step-by-step canvases for Plan, Section,
+        Seats, 3D, Analysis and Tools, with values in millimeters or inches to match the Rhino file.
+      - **Vomitory** - New input Concourse Levels: on Vom Type Mode 3 and 4, vomitories that start on
+        different rows all end at the concourse height you give. They can also go up - a concourse above
+        the mouth, or a negative Vom Drops, builds a stair or ramp that rises.
+      - **Cut** - Tier Enabled can be given per curve, one branch for each Cut Curve, so one Cut can trim
+        several tiers, each with its own outline.
+      - **Seat**, **Custom Seat** - Seat Width and Max Seat Width can be given per tier, one branch each.
+        On a bowl from Combine Sections, a branch is still one part. The seat count now shows under the
+        component.
+      - **Section Analysis** - A telescopic bank and the fixed stand right behind it, on the same focal
+        point, are measured as one section, with the view of the first fixed row over the bank.
+        Telescopic Section draws a bank on a straight side at the middle of that side to match.
+      - **Input Panel** - Takes values for up to 32 tiers.
+      - New warnings for **Cut** or **Opening Cut** placed after Assemble Bowl, a **Startline Rect** Corner
+        Size too large for its side, and **Rail 3D** lists shorter than the tiers of an assembled bowl.
+      - **Seat**, **Custom Seat**, **Cut**, **Stand 3D Plus** - Faster on some large bowls, with the same
+        results.
+
+      **Fixed**
+
+      - **Vomitory** - Automatic vomitories opened one row further than Min Clearance needs. They now take
+        the shortest opening that keeps it, and the seats of that row come back.
+      - **Vom 3D** - An opening covering the whole end wall left the wall solid and closed the vomitory.
+        There is now no wall there. With Input Panel wired, an Opening Widths you had not set could narrow
+        a vomitory you drew; it now stays as wide as drawn.
+      - **Seat**, **Custom Seat** - Wheelchair places at vomitory mouths could stand in an aisle or come out
+        slanted near a corner. They are now rectangular and make way for the aisles, so there can be fewer.
+      - **Seat**, **Custom Seat** - A tier with a wheelchair top row could get an extra aisle above a
+        vomitory, and seats could disappear where a telescopic bank or an open stand wraps a corner.
+      - **Custom Seat** - A tier, or a part of a bowl made of Section Variant zones, that you gave no curves
+        got no seats. It is now laid out automatically, the same as Seat, and a message says so. Rows
+        near wheelchair spaces you drew no longer widen because of them, and vomitories drawn a hair off
+        a row line no longer break the stand.
+      - **Axis** - A single circle from Custom Startline was numbered clockwise, unlike other closed start
+        lines. It now runs counter-clockwise, with the axes in the same places. Shallow bends in a start
+        line of straight pieces could be left without an axis and now get one, and arcs wired straight
+        into Start Line Curve follow Arc Division.
+      - **Cut**, **Opening Cut** - On a closed bowl, one seat too many was removed from each row beside the
+        axis a span starts on. Offsets on an Opening Cut more than halfway round the bowl moved the wrong
+        way. A piece of a row ending exactly on the edge of a Cut span could stay behind. Where a Cut and
+        an Opening Cut overlap, their order no longer matters.
+      - **Cut**, **Stand 3D Plus** - Cut curves that follow or just touch a row line could be skipped in
+        3D, leave thin slabs or disagree with the seats. Wheelchair decks also join the stand more often,
+        and loose pieces at corners are gone.
+      - **Rail 3D** - Along cut curves and rows taken off the back, side rails could double up, stand off
+        the stand or stand alone with the rear rail off, and rear rails could be missing or a row too
+        high. They now follow the edge of the stand.
+      - **C-value Seat** - With the front rows taken out, the first row left was measured only over the
+        rail. The heads in the tier in front now count too.
+      - **Bowl Zone** - Clear Front Rows and Clear Rear Rows now count from the rows Section Variant leaves.
+      - **Section Analysis**, **View Axis** - Row and axis numbers could lie on their side with the field
+        rotated. They now read upright.
+      - **Section** - With one branch of Tread Lines per tier, recalculating only part of the canvas could
+        lose the tiers. Tread lines drawn in place no longer bring a false warning.
+
+      Older files open as they are, with no rewiring. Results change when they recalculate where the fixes
+      above apply. Automatic vomitories open one row less, so there are a few more seats. With a single
+      circle from Custom Startline the axis numbers run the other way, so check the numbers given to Bowl
+      Zone, Cut and Opening Cut. Also check start lines with bends or arcs, Opening Cut offsets on openings
+      more than halfway round, aisles in tiers with a wheelchair top row, wheelchair places at vomitory
+      mouths, seats of banks that wrap a corner, seats and row pieces at the ends of a cut, Custom Seat
+      tiers with no curves, and rails and stands along cut curves. Row numbers and telescopic bank
+      sections are drawn in their new place.
   - version: "1.2.4"
     date: "2026-12-02"
     title: Fixes for telescopic banks, Custom Seat and Cut

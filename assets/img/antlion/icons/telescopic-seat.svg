@@ -1,0 +1,79 @@
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <g
+     id="layer-guide"
+     style="display:none">
+    <rect
+       id="guide-canvas"
+       x="0.5"
+       y="0.5"
+       width="23"
+       height="23"
+       fill="none"
+       stroke="#ff00ff"
+       stroke-width="1" />
+    <rect
+       id="guide-live"
+       x="1.5"
+       y="1.5"
+       width="21"
+       height="21"
+       fill="none"
+       stroke="#00b0ff"
+       stroke-width="1" />
+  </g>
+  <g
+     id="layer-base">
+    <path
+       id="base-fixed-row-1"
+       d="M 2 6 Q 12 3.5 22 6"
+       fill="none"
+       stroke="#656565"
+       stroke-width="2" />
+    <path
+       id="base-fixed-row-2"
+       d="M 2 11 Q 12 8.5 22 11"
+       fill="none"
+       stroke="#656565"
+       stroke-width="2" />
+    <rect
+       id="base-tele-row-1"
+       x="9"
+       y="13"
+       width="13"
+       height="2"
+       fill="#656565" />
+    <rect
+       id="base-tele-row-2"
+       x="9"
+       y="17"
+       width="13"
+       height="2"
+       fill="#656565" />
+    <rect
+       id="base-tele-row-3"
+       x="9"
+       y="21"
+       width="13"
+       height="2"
+       fill="#656565" />
+  </g>
+  <g
+     id="layer-detail" />
+  <g
+     id="layer-accent">
+    <path
+       id="accent-fold"
+       d="M 8 14 L 3 16 L 8 18 L 3 20 L 8 22"
+       fill="none"
+       stroke="#2d7be0"
+       stroke-width="2"
+       stroke-linejoin="round" />
+  </g>
+</svg>

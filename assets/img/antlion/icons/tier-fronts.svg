@@ -1,0 +1,61 @@
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <g
+     id="layer-guide"
+     style="display:none">
+    <rect
+       id="guide-canvas"
+       x="0.5"
+       y="0.5"
+       width="23"
+       height="23"
+       fill="none"
+       stroke="#ff00ff"
+       stroke-width="1" />
+    <rect
+       id="guide-live"
+       x="1.5"
+       y="1.5"
+       width="21"
+       height="21"
+       fill="none"
+       stroke="#00b0ff"
+       stroke-width="1" />
+  </g>
+  <g
+     id="layer-base">
+    <path
+       id="base-tier-lower"
+       d="M 6 20 H 9 V 18 H 12 V 16 H 15 V 18 H 14 V 20 H 11 V 22 H 6 Z"
+       fill="#656565" />
+    <path
+       id="base-tier-upper"
+       d="M 14 11 H 17 V 9 H 20 V 7 H 23 V 9 H 22 V 11 H 19 V 13 H 14 Z"
+       fill="#656565" />
+  </g>
+  <g
+     id="layer-detail" />
+  <g
+     id="layer-accent">
+    <path
+       id="accent-front-lower"
+       d="M 4 13 V 23"
+       fill="none"
+       stroke="#2d7be0"
+       stroke-width="2"
+       stroke-dasharray="2 1" />
+    <path
+       id="accent-front-upper"
+       d="M 12 2 V 14"
+       fill="none"
+       stroke="#2d7be0"
+       stroke-width="2"
+       stroke-dasharray="2 1" />
+  </g>
+</svg>

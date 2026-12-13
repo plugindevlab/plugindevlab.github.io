@@ -1,4 +1,20 @@
 antlion:
+  "1.3.0":
+    - title: Telescopic bank in place of front rows
+      text: Telescopic Seat cuts away the front rows of the fixed stand over the axes you pick and puts a pull-out bank there, at the heights of the rows it replaces.
+      img: comp-telescopic-seat
+      ports:
+        - {kind: new, comp: Telescopic Seat}
+    - title: Tiers and gaps drawn in plan
+      text: Tier Fronts starts an upper tier on the curve you draw, and Clear Seats leaves the seats inside closed curves empty while the stand stays.
+      img: comp-tier-fronts
+      ports:
+        - {kind: new, comp: [Tier Fronts, Clear Seats]}
+    - title: Vomitories that end on one concourse
+      text: Vomitory takes the height of the concourse floor, so stairs and ramps that start on different rows all end at the same level.
+      img: port-vomitory--concourse-levels
+      ports:
+        - {kind: add, comp: Vomitory, side: input, port: Concourse Levels}
   "1.2.3":
     - title: Telescopic seating banks
       text: Telescopic Section builds pull-out banks in front of the fixed stand - open, with the front rows folded, or closed - and the rest of the chain seats and checks them like any tier. Cut and Opening Cut can work on the fixed stand or the banks alone, and Stand 3D Plus shows the steel frame under each bank.

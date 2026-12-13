@@ -61,6 +61,68 @@
    ]
   }
  },
+ "assets/img/antlion/changelog/comp-telescopic-seat": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/comp-telescopic-seat-light.png",
+  "sha1": "0fe24fad129cdc11f765462b7cd0e93fd48069c9",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     31143
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     43172
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     67392
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/comp-telescopic-seat-dark": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/comp-telescopic-seat-dark.png",
+  "sha1": "4171b0a75cd30227a3d173996993c05cc24091fe",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     24407
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     38430
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     58817
+    ]
+   ]
+  }
+ },
  "assets/img/antlion/changelog/comp-telescopic-section": {
   "kind": "band",
   "src": "_tools/img_src/antlion/changelog/comp-telescopic-section-light.png",
@@ -123,10 +185,10 @@
    ]
   }
  },
- "assets/img/antlion/changelog/deck-auto-section-in-riser-thickness": {
+ "assets/img/antlion/changelog/comp-tier-fronts": {
   "kind": "band",
-  "src": "_tools/img_src/antlion/changelog/deck-auto-section-in-riser-thickness-light.png",
-  "sha1": "b492e5d811a18203ff25dcdec9f2b139b27bf78e",
+  "src": "_tools/img_src/antlion/changelog/comp-tier-fronts-light.png",
+  "sha1": "98e2fb881a2052a852ab8e67196048918519d12f",
   "bg": null,
   "w": 900,
   "h": 600,
@@ -135,21 +197,83 @@
     [
      900,
      600,
-     11517
+     14942
     ]
    ],
    "webp": [
     [
      900,
      600,
-     17606
+     30148
     ]
    ],
    "jpg": [
     [
      900,
      600,
-     40216
+     47931
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/comp-tier-fronts-dark": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/comp-tier-fronts-dark.png",
+  "sha1": "ad52e1a7e3fa4a567a9bb6d905cb58dd4067c57e",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     16592
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     31614
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     49097
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/deck-auto-section-in-riser-thickness": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/deck-auto-section-in-riser-thickness-light.png",
+  "sha1": "c6516489fa98c0142fea75efa3aa02bc60367a2a",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     13166
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     20016
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     43473
     ]
    ]
   }
@@ -157,7 +281,7 @@
  "assets/img/antlion/changelog/deck-auto-section-in-riser-thickness-dark": {
   "kind": "band",
   "src": "_tools/img_src/antlion/changelog/deck-auto-section-in-riser-thickness-dark.png",
-  "sha1": "64c0a93ad3951d32f966e8fe39cee8dae5ead55c",
+  "sha1": "d211cfbde9a5dc02336d7793d4ef097a5b7fd07e",
   "bg": null,
   "w": 900,
   "h": 600,
@@ -166,21 +290,21 @@
     [
      900,
      600,
-     13038
+     11467
     ]
    ],
    "webp": [
     [
      900,
      600,
-     19820
+     17402
     ]
    ],
    "jpg": [
     [
      900,
      600,
-     43023
+     39778
     ]
    ]
   }
@@ -739,6 +863,68 @@
      900,
      600,
      7297
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/port-vomitory-concourse-levels": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/port-vomitory-concourse-levels-light.png",
+  "sha1": "ec7834837192c34198773d6ffe77a8fe33072bd3",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     3287
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     5094
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     17117
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/port-vomitory-concourse-levels-dark": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/port-vomitory-concourse-levels-dark.png",
+  "sha1": "7ead2e9764263b537e0f72d5f35e341fada22e44",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     3202
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     4906
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     16569
     ]
    ]
   }

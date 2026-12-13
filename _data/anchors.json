@@ -1,8 +1,8 @@
 {
  "_about": "Generated from a Grasshopper capture run - do not edit by hand. Coordinates are CSS pixels (1x); the PNG is rendered at 'scale'.",
- "captured": "2026-12-01T15:26:45.6865736+09:00",
- "gh": "8.36.26296.17001",
- "source": "req-20261201-152644-340.json",
+ "captured": "2026-12-14T00:58:02.9649283+09:00",
+ "gh": "8.37.26307.15001",
+ "source": "cap130.json",
  "components": {
   "Auto Section": {
    "id": "auto-section",
@@ -902,7 +902,7 @@
    "id": "vomitory",
    "product": "antlion",
    "w": 148,
-   "h": 408,
+   "h": 428,
    "scale": 2,
    "inputs": [
     {
@@ -1020,10 +1020,16 @@
      "y": 374
     },
     {
+     "name": "Concourse Levels",
+     "nick": "Conc Lvl",
+     "x": 4,
+     "y": 394
+    },
+    {
      "name": "Panel Values",
      "nick": "Panel",
      "x": 4,
-     "y": 394
+     "y": 414
     }
    ],
    "outputs": [
@@ -1031,61 +1037,61 @@
      "name": "Vomitory",
      "nick": "VD",
      "x": 144,
-     "y": 24
+     "y": 25
     },
     {
      "name": "Stand 2D",
      "nick": "Stand 2D",
      "x": 144,
-     "y": 64
+     "y": 67
     },
     {
      "name": "Stand Sections",
      "nick": "SSD",
      "x": 144,
-     "y": 104
+     "y": 109
     },
     {
      "name": "Axis",
      "nick": "Axis",
      "x": 144,
-     "y": 144
+     "y": 151
     },
     {
      "name": "Vom Lines",
      "nick": "Vom Lns",
      "x": 144,
-     "y": 184
+     "y": 193
     },
     {
      "name": "Section Lines",
      "nick": "Sec Lns",
      "x": 144,
-     "y": 224
+     "y": 235
     },
     {
      "name": "Vom Section Rects",
      "nick": "Vom Sec",
      "x": 144,
-     "y": 264
+     "y": 277
     },
     {
      "name": "Deck Profiles",
      "nick": "Deck Prf",
      "x": 144,
-     "y": 304
+     "y": 319
     },
     {
      "name": "Deck Sections",
      "nick": "Deck SSD",
      "x": 144,
-     "y": 344
+     "y": 361
     },
     {
      "name": "Debug",
      "nick": "Debug",
      "x": 144,
-     "y": 384
+     "y": 403
     }
    ]
   },
@@ -1568,6 +1574,59 @@
     }
    ]
   },
+  "Tier Fronts": {
+   "id": "tier-fronts",
+   "product": "antlion",
+   "w": 134,
+   "h": 88,
+   "scale": 2,
+   "inputs": [
+    {
+     "name": "Stand Sections",
+     "nick": "SSD",
+     "x": 4,
+     "y": 14
+    },
+    {
+     "name": "Axis",
+     "nick": "Axis",
+     "x": 4,
+     "y": 34
+    },
+    {
+     "name": "Front Lines",
+     "nick": "Fronts",
+     "x": 4,
+     "y": 54
+    },
+    {
+     "name": "Tier Numbers",
+     "nick": "Tier No",
+     "x": 4,
+     "y": 74
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Stand Sections",
+     "nick": "SSD",
+     "x": 130,
+     "y": 17
+    },
+    {
+     "name": "Front Points",
+     "nick": "Front Pts",
+     "x": 130,
+     "y": 43
+    },
+    {
+     "name": "Debug",
+     "nick": "Debug",
+     "x": 130,
+     "y": 70
+    }
+   ]
+  },
   "Toggle Merge": {
    "id": "toggle-merge",
    "product": "antlion",
@@ -1812,6 +1871,244 @@
      "nick": "Report",
      "x": 124,
      "y": 91
+    }
+   ]
+  },
+  "Telescopic Seat": {
+   "id": "telescopic-seat",
+   "product": "antlion",
+   "w": 152,
+   "h": 468,
+   "scale": 2,
+   "inputs": [
+    {
+     "name": "Seat Result",
+     "nick": "SRD",
+     "x": 4,
+     "y": 14
+    },
+    {
+     "name": "Axis From",
+     "nick": "From",
+     "x": 4,
+     "y": 34
+    },
+    {
+     "name": "Axis To",
+     "nick": "To",
+     "x": 4,
+     "y": 54
+    },
+    {
+     "name": "Cut Front Rows",
+     "nick": "Cut F",
+     "x": 4,
+     "y": 74
+    },
+    {
+     "name": "Rows",
+     "nick": "Rows",
+     "x": 4,
+     "y": 94
+    },
+    {
+     "name": "Configuration",
+     "nick": "▾ Config",
+     "x": 4,
+     "y": 114
+    },
+    {
+     "name": "Row Depths",
+     "nick": "Depth",
+     "x": 4,
+     "y": 134
+    },
+    {
+     "name": "Setback",
+     "nick": "Setback",
+     "x": 4,
+     "y": 154
+    },
+    {
+     "name": "Fixed Riser",
+     "nick": "Fix Rise",
+     "x": 4,
+     "y": 174
+    },
+    {
+     "name": "Riser Group Rows",
+     "nick": "Group",
+     "x": 4,
+     "y": 194
+    },
+    {
+     "name": "Seat Widths",
+     "nick": "Seat W",
+     "x": 4,
+     "y": 214
+    },
+    {
+     "name": "Max Seat Widths",
+     "nick": "Max W",
+     "x": 4,
+     "y": 234
+    },
+    {
+     "name": "Minimum C-Value",
+     "nick": "Min C",
+     "x": 4,
+     "y": 254
+    },
+    {
+     "name": "Minimum Riser",
+     "nick": "Min Rise",
+     "x": 4,
+     "y": 274
+    },
+    {
+     "name": "Maximum Riser",
+     "nick": "Max Rise",
+     "x": 4,
+     "y": 294
+    },
+    {
+     "name": "Riser Step",
+     "nick": "Rise Stp",
+     "x": 4,
+     "y": 314
+    },
+    {
+     "name": "From Offsets",
+     "nick": "From Off",
+     "x": 4,
+     "y": 334
+    },
+    {
+     "name": "To Offsets",
+     "nick": "To Off",
+     "x": 4,
+     "y": 354
+    },
+    {
+     "name": "Zones",
+     "nick": "Zones",
+     "x": 4,
+     "y": 374
+    },
+    {
+     "name": "Custom Bank Sections",
+     "nick": "Cust SSD",
+     "x": 4,
+     "y": 394
+    },
+    {
+     "name": "Focal Curve",
+     "nick": "Focal C",
+     "x": 4,
+     "y": 414
+    },
+    {
+     "name": "Stand Body",
+     "nick": "SBD",
+     "x": 4,
+     "y": 434
+    },
+    {
+     "name": "Panel Values",
+     "nick": "Panel",
+     "x": 4,
+     "y": 454
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Seat Result",
+     "nick": "SRD",
+     "x": 148,
+     "y": 36
+    },
+    {
+     "name": "Bank Sections",
+     "nick": "Bank SSD",
+     "x": 148,
+     "y": 102
+    },
+    {
+     "name": "Bank Info",
+     "nick": "Info",
+     "x": 148,
+     "y": 168
+    },
+    {
+     "name": "Stand Body",
+     "nick": "SBD",
+     "x": 148,
+     "y": 233
+    },
+    {
+     "name": "Removed Seat Rects",
+     "nick": "Removed",
+     "x": 148,
+     "y": 299
+    },
+    {
+     "name": "Bank Seat Rects",
+     "nick": "Bank Seats",
+     "x": 148,
+     "y": 365
+    },
+    {
+     "name": "Debug",
+     "nick": "Debug",
+     "x": 148,
+     "y": 431
+    }
+   ]
+  },
+  "Clear Seats": {
+   "id": "clear-seats",
+   "product": "antlion",
+   "w": 128,
+   "h": 68,
+   "scale": 2,
+   "inputs": [
+    {
+     "name": "Seat Result",
+     "nick": "SRD",
+     "x": 4,
+     "y": 14
+    },
+    {
+     "name": "Area Curves",
+     "nick": "Curves",
+     "x": 4,
+     "y": 34
+    },
+    {
+     "name": "Tier Numbers",
+     "nick": "Tier No",
+     "x": 4,
+     "y": 54
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Seat Result",
+     "nick": "SRD",
+     "x": 124,
+     "y": 14
+    },
+    {
+     "name": "Cleared Seat Points",
+     "nick": "Cleared",
+     "x": 124,
+     "y": 34
+    },
+    {
+     "name": "Debug",
+     "nick": "Debug",
+     "x": 124,
+     "y": 54
     }
    ]
   },

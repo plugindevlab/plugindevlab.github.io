@@ -14,7 +14,7 @@ antlion:
   bowl-section-2:
     path: "Bowl / Section 2"
     page: "02-section"
-    count: 7
+    count: 8
     components:
       - { name: "Section", anchor: "section", id: "SECTION-002", page: "02-section" }
       - { name: "Auto Section", anchor: "auto-section", id: "SECTION-001", page: "02-section" }
@@ -23,18 +23,21 @@ antlion:
       - { name: "Table Section", anchor: "table-section", id: "SECTION-003", page: "02-section" }
       - { name: "Telescopic Section", anchor: "telescopic-section", id: "SECTION-006", page: "02-section" }
       - { name: "Combine Sections", anchor: "combine-sections", id: "SECTION-005", page: "02-section" }
+      - { name: "Tier Fronts", anchor: "tier-fronts", id: "SECTION-007", page: "02-section" }
   bowl-section-3:
     path: "Bowl / Section 3"
     page: "03-plan2d"
-    count: 7
+    count: 9
     components:
       - { name: "Stand 2D", anchor: "stand-2d", id: "STAND2D-002", page: "03-plan2d" }
       - { name: "Vomitory", anchor: "vomitory", id: "VOMITORY-001", page: "03-plan2d" }
       - { name: "Seat", anchor: "seat", id: "SEAT-001", page: "03-plan2d" }
       - { name: "Custom Seat", anchor: "custom-seat", id: "SEAT-002", page: "03-plan2d" }
       - { name: "Bowl Zone", anchor: "bowl-zone", id: "UTIL-005", page: "03-plan2d" }
+      - { name: "Clear Seats", anchor: "clear-seats", id: "SEAT-003", page: "03-plan2d" }
       - { name: "Cut", anchor: "cut", id: "CUT-001", page: "03-plan2d" }
       - { name: "Opening Cut", anchor: "opening-cut", id: "CUT-002", page: "03-plan2d" }
+      - { name: "Telescopic Seat", anchor: "telescopic-seat", id: "", page: "03-plan2d" }
   bowl-section-4:
     path: "Bowl / Section 4"
     page: "04-body3d"
