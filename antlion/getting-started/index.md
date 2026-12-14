@@ -90,6 +90,9 @@ Something not working on Mac? Right-click the **License** component and choose *
   use things in. Start here.
 - [**Tutorials**](../tutorials/index.html) — video walkthroughs that build a stadium bowl step by
   step, with chapters you can jump to.
+- **Tutorial examples** - In Grasshopper, open the Antlion menu, choose Tutorials and pick a step: Plan,
+  Section, Seats, 3D, Analysis or Tools. It opens as a new canvas,
+  with values in millimeters or inches to match your Rhino file.
 
 ## When something does not work
 

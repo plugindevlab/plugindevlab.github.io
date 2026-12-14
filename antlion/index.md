@@ -32,7 +32,7 @@ bare: true
 <section class="a-sec" aria-labelledby="how-h"><div class="a-wrap">
 <div class="a-sec-head"><h2 id="how-h">How it works</h2><p>Each step feeds the next: change the start line and everything after it follows.</p></div>
 <svg class="a-rake" viewBox="0 0 1000 56" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 52 H200 V41 H400 V30 H600 V19 H800 V8 H1000"/><circle cx="6" cy="52" r="3.5"/><circle cx="206" cy="41" r="3.5"/><circle cx="406" cy="30" r="3.5"/><circle cx="606" cy="19" r="3.5"/><circle cx="806" cy="8" r="3.5"/></svg>
-{%- assign steps = "Place the field, draw where the front row starts, set the section axes — or use your own curves.|Draw the stair profile, solve it from a target C-value, or read it from a workbook.|Unroll it onto the plan, place vomitories and seats, cut the bowl to shape.|Stands, vomitory stairs, railings and seats as solids.|C-value for every seat and tread band; section checks draw their evidence." | split: "|" -%}
+{%- assign steps = "Place the field, draw where the front row starts, set the section axes — or use your own curves.|Draw the stair profile, solve it from a target C-value, or read it from a workbook.|Unroll it onto the plan, place vomitories and seats, cut the bowl to shape, and swap in telescopic banks.|Stands, vomitory stairs, railings and seats as solids.|C-value for every seat and tread band; section checks draw their evidence." | split: "|" -%}
 {%- assign figs = "1-plan,2-section,3-seats,4-3d,5-analysis" | split: "," -%}
 {%- assign alts = "The field with the start line and the section axes around it.|Three tiers of stepped sections with sightlines to the focal point.|The bowl in plan with every seat laid out and the vomitories cut in.|A close view of the stand solids as a white model: stepped treads, aisle stairs and vomitory openings.|The same view with every seat colored by its C-value." | split: "|" %}
 <ol class="a-flow">
@@ -61,7 +61,7 @@ bare: true
 <ul class="a-go">
 <li><a href="/antlion/getting-started/"><b>Getting started</b><span>Install and register.</span></a></li>
 <li><a href="/antlion/components/"><b>Components</b><span>Every port, regenerated each release.</span></a></li>
-<li><a href="/antlion/tutorials/"><b>Tutorials</b><span>Videos with chapters.</span></a></li>
+<li><a href="/antlion/tutorials/"><b>Tutorials</b><span>Videos with chapters, and tutorial examples inside Grasshopper.</span></a></li>
 </ul>
 <p class="a-tail" id="who-h">Antlion is built and maintained by Plugin Dev Lab, which works on design automation for Rhino and Grasshopper.</p>
 </div></section>

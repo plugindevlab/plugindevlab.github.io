@@ -1,4 +1,26 @@
 antlion:
+  - version: "1.3.1"
+    date: "2026-12-14"
+    title: Vomitory walls, sharp corners, zone ends and tables saved as .ghx
+    body: |
+      **Fixed**
+
+      - **Table In**, **Table Out** - A file saved as .ghx and opened again lost the last column of its
+        table, without a warning. The table is now read back whole. Files saved as .gh were not affected.
+      - **Vom 3D** - Some wide vomitories had their walls turned by 90 degrees. The walls now follow the
+        opening.
+      - **Custom Seat** - A vomitory drawn on a sharp corner, as on a square bowl, could be built as a
+        closed passage, or leave a wedge of empty seats beside it. It now opens to the field and the
+        seats beside it are filled.
+      - **Seat**, **Custom Seat** - Where the end of a Section Variant zone was moved outward past a
+        vomitory, the opening or the stand beside it could be missing, and a wheelchair pocket there lost
+        places. They are now built whole. If the end of a zone runs through a vomitory, a message asks
+        you to move it.
+      - **Seat** - No longer warns that the cut removed nothing when every zone uses the same section.
+      - **Cut** - A warning about automatic vomitory pockets called them custom vomitories. It now names
+        them correctly and says what to change.
+
+      Bowls with these shapes can come out with a slightly different seat count.
   - version: "1.3.0"
     date: "2026-12-14"
     title: Telescopic Seat, Clear Seats, Tier Fronts and built-in tutorials
