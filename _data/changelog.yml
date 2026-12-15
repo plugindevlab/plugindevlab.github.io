@@ -1,4 +1,23 @@
 antlion:
+  - version: "1.3.2"
+    date: "2026-12-15"
+    title: Stand rows under a telescopic bank, corner banks and inch defaults
+    body: |
+      **Fixed**
+
+      - **Stand 3D Plus** - When a **Cut** kept only part of the bowl and **Telescopic Seat** or
+        **Opening Cut** then took away its front rows, those rows stayed in the 3D stand and ran through
+        the telescopic bank. They are now removed.
+      - **Telescopic Seat** - A short bank with a stair at each end, as in a corner, could get aisles
+        running through the middle of its seats. It is now laid as one block and ends at those stairs.
+      - **Telescopic Seat** - No longer warns that a cut curve did nothing when that curve belongs to
+        another part of the bowl.
+      - **Stand 3D Plus** - No longer says that rows were rebuilt when an opening had removed them
+        correctly. If a strip does stay in front of the opening, the message now says how to clear it.
+      - **Startline Capsule** - Placed in a newly opened inch file, Arc Shift and Arc Radius could start
+        25.4 times too large. They now start at the right size. Values in saved files do not change.
+
+      Bowls with a short telescopic bank between two stairs can come out with a different seat count.
   - version: "1.3.1"
     date: "2026-12-14"
     title: Vomitory walls, sharp corners, zone ends and tables saved as .ghx
