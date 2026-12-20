@@ -1,4 +1,49 @@
 antlion:
+  - version: "1.3.4"
+    date: "2026-12-18"
+    title: Flip Z for drawn sections, stairs at zone edges and telescopic banks
+    body: |
+      **Added**
+
+      - **Section**, **Table Section** - New input Flip Z, as on Auto Section. It shows the section drawing
+        standing up where the stand will be. The stand does not change. Telescopic Section, Section Plus and
+        Section Analysis follow it.
+      - **Auto Section** - When Target Rise leaves rows below Minimum C-Values, the note now says about how
+        high the stand would have to be. When C-values fall below zero, it says why the risers get smaller
+        toward the back, and to check the focal point first.
+      - **Custom Seat** - Custom Voms and Custom Steps given on the branch of another part of the bowl now go
+        to the part they are drawn on, with a note.
+
+      **Fixed**
+
+      - **Stand 3D Plus** - Aisle stairs on the edge of a zone could stop a few rows short of the top. They
+        now reach the last row.
+      - **Stand 3D Plus** - Where a Section Variant zone starts further back, on top of the tier below, a gap
+        was left under its first row. It is now closed.
+      - **Seat**, **Custom Seat** - A last row raised above the row in front of it had no aisle steps up to
+        it. It now gets them. With Max Seat Width, widened seats could reach into the stairs beside them, and
+        no longer do.
+      - **Custom Seat** - Stairs drawn as long rectangles are followed more closely: a slightly turned
+        rectangle no longer comes out wider than drawn, stairs on a bent axis are cut square to the rows with
+        the seats against them, and stairs on an arc keep the direction you drew.
+      - **Cut** - On the axis between two zones, both zones could build the same stair. Each zone now keeps
+        its own side.
+      - **Opening Cut**, **Telescopic Seat** - Stairs drawn wider than Aisle Width could lose steps near an
+        opening or a bank. They are now kept.
+      - **Telescopic Seat** - Banks with no aisle to join came out empty, stairs at the end of a bank had no
+        steps, and the first seat beside them stood at a different distance on every row. Banks are now
+        filled, have their stairs, and start at the stair on each row. Max Seat Widths now fills each row to
+        both ends.
+      - **Telescopic Seat** - Taking away front rows that end inside a vomitory removed the whole vomitory.
+        The part behind those rows now stays.
+      - **Rail 3D** - With a different number of front rows replaced in each zone, a tall wall could stand
+        between a telescopic bank and the fixed seats. It is no longer built.
+      - **Cut**, **Opening Cut**, **Stand 3D Plus**, **Seat 3D** - Several orange warnings that appeared when
+        nothing was wrong are gone, most of them around telescopic banks.
+
+      On Telescopic Seat, Stand Body and Seat Result now come first in both the inputs and the outputs, in
+      the same order as the other components. Older files keep their wires and values. Bowls with telescopic
+      banks, drawn stairs or Max Seat Width can come out with a different seat count.
   - version: "1.3.3"
     date: "2026-12-15"
     title: Telescopic banks at stairs, clockwise outlines and deep field insets
