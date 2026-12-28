@@ -1,4 +1,182 @@
 antlion:
+  - version: "1.4.0"
+    date: "2026-12-28"
+    title: Curved rows, guard infill, grid names and one tier at a time
+    body: |
+      **Added**
+
+      - **Axis** - New input Arc Rows. Turn it on and the rows follow the curved parts of the start line,
+        such as round corners, ovals, ellipses and smooth curves, instead of running straight from one axis
+        to the next. The stand, seats, aisles, vomitories, openings, railings and C-values follow the same
+        curve, and the axis where a corner ends stands square to the straight side next to it. Off by
+        default, and bowls with it on take longer to compute. Custom Axis has the same input. Telescopic
+        banks keep straight rows for now.
+      - **Guard Infill** - New. Tops the concrete railings from Rail 3D up to guard height with glass
+        panels or a metal railing: in front of seats, in front of aisle stairs, at cut edges, at the rear
+        and around openings and vomitories. Pick glass, round bars, square bars, cables or perforated sheet and it comes
+        out at common product sizes. To match a product, set the size of the bars, the posts and the
+        rails: one number for a thickness, or two for a width and a depth. The height in front of seats
+        and in front of aisle stairs can be set on its own, and so can the panel width, the mid rail
+        heights and the widest gap between bars. On a round tube railing, a raised end bends down into its
+        post. Where there is no concrete railing, it is fixed to the side of the stand. Glass, bars, posts and rails come out on their own outputs, one branch per tier. C-values still read only the concrete. With a metal railing, C-value Seat also tells
+        you how many seats look through it.
+      - **Grid Lines** - New. Names the ring grid of your drawing, the A, B, C rings that cross the numbered
+        axes. Wire Axis and give the spacing to get rings that follow the rows of the bowl, or draw the rings
+        yourself. Sub lines, short lines and square grids you drew keep their shape and take their own names.
+      - **Tier View** - New. Put one on the canvas and pick tiers, and the sections, seats, stands, railings,
+        guard infill and C-value previews in that file show only those. Seat Map and C-value Map draw only the
+        sheets of those tiers. Nothing to wire, and the results do not change.
+      - **View Axis** - New inputs First Axis and First Axis Name show your own grid names instead of the
+        axis numbers, running clockwise from the axis you choose. Cut, Bowl Zone and the others still take
+        the axis number, which stays in small text beside each circle.
+      - **Axis** - Now warns when the start line bends in toward the field, and says at which axes. Rows behind
+        such a bend run into each other, so that part is better redrawn.
+      - **Tutorials** - New steps in the Antlion menu, under Tutorials: Grid Lines in 1 Plan (step 13), Arc Rows
+        in 3 Seats (step 2), Guard Infill in 4 3D (step 9) and Tier View in 5 Analysis (step 13).
+
+      **Fixed**
+
+      - **Axis** - A start line drawn as a freeform curve could get far too many axes, or axes at very
+        uneven distances. They are now spaced evenly along the whole curve, at a distance close to
+        Module.
+      - **Axis** - A side or an arc could be left without axes when a closed start line began in the
+        middle of it, or when an arc was split in two. On start lines that curve inward, or that join
+        straight and freeform parts, an axis could point the wrong way or sit almost on top of its
+        neighbor. This no longer happens.
+      - **Vomitory** - Where a row met Min Clearance exactly, the opening could still run one row
+        further. It now stops at that row, so some bowls gain seats around their vomitories.
+      - **Seat**, **Cut**, **Opening Cut** - Where rows bend, a thin gap was left between an aisle step
+        and the next tread. The step now reaches the tread. Aisle widths do not change.
+      - **Seat** - Beside a vomitory at a round or chamfered corner, the front aisle step could turn
+        away from the vomitory wall. It now stays against the wall.
+      - **Seat** - Seats and parts of the rear wheelchair platform could hang over a vomitory opening,
+        or over the space cleared around a wheelchair platform in front of it. They are now left out,
+        and a message says how many wheelchair spaces went with them.
+      - **Seat** - Behind a wheelchair platform in front of a vomitory, one unused row could be left in
+        the air at the back of the tier. It is now cleared with the rows in front of it.
+      - **Seat**, **Stand 3D Plus** - A wheelchair platform in front of a vomitory ran straight across a
+        bend in the rows. It now bends with them.
+      - **Seat** - With Deck Aisle Mode 1 or 2 and two wheelchair platforms almost touching, the whole
+        bowl could get a second layer of seats. This no longer happens.
+      - **Seat**, **Custom Seat** - In documents drawn in feet, and in bowls turned to an odd angle,
+        some rows got one more aisle step than they needed. They no longer do.
+      - **Custom Seat** - With aisle steps drawn by hand, a whole aisle could be missing, short rows
+        between two aisles could end unevenly or be marked as too long, and the same drawing could give
+        different seats after it was turned or moved. This no longer happens.
+      - **Section Variant** - Where two zones overlapped and both merged rows, a row could end up higher
+        than the one behind it, or both rows could lose their seats. Now only the zone applied last is
+        built there.
+      - **Section Variant** - At the end of a zone, a merged row could hang over a vomitory, seats could
+        sit inside the end wall, and an aisle step or a piece of floor could be missing. These are
+        fixed.
+      - **Section Variant** - Where a zone with Merge Height SECOND touched one with FIRST, the wall
+        between them stepped back and forth from row to row, and a few seats there stood on two floor
+        heights. The two zones now meet in one straight line.
+      - **Section Variant**, **Telescopic Seat** - Where front rows are left out, the first row that
+        stays could lose the floor in front of a vomitory, its wheelchair spaces and some of its aisle
+        steps. Where front rows were left out past the mouth of a vomitory, seats stayed over the mouth.
+        Both are fixed.
+      - **Cut** - Seats filled in where a vomitory had been could overlap the seats next to them. Those
+        spots are now left empty.
+      - **Cut** - After an Opening Cut, railings could end up on the side that was cut away, sometimes
+        all around the bowl. With offsets that add width, some of the added seats could be left without
+        a floor, or stand one row too high. Both are fixed.
+      - **Opening Cut** - When an opening removed a whole vomitory, the rows above kept its aisles and
+        the empty space between them. Those rows are now joined with seats, with one aisle only where a
+        row would be longer than Max Seats Per Run.
+      - **Opening Cut** - Between an opening and a vomitory close to it, aisle steps could stick out
+        past the stand. They now end at the opening.
+      - **Opening Cut** - Beside an opening that reaches the wheelchair row, wheelchair spaces could be
+        placed on a vomitory or an aisle. Behind a Cut Curve opening that covers the front end of an
+        aisle, they could block that aisle. With Wheelchair Merge off, they stayed in the air after
+        their row was removed by an opening or by leaving out rows. All of these are fixed, so some
+        bowls have fewer wheelchair spaces. A seat that a corner of a drawn opening cuts into is now
+        left out too.
+      - **Opening Cut** - Where two openings share an axis, seats added by Opening Offsets could be left
+        without a floor, with a railing running through them, and wheelchair spaces could be laid over
+        the other opening. Where an opening removed a vomitory, wheelchair spaces could stand on a floor
+        one row too low. With a Cut before the opening, they could be laid where the bowl had been cut
+        away. These are fixed, so some bowls have fewer wheelchair spaces.
+      - **Rail 3D** - Railings around an opening could hang in the air. They now come down to the
+        underside of the stand, or to the ground when it is close. Nothing is built beyond the back of a
+        tier where an opening runs out through it, and a zone that ends beside an opening no longer adds
+        a second, taller railing there.
+      - **Rail 3D** - A Cut Curve opening that did not reach the first row of a tier, such as a hole in
+        the middle of a stand, or one drawn right beside a telescopic bank, could be left without a
+        railing on that tier, with no message. Railings now stand along every side that has floor next
+        to it. Where a drawn opening reaches the end of a stand, its edges now use Opening Rail Heights
+        instead of Side Heights, as at any other opening.
+      - **Rail 3D** - A railing could stand in the air where two openings with different Rows meet, or
+        where an opening or a vomitory runs through rows left out at the back. These railings are no
+        longer built.
+      - **Rail 3D** - Beside an opening, a railing could be missing or too low in five places: at the
+        end of the rows left behind an opening at the end of a stand, where an opening stops right in
+        front of the rear wheelchair platform, at the last row beside a vomitory-width opening through
+        every row, at an inner corner of a drawn opening, and along the sides of an opening cut into the
+        rows behind a telescopic bank. Railings now stand at full height there.
+      - **Rail 3D** - Where a cut curve runs across several rows at a shallow angle, the railing stayed
+        at one height and could sink below the higher rows. It now follows the rows.
+      - **Rail 3D** - Rear railings are now left out where another tier or a telescopic bank sits right
+        behind, with no drop. Where two joined stands meet at different heights, the higher side now
+        gets a railing for smaller steps too, not only for tall ones.
+      - **Stand 3D Plus** - In documents drawn in feet or meters, and in some of Rhino's Large Objects
+        templates, it could take a very long time, never finish, or leave out an upper tier without a
+        message. These documents now give the same bowl as one drawn in millimeters.
+      - **Stand 3D Plus** - Merged rows and wheelchair platforms could come out as separate pieces
+        instead of part of the stand, and a platform that ends at a corner could be missing. They are
+        now part of the stand.
+      - **Stand 3D Plus** - With rows left out at the front or the back, a plate could cover the field,
+        or a few of the remaining rows could be missing without a message. Both are fixed.
+      - **Stand 3D Plus** - Where an opening ran through to the back of a zone with rear rows left out,
+        most of the stand could be missing in 3D, with no message. Beside openings drawn as a T, an L or
+        a cross, the floor was cut away at the inner corners. Both are fixed.
+      - **Stand 3D Plus** - Next to wheelchair platforms and behind merged rows, a floor could cover the
+        aisle steps or a step could stand too high, and a thin slab could be left across a vomitory
+        passage. These are fixed.
+      - **Stand 3D Plus** - Bowls turned to an odd angle could take much longer to build and come out in
+        pieces. The component could also turn orange over a failed cut, or say that two tiers intersect
+        when they only touch. This no longer happens.
+      - **Stand 3D Plus** - When a bowl was cut by both a smooth closed curve, such as an ellipse, and
+        an open line, the component could keep computing and never finish. It now finishes.
+      - **Stand 3D Plus** - Where decks joined U-shaped vomitories and the bowl was opened along an axis
+        beside them, it could take many minutes, and pieces of the decks could stay separate from the
+        stand. It now builds them as part of the stand, in much less time.
+      - **Stand 3D Plus** - Many of the Telescopic Frames meshes were inside out, so they could look
+        hollow in some renderers. They now face outward.
+      - **Telescopic Seat** - In some banks the step from the top row up to the fixed seats was missing,
+        and on a closed bowl a bank meant to leave one bay open filled that bay too. Both are fixed.
+      - **Seat**, **Custom Seat**, **Cut**, **Section** - When the value wired into Seat Width, Max Seat
+        Width, Tier Enabled, Cut Curve, Keep Side or Tread Lines changed, the component could keep its
+        old result, with no message, until the whole canvas was recomputed. It now updates right away.
+      - **Auto Section**, **Table Section**, **Excel Workbook**, **Google Workbook** - With your own
+        Focal Point wired in next to Field Info, the section could keep facing the field's own focal
+        point, so its C-values were measured from the wrong place. The section now faces your point.
+      - **View Axis**, **Section Analysis**, **C-value Section Check**, **Seat Map**, **C-value
+        Map** - In Rhino files with a scaled annotation style, such as the Large Objects templates, text
+        came out many times too large. It is now drawn at its real height, the one you give in Text
+        Height.
+
+      Older files keep their wires and values. When one opens, Grasshopper may show a message that an input
+      parameter is missing, because Axis and View Axis have new inputs. The file is fine, and the message
+      goes away once you save it.
+
+      Some results change when older files recalculate, even with Arc Rows off. With a freeform start
+      line, a closed one that begins in the middle of a side or an arc, or one with an arc split in two,
+      the number of axes and their numbers can be different, so check the numbers given to Bowl Zone,
+      Cut, Opening Cut and the others. Seat counts can change beside vomitories at round and chamfered
+      corners, where a vomitory meets Min Clearance exactly, where an opening or a cut removes a
+      vomitory, at the corners of an opening drawn with a curve, where two openings with Opening Offsets
+      share an axis, in zones that leave out rows, and on Custom Seat with aisle steps drawn by hand.
+      Aisle steps are drawn in their new shape where rows bend, and railings change around openings,
+      behind tiers and where stands meet. Seats right beside a new railing can get a lower C-value, and
+      C-values change on sections with your own Focal Point wired in next to Field Info. In documents
+      drawn in feet or meters, seat counts, aisle steps and the stand itself can change. Bowls with
+      merged rows, wheelchair platforms at vomitories or telescopic banks can change too, and wheelchair
+      counts can drop where an opening or left-out rows reach the wheelchair row.
+
+      In Rhino files with a scaled annotation style, text gets smaller. If you typed small numbers in Text
+      Height to make up for the scale, clear them and the default size works again.
+
   - version: "1.3.4"
     date: "2026-12-18"
     title: Flip Z for drawn sections, stairs at zone edges and telescopic banks

@@ -12,7 +12,7 @@
      ],
      "group": "bowl-section-1",
      "page": "01-plan",
-     "checked": "2026-12-18",
+     "checked": "2026-12-28",
      "summary": "Draws the playing field outline for a sport and the focal point every sightline is measured to. Start here — the rest of the chain hangs off Field Info.",
      "inputs": [
       {
@@ -509,7 +509,7 @@
      ],
      "group": "bowl-section-1",
      "page": "01-plan",
-     "checked": "2026-12-18",
+     "checked": "2026-12-28",
      "summary": "Start line for the front row, offset outward from the field edge by a long-side and a short-side distance. Optional rounded or chamfered corners.",
      "inputs": [
       {
@@ -887,7 +887,7 @@
      ],
      "group": "bowl-section-1",
      "page": "01-plan",
-     "checked": "2026-12-18",
+     "checked": "2026-12-28",
      "summary": "Start line as a capsule - two equal semicircles joined by straight sides. The classic athletics track outline.",
      "inputs": [
       {
@@ -1209,7 +1209,7 @@
      ],
      "group": "bowl-section-1",
      "page": "01-plan",
-     "checked": "2026-12-18",
+     "checked": "2026-12-28",
      "summary": "Start line as an oval around the field — four tangent arcs, or a true ellipse. Use when the bowl has no straight sides.",
      "inputs": [
       {
@@ -1615,7 +1615,7 @@
      ],
      "group": "bowl-section-1",
      "page": "01-plan",
-     "checked": "2026-12-18",
+     "checked": "2026-12-28",
      "summary": "Start line taken from a curve you draw - aligned to the field frame for a preset field, used as drawn for a custom field. Use when no preset shape fits. An open curve gives a stand with two free ends.",
      "inputs": [
       {
@@ -1853,7 +1853,7 @@
      ],
      "group": "bowl-section-1",
      "page": "01-plan",
-     "checked": "2026-12-18",
+     "checked": "2026-12-28",
      "summary": "Divides the start line into the planes each stand section is placed on. Straight runs are split by an even module, arcs by a fixed count — so section spacing follows the shape.",
      "inputs": [
       {
@@ -1962,6 +1962,19 @@
       },
       {
        "index": 8,
+       "name": "Arc Rows",
+       "nick": "",
+       "ghType": "Boolean",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": "false",
+       "desc": "On = rows follow the curved parts of the start line (arcs, ellipses, smooth curves), and the sections where a curve ends line up with the straight runs. Off = straight rows between sections (default false)",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 9,
        "name": "Panel Values",
        "nick": "Panel",
        "ghType": "Object",
@@ -2069,19 +2082,20 @@
       "custom-seat",
       "bowl-zone",
       "stand-3d",
+      "grid-lines",
       "view-axis"
      ],
      "tier": "core",
      "figure": {
-      "w": 1050,
-      "h": 639,
+      "w": 1056,
+      "h": 706,
       "callW": 340,
       "callH": 63,
       "lead": 88,
       "imgX": 428,
-      "imgY": 178,
-      "imgW": 194,
-      "imgH": 282,
+      "imgY": 197,
+      "imgW": 200,
+      "imgH": 312,
       "img": "/assets/img/antlion/components/axis.png",
       "pending": false,
       "ports": [
@@ -2097,8 +2111,8 @@
         "callX": 0,
         "callY": 20,
         "gripX": 434,
-        "gripY": 199,
-        "d": "M340 51 H354 L422 199 H434"
+        "gripY": 218,
+        "d": "M340 51 H354 L422 218 H434"
        },
        {
         "side": "in",
@@ -2112,8 +2126,8 @@
         "callX": 0,
         "callY": 87,
         "gripX": 434,
-        "gripY": 229,
-        "d": "M340 118 H354 L422 229 H434"
+        "gripY": 248,
+        "d": "M340 118 H354 L422 248 H434"
        },
        {
         "side": "in",
@@ -2127,8 +2141,8 @@
         "callX": 0,
         "callY": 154,
         "gripX": 434,
-        "gripY": 259,
-        "d": "M340 185 H354 L422 259 H434"
+        "gripY": 278,
+        "d": "M340 185 H354 L422 278 H434"
        },
        {
         "side": "in",
@@ -2142,8 +2156,8 @@
         "callX": 0,
         "callY": 221,
         "gripX": 434,
-        "gripY": 289,
-        "d": "M340 252 H354 L422 289 H434"
+        "gripY": 308,
+        "d": "M340 252 H354 L422 308 H434"
        },
        {
         "side": "in",
@@ -2157,8 +2171,8 @@
         "callX": 0,
         "callY": 288,
         "gripX": 434,
-        "gripY": 319,
-        "d": "M340 319 H434"
+        "gripY": 338,
+        "d": "M340 319 H354 L422 338 H434"
        },
        {
         "side": "in",
@@ -2172,8 +2186,8 @@
         "callX": 0,
         "callY": 355,
         "gripX": 434,
-        "gripY": 349,
-        "d": "M340 386 H354 L422 349 H434"
+        "gripY": 368,
+        "d": "M340 386 H354 L422 368 H434"
        },
        {
         "side": "in",
@@ -2187,8 +2201,8 @@
         "callX": 0,
         "callY": 422,
         "gripX": 434,
-        "gripY": 379,
-        "d": "M340 453 H354 L422 379 H434"
+        "gripY": 398,
+        "d": "M340 453 H354 L422 398 H434"
        },
        {
         "side": "in",
@@ -2202,12 +2216,27 @@
         "callX": 0,
         "callY": 489,
         "gripX": 434,
-        "gripY": 409,
-        "d": "M340 520 H354 L422 409 H434"
+        "gripY": 428,
+        "d": "M340 520 H354 L422 428 H434"
        },
        {
         "side": "in",
         "index": 8,
+        "name": "Arc Rows",
+        "nick": "",
+        "ghType": "Boolean",
+        "access": "item",
+        "flow": false,
+        "blurb": "On = rows follow the curved parts of the start line (arcs, ellipses, smooth curves), and the sections where a…",
+        "callX": 0,
+        "callY": 556,
+        "gripX": 434,
+        "gripY": 458,
+        "d": "M340 587 H354 L422 458 H434"
+       },
+       {
+        "side": "in",
+        "index": 9,
         "name": "Panel Values",
         "nick": "Panel",
         "ghType": "Object",
@@ -2215,10 +2244,10 @@
         "flow": false,
         "blurb": "Every value from Input Panel, as one bundle",
         "callX": 0,
-        "callY": 556,
+        "callY": 623,
         "gripX": 434,
-        "gripY": 439,
-        "d": "M340 587 H354 L422 439 H434"
+        "gripY": 488,
+        "d": "M340 654 H354 L422 488 H434"
        },
        {
         "side": "out",
@@ -2229,11 +2258,11 @@
         "access": "item",
         "flow": true,
         "blurb": "The axis system as one object",
-        "callX": 710,
-        "callY": 174,
-        "gripX": 616,
-        "gripY": 206,
-        "d": "M710 205 H696 L628 206 H616"
+        "callX": 716,
+        "callY": 196,
+        "gripX": 622,
+        "gripY": 227,
+        "d": "M716 227 H622"
        },
        {
         "side": "out",
@@ -2244,11 +2273,11 @@
         "access": "item",
         "flow": false,
         "blurb": "The faceted line the stand is built on",
-        "callX": 710,
-        "callY": 242,
-        "gripX": 616,
-        "gripY": 252,
-        "d": "M710 273 H696 L628 252 H616"
+        "callX": 716,
+        "callY": 262,
+        "gripX": 622,
+        "gripY": 277,
+        "d": "M716 293 H702 L634 277 H622"
        },
        {
         "side": "out",
@@ -2259,11 +2288,11 @@
         "access": "list",
         "flow": false,
         "blurb": "One point per axis, sitting on the start line",
-        "callX": 710,
-        "callY": 308,
-        "gripX": 616,
-        "gripY": 296,
-        "d": "M710 339 H696 L628 296 H616"
+        "callX": 716,
+        "callY": 330,
+        "gripX": 622,
+        "gripY": 326,
+        "d": "M716 361 H702 L634 326 H622"
        },
        {
         "side": "out",
@@ -2274,11 +2303,11 @@
         "access": "list",
         "flow": false,
         "blurb": "One plane per axis",
-        "callX": 710,
-        "callY": 376,
-        "gripX": 616,
-        "gripY": 342,
-        "d": "M710 407 H696 L628 342 H616"
+        "callX": 716,
+        "callY": 396,
+        "gripX": 622,
+        "gripY": 377,
+        "d": "M716 427 H702 L634 377 H622"
        },
        {
         "side": "out",
@@ -2289,11 +2318,11 @@
         "access": "list",
         "flow": false,
         "blurb": "Preview line at each axis, for checking direction and spacing",
-        "callX": 710,
-        "callY": 442,
-        "gripX": 616,
-        "gripY": 386,
-        "d": "M710 473 H696 L628 386 H616"
+        "callX": 716,
+        "callY": 464,
+        "gripX": 622,
+        "gripY": 427,
+        "d": "M716 495 H702 L634 427 H622"
        },
        {
         "side": "out",
@@ -2304,11 +2333,11 @@
         "access": "item",
         "flow": false,
         "blurb": "Developer diagnostic output for tracking down bugs",
-        "callX": 710,
-        "callY": 510,
-        "gripX": 616,
-        "gripY": 432,
-        "d": "M710 541 H696 L628 432 H616"
+        "callX": 716,
+        "callY": 530,
+        "gripX": 622,
+        "gripY": 476,
+        "d": "M716 561 H702 L634 476 H622"
        }
       ]
      },
@@ -2325,7 +2354,7 @@
      ],
      "group": "bowl-section-1",
      "page": "01-plan",
-     "checked": "2026-12-18",
+     "checked": "2026-12-28",
      "summary": "Section placement planes from axis curves you draw yourself. Each curve's crossing with the start line becomes an axis, numbered along the start line - those numbers are what Cut refers to.",
      "inputs": [
       {
@@ -2377,6 +2406,19 @@
        "dropdown": false,
        "default": "5000 mm / 200 in",
        "desc": "Length of the preview line drawn at each axis. Display only (default 5000 mm)",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 4,
+       "name": "Arc Rows",
+       "nick": "",
+       "ghType": "Boolean",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": "false",
+       "desc": "On = rows follow the curved parts of the start line (arcs, ellipses, smooth curves), and your axes there turn square to the curve. Off = straight rows between sections (default false)",
        "flow": false,
        "type": null
       }
@@ -2476,18 +2518,19 @@
       "custom-seat",
       "bowl-zone",
       "stand-3d",
+      "grid-lines",
       "view-axis"
      ],
      "tier": "core",
      "figure": {
-      "w": 1038,
+      "w": 1056,
       "h": 438,
       "callW": 340,
       "callH": 63,
       "lead": 88,
       "imgX": 428,
       "imgY": 123,
-      "imgW": 182,
+      "imgW": 200,
       "imgH": 192,
       "img": "/assets/img/antlion/components/custom-axis.png",
       "pending": false,
@@ -2502,10 +2545,10 @@
         "flow": true,
         "blurb": "The start line from any Startline component",
         "callX": 0,
-        "callY": 120,
+        "callY": 87,
         "gripX": 434,
-        "gripY": 151,
-        "d": "M340 151 H434"
+        "gripY": 147,
+        "d": "M340 118 H354 L422 147 H434"
        },
        {
         "side": "in",
@@ -2517,10 +2560,10 @@
         "flow": false,
         "blurb": "Cross your curves with this instead",
         "callX": 0,
-        "callY": 186,
+        "callY": 154,
         "gripX": 434,
-        "gripY": 197,
-        "d": "M340 217 H354 L422 197 H434"
+        "gripY": 183,
+        "d": "M340 185 H354 L422 183 H434"
        },
        {
         "side": "in",
@@ -2532,10 +2575,10 @@
         "flow": false,
         "blurb": "Your axis curves, each crossing the start line",
         "callX": 0,
-        "callY": 254,
+        "callY": 221,
         "gripX": 434,
-        "gripY": 241,
-        "d": "M340 285 H354 L422 241 H434"
+        "gripY": 219,
+        "d": "M340 252 H354 L422 219 H434"
        },
        {
         "side": "in",
@@ -2547,10 +2590,25 @@
         "flow": false,
         "blurb": "Length of the preview line drawn at each axis",
         "callX": 0,
-        "callY": 320,
+        "callY": 288,
         "gripX": 434,
-        "gripY": 287,
-        "d": "M340 351 H354 L422 287 H434"
+        "gripY": 255,
+        "d": "M340 319 H354 L422 255 H434"
+       },
+       {
+        "side": "in",
+        "index": 4,
+        "name": "Arc Rows",
+        "nick": "",
+        "ghType": "Boolean",
+        "access": "item",
+        "flow": false,
+        "blurb": "On = rows follow the curved parts of the start line (arcs, ellipses, smooth curves), and your axes there turn…",
+        "callX": 0,
+        "callY": 355,
+        "gripX": 434,
+        "gripY": 291,
+        "d": "M340 386 H354 L422 291 H434"
        },
        {
         "side": "out",
@@ -2561,11 +2619,11 @@
         "access": "item",
         "flow": true,
         "blurb": "The axis system as one object",
-        "callX": 698,
+        "callX": 716,
         "callY": 20,
-        "gripX": 604,
+        "gripX": 622,
         "gripY": 144,
-        "d": "M698 51 H684 L616 144 H604"
+        "d": "M716 51 H702 L634 144 H622"
        },
        {
         "side": "out",
@@ -2576,11 +2634,11 @@
         "access": "item",
         "flow": false,
         "blurb": "The faceted line the stand is built on",
-        "callX": 698,
+        "callX": 716,
         "callY": 87,
-        "gripX": 604,
+        "gripX": 622,
         "gripY": 174,
-        "d": "M698 118 H684 L616 174 H604"
+        "d": "M716 118 H702 L634 174 H622"
        },
        {
         "side": "out",
@@ -2591,11 +2649,11 @@
         "access": "list",
         "flow": false,
         "blurb": "One point per axis, numbered along the start line",
-        "callX": 698,
+        "callX": 716,
         "callY": 154,
-        "gripX": 604,
+        "gripX": 622,
         "gripY": 204,
-        "d": "M698 185 H684 L616 204 H604"
+        "d": "M716 185 H702 L634 204 H622"
        },
        {
         "side": "out",
@@ -2606,11 +2664,11 @@
         "access": "list",
         "flow": false,
         "blurb": "One plane per axis",
-        "callX": 698,
+        "callX": 716,
         "callY": 221,
-        "gripX": 604,
+        "gripX": 622,
         "gripY": 234,
-        "d": "M698 252 H684 L616 234 H604"
+        "d": "M716 252 H702 L634 234 H622"
        },
        {
         "side": "out",
@@ -2621,11 +2679,11 @@
         "access": "list",
         "flow": false,
         "blurb": "Preview line at each axis, for checking direction and spacing",
-        "callX": 698,
+        "callX": 716,
         "callY": 288,
-        "gripX": 604,
+        "gripX": 622,
         "gripY": 264,
-        "d": "M698 319 H684 L616 264 H604"
+        "d": "M716 319 H702 L634 264 H622"
        },
        {
         "side": "out",
@@ -2636,11 +2694,11 @@
         "access": "item",
         "flow": false,
         "blurb": "Developer diagnostic output for tracking down bugs",
-        "callX": 698,
+        "callX": 716,
         "callY": 355,
-        "gripX": 604,
+        "gripX": 622,
         "gripY": 294,
-        "d": "M698 386 H684 L616 294 H604"
+        "d": "M716 386 H702 L634 294 H622"
        }
       ]
      },
@@ -2657,7 +2715,7 @@
      ],
      "group": "bowl-section-2",
      "page": "02-section",
-     "checked": "2026-12-18",
+     "checked": "2026-12-16",
      "summary": "Turns the tread lines you draw into a tier section — rows, nosing and eye points, and the closed profile the stand is swept from. Draw one line per step; the component sorts them and works out the tiers.",
      "inputs": [
       {
@@ -2888,17 +2946,17 @@
      ],
      "tier": "core",
      "figure": {
-      "w": 1056,
+      "w": 1038,
       "h": 773,
       "callW": 340,
       "callH": 63,
       "lead": 88,
       "imgX": 428,
-      "imgY": 200,
-      "imgW": 200,
-      "imgH": 374,
-      "img": "",
-      "pending": true,
+      "imgY": 216,
+      "imgW": 182,
+      "imgH": 342,
+      "img": "/assets/img/antlion/components/section.png",
+      "pending": false,
       "ports": [
        {
         "side": "in",
@@ -2911,9 +2969,9 @@
         "blurb": "One line per step, at least two per tier, all in one plane",
         "callX": 0,
         "callY": 20,
-        "gripX": 428,
-        "gripY": 217,
-        "d": "M340 51 H354 L416 217 H428"
+        "gripX": 434,
+        "gripY": 237,
+        "d": "M340 51 H354 L422 237 H434"
        },
        {
         "side": "in",
@@ -2926,9 +2984,9 @@
         "blurb": "The field, straight from Field",
         "callX": 0,
         "callY": 87,
-        "gripX": 428,
-        "gripY": 251,
-        "d": "M340 118 H354 L416 251 H428"
+        "gripX": 434,
+        "gripY": 267,
+        "d": "M340 118 H354 L422 267 H434"
        },
        {
         "side": "in",
@@ -2941,9 +2999,9 @@
         "blurb": "Aim the sightlines somewhere else",
         "callX": 0,
         "callY": 154,
-        "gripX": 428,
-        "gripY": 285,
-        "d": "M340 185 H354 L416 285 H428"
+        "gripX": 434,
+        "gripY": 297,
+        "d": "M340 185 H354 L422 297 H434"
        },
        {
         "side": "in",
@@ -2956,9 +3014,9 @@
         "blurb": "The faceted line the stand is built on",
         "callX": 0,
         "callY": 221,
-        "gripX": 428,
-        "gripY": 319,
-        "d": "M340 252 H354 L416 319 H428"
+        "gripX": 434,
+        "gripY": 327,
+        "d": "M340 252 H354 L422 327 H434"
        },
        {
         "side": "in",
@@ -2971,9 +3029,9 @@
         "blurb": "How far back from the nosing a seated spectator's eye sits",
         "callX": 0,
         "callY": 288,
-        "gripX": 428,
-        "gripY": 353,
-        "d": "M340 319 H354 L416 353 H428"
+        "gripX": 434,
+        "gripY": 357,
+        "d": "M340 319 H354 L422 357 H434"
        },
        {
         "side": "in",
@@ -2986,9 +3044,9 @@
         "blurb": "Eye height above the tread, seated spectator",
         "callX": 0,
         "callY": 355,
-        "gripX": 428,
+        "gripX": 434,
         "gripY": 387,
-        "d": "M340 386 H354 L416 387 H428"
+        "d": "M340 386 H354 L422 387 H434"
        },
        {
         "side": "in",
@@ -3001,9 +3059,9 @@
         "blurb": "Height of the first step above field level",
         "callX": 0,
         "callY": 422,
-        "gripX": 428,
-        "gripY": 421,
-        "d": "M340 453 H354 L416 421 H428"
+        "gripX": 434,
+        "gripY": 417,
+        "d": "M340 453 H354 L422 417 H434"
        },
        {
         "side": "in",
@@ -3016,9 +3074,9 @@
         "blurb": "Thickness of the stand slab under the treads",
         "callX": 0,
         "callY": 489,
-        "gripX": 428,
-        "gripY": 455,
-        "d": "M340 520 H354 L416 455 H428"
+        "gripX": 434,
+        "gripY": 447,
+        "d": "M340 520 H354 L422 447 H434"
        },
        {
         "side": "in",
@@ -3031,9 +3089,9 @@
         "blurb": "Thickness of the riser legs, measured back from each riser face",
         "callX": 0,
         "callY": 556,
-        "gripX": 428,
-        "gripY": 489,
-        "d": "M340 587 H354 L416 489 H428"
+        "gripX": 434,
+        "gripY": 477,
+        "d": "M340 587 H354 L422 477 H434"
        },
        {
         "side": "in",
@@ -3046,9 +3104,9 @@
         "blurb": "Show the section drawing standing up where the stand will be, instead of back where you drew it",
         "callX": 0,
         "callY": 623,
-        "gripX": 428,
-        "gripY": 523,
-        "d": "M340 654 H354 L416 523 H428"
+        "gripX": 434,
+        "gripY": 507,
+        "d": "M340 654 H354 L422 507 H434"
        },
        {
         "side": "in",
@@ -3061,9 +3119,9 @@
         "blurb": "Every value from Input Panel, as one bundle",
         "callX": 0,
         "callY": 690,
-        "gripX": 428,
-        "gripY": 557,
-        "d": "M340 721 H354 L416 557 H428"
+        "gripX": 434,
+        "gripY": 537,
+        "d": "M340 721 H354 L422 537 H434"
        },
        {
         "side": "out",
@@ -3074,11 +3132,11 @@
         "access": "list",
         "flow": true,
         "blurb": "One section object per tier",
-        "callX": 716,
-        "callY": 206,
-        "gripX": 628,
-        "gripY": 237,
-        "d": "M716 237 H628"
+        "callX": 698,
+        "callY": 224,
+        "gripX": 604,
+        "gripY": 255,
+        "d": "M698 255 H604"
        },
        {
         "side": "out",
@@ -3089,11 +3147,11 @@
         "access": "list",
         "flow": false,
         "blurb": "The stepped line along the tread tops, one per tier",
-        "callX": 716,
-        "callY": 280,
-        "gripX": 628,
-        "gripY": 312,
-        "d": "M716 311 H702 L640 312 H628"
+        "callX": 698,
+        "callY": 290,
+        "gripX": 604,
+        "gripY": 321,
+        "d": "M698 321 H604"
        },
        {
         "side": "out",
@@ -3104,11 +3162,11 @@
         "access": "list",
         "flow": false,
         "blurb": "The closed profile per tier",
-        "callX": 716,
-        "callY": 356,
-        "gripX": 628,
+        "callX": 698,
+        "callY": 358,
+        "gripX": 604,
         "gripY": 387,
-        "d": "M716 387 H628"
+        "d": "M698 389 H684 L616 387 H604"
        },
        {
         "side": "out",
@@ -3119,11 +3177,11 @@
         "access": "list",
         "flow": false,
         "blurb": "Eye point of every row, all tiers",
-        "callX": 716,
-        "callY": 430,
-        "gripX": 628,
-        "gripY": 461,
-        "d": "M716 461 H628"
+        "callX": 698,
+        "callY": 424,
+        "gripX": 604,
+        "gripY": 453,
+        "d": "M698 455 H684 L616 453 H604"
        },
        {
         "side": "out",
@@ -3134,11 +3192,11 @@
         "access": "item",
         "flow": false,
         "blurb": "Developer diagnostic output for tracking down bugs",
-        "callX": 716,
-        "callY": 504,
-        "gripX": 628,
-        "gripY": 536,
-        "d": "M716 535 H702 L640 536 H628"
+        "callX": 698,
+        "callY": 492,
+        "gripX": 604,
+        "gripY": 519,
+        "d": "M698 523 H684 L616 519 H604"
        }
       ]
      },
@@ -3155,7 +3213,7 @@
      ],
      "group": "bowl-section-2",
      "page": "02-section",
-     "checked": "2026-12-18",
+     "checked": "2026-12-16",
      "summary": "Works out the risers for you. Give it the tread depths and the minimum C-value you want to hold, and it raises each step by the smallest Riser Step increment that still clears that C-value - the shallowest bowl that meets the target. The front row starts on the base line - the start line as the axes facet it - so wire the same field, focal point and Base Line that Section takes. Bake tread_lines if you want to fine-tune the steps by hand in Section afterwards.",
      "inputs": [
       {
@@ -4437,7 +4495,7 @@
      ],
      "group": "bowl-section-2",
      "page": "02-section",
-     "checked": "2026-12-18",
+     "checked": "2026-12-16",
      "summary": "Adds the things a bare section does not have: the front barrier or handrail, accessible (wheelchair) rows, and the sightline check over the barrier. Sits between Section and Stand 2D — pure section geometry stays in Section.",
      "inputs": [
       {
@@ -5104,7 +5162,7 @@
      ],
      "group": "bowl-section-2",
      "page": "02-section",
-     "checked": "2026-12-18",
+     "checked": "2026-12-16",
      "summary": "Keeps the main section and changes it inside a zone, tier by tier - leaves out rows at the front or the back, merges every two rows into one deep row, or both. The rows that stay do not move, so one chain builds the whole bowl and follows the main section. For changes in several zones, give each zone its own Section Variant on the same main sections, merge them, and wire the result into Combine Sections. For a stand with other risers, take a second Auto Section (with Main Section) through its own Section Plus, set ZONE_ONLY here, and join it with the main sections in Combine Sections.",
      "inputs": [
       {
@@ -5689,7 +5747,7 @@
      ],
      "group": "bowl-section-2",
      "page": "02-section",
-     "checked": "2026-12-18",
+     "checked": "2026-12-16",
      "summary": "Builds the tier sections from the numbers in your workbook instead of lines you draw. Wire the book from Table In, plus the same field, focal point and Base Line that Section takes. The barrier settings live in the workbook too, so this one component does what Section and Section Plus do together - the outputs are the same.",
      "inputs": [
       {
@@ -5897,17 +5955,17 @@
      ],
      "tier": "core",
      "figure": {
-      "w": 1056,
+      "w": 1028,
       "h": 572,
       "callW": 340,
       "callH": 63,
       "lead": 88,
       "imgX": 428,
-      "imgY": 150,
-      "imgW": 200,
-      "imgH": 272,
-      "img": "",
-      "pending": true,
+      "imgY": 160,
+      "imgW": 172,
+      "imgH": 252,
+      "img": "/assets/img/antlion/components/table-section.png",
+      "pending": false,
       "ports": [
        {
         "side": "in",
@@ -5919,10 +5977,10 @@
         "flow": true,
         "blurb": "Wire from Table In",
         "callX": 0,
-        "callY": 140,
-        "gripX": 428,
-        "gripY": 172,
-        "d": "M340 171 H354 L416 172 H428"
+        "callY": 154,
+        "gripX": 434,
+        "gripY": 186,
+        "d": "M340 185 H354 L422 186 H434"
        },
        {
         "side": "in",
@@ -5934,10 +5992,10 @@
         "flow": true,
         "blurb": "The field, straight from Field",
         "callX": 0,
-        "callY": 208,
-        "gripX": 428,
-        "gripY": 218,
-        "d": "M340 239 H354 L416 218 H428"
+        "callY": 221,
+        "gripX": 434,
+        "gripY": 224,
+        "d": "M340 252 H354 L422 224 H434"
        },
        {
         "side": "in",
@@ -5949,10 +6007,10 @@
         "flow": false,
         "blurb": "Aim the sightlines somewhere else",
         "callX": 0,
-        "callY": 274,
-        "gripX": 428,
-        "gripY": 263,
-        "d": "M340 305 H354 L416 263 H428"
+        "callY": 288,
+        "gripX": 434,
+        "gripY": 265,
+        "d": "M340 319 H354 L422 265 H434"
        },
        {
         "side": "in",
@@ -5964,10 +6022,10 @@
         "flow": false,
         "blurb": "The faceted line the stand is built on",
         "callX": 0,
-        "callY": 342,
-        "gripX": 428,
-        "gripY": 308,
-        "d": "M340 373 H354 L416 308 H428"
+        "callY": 355,
+        "gripX": 434,
+        "gripY": 306,
+        "d": "M340 386 H354 L422 306 H434"
        },
        {
         "side": "in",
@@ -5979,10 +6037,10 @@
         "flow": false,
         "blurb": "Show the section drawing standing up where the stand will be, instead of laid flat in plan",
         "callX": 0,
-        "callY": 408,
-        "gripX": 428,
-        "gripY": 354,
-        "d": "M340 439 H354 L416 354 H428"
+        "callY": 422,
+        "gripX": 434,
+        "gripY": 344,
+        "d": "M340 453 H354 L422 344 H434"
        },
        {
         "side": "in",
@@ -5994,10 +6052,10 @@
         "flow": false,
         "blurb": "Every value from Input Panel, as one bundle",
         "callX": 0,
-        "callY": 476,
-        "gripX": 428,
-        "gripY": 399,
-        "d": "M340 507 H354 L416 399 H428"
+        "callY": 489,
+        "gripX": 434,
+        "gripY": 385,
+        "d": "M340 520 H354 L422 385 H434"
        },
        {
         "side": "out",
@@ -6008,11 +6066,11 @@
         "access": "list",
         "flow": true,
         "blurb": "The tier sections, with the barrier and any accessible rows written in",
-        "callX": 716,
+        "callX": 688,
         "callY": 20,
-        "gripX": 628,
-        "gripY": 167,
-        "d": "M716 51 H702 L640 167 H628"
+        "gripX": 594,
+        "gripY": 181,
+        "d": "M688 51 H674 L606 181 H594"
        },
        {
         "side": "out",
@@ -6023,11 +6081,11 @@
         "access": "list",
         "flow": false,
         "blurb": "The barrier itself, one closed section curve per tier",
-        "callX": 716,
+        "callX": 688,
         "callY": 87,
-        "gripX": 628,
-        "gripY": 201,
-        "d": "M716 118 H702 L640 201 H628"
+        "gripX": 594,
+        "gripY": 211,
+        "d": "M688 118 H674 L606 211 H594"
        },
        {
         "side": "out",
@@ -6038,11 +6096,11 @@
         "access": "list",
         "flow": false,
         "blurb": "Tread-top stepped line, after the front row was pulled back for the barrier",
-        "callX": 716,
+        "callX": 688,
         "callY": 154,
-        "gripX": 628,
-        "gripY": 235,
-        "d": "M716 185 H702 L640 235 H628"
+        "gripX": 594,
+        "gripY": 241,
+        "d": "M688 185 H674 L606 241 H594"
        },
        {
         "side": "out",
@@ -6053,11 +6111,11 @@
         "access": "list",
         "flow": false,
         "blurb": "The closed profile the stand is swept from",
-        "callX": 716,
+        "callX": 688,
         "callY": 221,
-        "gripX": 628,
-        "gripY": 269,
-        "d": "M716 252 H702 L640 269 H628"
+        "gripX": 594,
+        "gripY": 271,
+        "d": "M688 252 H674 L606 271 H594"
        },
        {
         "side": "out",
@@ -6068,11 +6126,11 @@
         "access": "list",
         "flow": false,
         "blurb": "Eye point of every row, all tiers",
-        "callX": 716,
+        "callX": 688,
         "callY": 288,
-        "gripX": 628,
-        "gripY": 303,
-        "d": "M716 319 H702 L640 303 H628"
+        "gripX": 594,
+        "gripY": 301,
+        "d": "M688 319 H674 L606 301 H594"
        },
        {
         "side": "out",
@@ -6083,11 +6141,11 @@
         "access": "list",
         "flow": false,
         "blurb": "The lines behind the barrier sightline check",
-        "callX": 716,
+        "callX": 688,
         "callY": 355,
-        "gripX": 628,
-        "gripY": 337,
-        "d": "M716 386 H702 L640 337 H628"
+        "gripX": 594,
+        "gripY": 331,
+        "d": "M688 386 H674 L606 331 H594"
        },
        {
         "side": "out",
@@ -6098,11 +6156,11 @@
         "access": "list",
         "flow": false,
         "blurb": "Tread-top line through an accessible platform, one per wheelchair tier",
-        "callX": 716,
+        "callX": 688,
         "callY": 422,
-        "gripX": 628,
-        "gripY": 371,
-        "d": "M716 453 H702 L640 371 H628"
+        "gripX": 594,
+        "gripY": 361,
+        "d": "M688 453 H674 L606 361 H594"
        },
        {
         "side": "out",
@@ -6113,11 +6171,11 @@
         "access": "item",
         "flow": false,
         "blurb": "Developer diagnostic output for tracking down bugs",
-        "callX": 716,
+        "callX": 688,
         "callY": 489,
-        "gripX": 628,
-        "gripY": 405,
-        "d": "M716 520 H702 L640 405 H628"
+        "gripX": 594,
+        "gripY": 391,
+        "d": "M688 520 H674 L606 391 H594"
        }
       ]
      },
@@ -6134,7 +6192,7 @@
      ],
      "group": "bowl-section-2",
      "page": "02-section",
-     "checked": "2026-12-18",
+     "checked": "2026-12-16",
      "summary": "Telescopic seating banks - rows that fold into a stack and pull out again, set in front of a fixed stand or a wall. Each zone from Bowl Zone gets its own bank; with no zones the whole axis is one bank. The C-values set one riser per bank, as on telescopic products, and the riser stays between Minimum Riser and Maximum Riser. Pick a configuration per zone - open, front rows folded or folded away - check the banks here in section, then wire Stand Sections through Section Plus into Combine Sections with the fixed stand's sections: each bank carries its own place, so one chain builds the whole bowl. Rail 3D sets open steel guards at each bank where the drop asks for them, and Opening Cut cuts passages through a bank; Vomitory leaves banks alone. Stand 3D Plus builds each bank's steel frame after any cuts; Folded Bodies here shows where each bank goes when folded away.",
      "inputs": [
       {
@@ -7110,7 +7168,7 @@
      ],
      "group": "bowl-section-2",
      "page": "02-section",
-     "checked": "2026-12-18",
+     "checked": "2026-12-16",
      "summary": "Gathers every set of sections for one chain. Variants of the same main section become one set. Sections that Section Variant keeps to a zone (ZONE_ONLY) become one branch per zone, and sections with no zone take the rest of the bowl. Wire the output into Stand 2D: the chain runs once per branch, Seat keeps each branch to its zone, and Assemble Bowl joins them.",
      "inputs": [
       {
@@ -7274,7 +7332,7 @@
      ],
      "group": "bowl-section-2",
      "page": "02-section",
-     "checked": "2026-12-18",
+     "checked": "2026-12-16",
      "summary": "Gives a tier its own front line in plan. Draw where each upper tier starts - its front edge on the drawing - and every axis plane moves that tier out to the curve, so the sides, ends and corners can sit at different distances while one chain builds the whole bowl. Wire it between Section Plus and Stand 2D, with the same Axis. Heights stay as the section has them.",
      "inputs": [
       {
@@ -7524,7 +7582,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-18",
+     "checked": "2026-12-26",
      "summary": "Sweeps each tier section around the axis planes and flattens it into tread rings in plan. Everything downstream — seats, vomitories, cuts — works on these rings.",
      "inputs": [
       {
@@ -7639,6 +7697,7 @@
       "custom-seat",
       "stand-3d",
       "section-analysis",
+      "grid-lines",
       "view-axis"
      ],
      "tier": "core",
@@ -7775,7 +7834,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-18",
+     "checked": "2026-12-26",
      "summary": "Places the vomitories — the tunnels spectators enter the bowl through — in the tread rings, and sets how each one gets down to the concourse: flat, stepped, stair or ramp.",
      "inputs": [
       {
@@ -8202,6 +8261,7 @@
       "custom-seat",
       "stand-3d",
       "section-analysis",
+      "grid-lines",
       "view-axis"
      ],
      "tier": "core",
@@ -8698,7 +8758,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-18",
+     "checked": "2026-12-26",
      "summary": "Fills the tread rings with seats, breaking each row at the vomitories and aisles, and flags rows that break the egress limits. Wheelchair spaces are placed here too.",
      "inputs": [
       {
@@ -9682,7 +9742,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-18",
+     "checked": "2026-12-26",
      "summary": "Same seat placement as Seat, but the vomitories, aisles and even the seats come from curves you draw instead of being generated. Use it where the automatic layout cannot express what you want. With telescopic banks from Telescopic Section, the trees follow Stand 2D - one branch {part;tier} per bank and tier - the same for a bowl put together from Section Variant zones. A tier, bank or part you give no curves at all is laid out automatically, the same as Seat - unless you give no curves anywhere.",
      "inputs": [
       {
@@ -10209,7 +10269,7 @@
         "ghType": "Object",
         "access": "item",
         "flow": true,
-        "blurb": "Optional",
+        "blurb": "How each tier gets down to the concourse",
         "callX": 0,
         "callY": 221,
         "gripX": 434,
@@ -10666,7 +10726,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-18",
+     "checked": "2026-12-26",
      "summary": "Names one zone of the bowl - spans between axis numbers, read off View Axis the same way as Cut. It builds nothing by itself. On Seat and Custom Seat it only puts seats in or takes them out - no wheelchair places, empty front or top rows, its own seat width - and never changes the stand or the vomitory mouths; merge as many zones as you like into Zones there. Cut and Section Variant read only its span - Section Variant is where rows of the stand itself are left out or merged.",
      "inputs": [
       {
@@ -10940,7 +11000,7 @@
         "ghType": "Object",
         "access": "item",
         "flow": true,
-        "blurb": "Optional",
+        "blurb": "The axis system, to check the numbers, preview the zone's ends and work out Inverted Zone",
         "callX": 0,
         "callY": 20,
         "gripX": 434,
@@ -11217,7 +11277,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-18",
+     "checked": "2026-12-26",
      "summary": "Leaves the seats inside closed curves empty, after Seat. Only the seats go - treads, aisles, vomitories, wheelchair places and the stand stay, so the rows show as empty steps. Use it where a whole zone or whole rows are too coarse: the ends of a few rows, a slanted edge, a patch in front of a core. Wire the result into Cut, Opening Cut or Stand 3D Plus.",
      "inputs": [
       {
@@ -11433,8 +11493,8 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-18",
-     "summary": "Cuts the bowl to shape — keep or remove a whole span between two axis numbers, or everything on one side of each curve you draw. Seats, aisles, vomitories and rings are all filtered together.",
+     "checked": "2026-12-26",
+     "summary": "Cuts the bowl to shape — keep or remove a whole span between two axis numbers, or everything on one side of each curve you draw. A closed curve that keeps its outside makes a hole nobody walks through - entrances are made with Opening Cut. Seats, aisles, vomitories and rings are all filtered together.",
      "inputs": [
       {
        "index": 0,
@@ -11879,7 +11939,7 @@
         "ghType": "Boolean",
         "access": "item",
         "flow": false,
-        "blurb": "Curve mode only",
+        "blurb": "Clears seats within one aisle width of the curve so the new edge has a way out",
         "callX": 0,
         "callY": 422,
         "gripX": 434,
@@ -11969,7 +12029,7 @@
         "ghType": "Object",
         "access": "item",
         "flow": true,
-        "blurb": "Optional",
+        "blurb": "A zone from Bowl Zone",
         "callX": 0,
         "callY": 824,
         "gripX": 434,
@@ -12144,7 +12204,7 @@
       ]
      },
      "indexHead": "Cuts the bowl to shape — keep or remove a whole span between two axis numbers, or everything on one...",
-     "indexMore": "side of each curve you draw. Seats, aisles, vomitories and rings are all filtered together."
+     "indexMore": "side of each curve you draw. A closed curve that keeps its outside makes a hole nobody walks through - entrances are made with Opening Cut. Seats, aisles, vomitories and rings are all filtered together."
     },
     {
      "id": "opening-cut",
@@ -12156,8 +12216,8 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-18",
-     "summary": "Punches local entrance openings through the stand — between two axis numbers, or under a closed curve you draw. Unlike Cut it removes only what the opening covers, and it records the new edges as railing lines.",
+     "checked": "2026-12-26",
+     "summary": "Punches local entrance openings through the stand — between two axis numbers, or under a closed curve you draw. Unlike Cut it removes only what the opening covers, and it records the new edges of an axis opening as railing lines. For a hole nobody walks through, give the closed curve to Cut instead and keep the side outside it.",
      "inputs": [
       {
        "index": 0,
@@ -12194,7 +12254,7 @@
        "optional": true,
        "dropdown": false,
        "default": null,
-       "desc": "One axis number per opening. Order does not matter - the span runs the short way, never wrapping past axis 0 (no default)",
+       "desc": "One axis number per opening. Order does not matter - the opening runs from the lower number up to the higher one, never wrapping past axis 0 (no default)",
        "flow": false,
        "type": null
       },
@@ -12365,7 +12425,7 @@
        "optional": false,
        "dropdown": false,
        "default": null,
-       "desc": "Every edge that now needs a railing, running total. Rail 3D builds from these",
+       "desc": "The edges of axis openings that now need a railing, running total. Rail 3D builds from these, and finds the edges of Cut Curve openings by itself",
        "flow": false,
        "type": null
       },
@@ -12749,7 +12809,7 @@
         "ghType": "Curve",
         "access": "list",
         "flow": false,
-        "blurb": "Every edge that now needs a railing, running total",
+        "blurb": "The edges of axis openings that now need a railing, running total",
         "callX": 736,
         "callY": 288,
         "gripX": 642,
@@ -12894,7 +12954,7 @@
       ]
      },
      "indexHead": "Punches local entrance openings through the stand — between two axis numbers, or under a closed curve you draw. Unlike...",
-     "indexMore": "Cut it removes only what the opening covers, and it records the new edges as railing lines."
+     "indexMore": "Cut it removes only what the opening covers, and it records the new edges of an axis opening as railing lines. For a hole nobody walks through, give the closed curve to Cut instead and keep the side outside it."
     },
     {
      "id": "telescopic-seat",
@@ -12906,7 +12966,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-18",
+     "checked": "2026-12-26",
      "summary": "Swaps the front rows of the fixed stand for a telescopic bank over an axis span, after Seat - like Cut. Inside each span (Axis From / Axis To, or a zone from Bowl Zone), the front rows of the tier the zone stands on are cut away - tier 1, or in a bowl joined with Assemble Bowl from Section Variant zones the branch whose zone holds it. A bank is laid out in their place, its back on the first row that is left and its top row at the height of the last row cut - or lower, where that height would block the view of the first fixed row behind it. Its rows, risers and sightlines are worked out and checked the same way as Telescopic Section, its seats are laid out the same way as Seat, and both come out as one layout. Wire the result into Cut, Opening Cut or Stand 3D Plus. A stand built from more than one section (Section Variant with Combine Sections) comes out of Seat and the cuts in parts - join them with Assemble Bowl first and wire this after it; a stand with one section can take it before.",
      "inputs": [
       {
@@ -13624,7 +13684,7 @@
         "ghType": "Object",
         "access": "list",
         "flow": true,
-        "blurb": "Optional",
+        "blurb": "Zones from Bowl Zone in place of Axis From / Axis To and the offsets given here",
         "callX": 0,
         "callY": 1293,
         "gripX": 434,
@@ -13796,7 +13856,7 @@
      ],
      "group": "bowl-section-4",
      "page": "04-body3d",
-     "checked": "2026-12-07",
+     "checked": "2026-12-28",
      "summary": "Sweeps the closed section profile around the axis planes into the solid tier bodies. This is the raw stand — cuts and openings are applied later by Stand 3D Plus.",
      "inputs": [
       {
@@ -14158,7 +14218,7 @@
      ],
      "group": "bowl-section-4",
      "page": "04-body3d",
-     "checked": "2026-12-07",
+     "checked": "2026-12-28",
      "summary": "Builds the vomitories as solids — the side and end walls, the portal opening punched through, and the stair or ramp down to the concourse.",
      "inputs": [
       {
@@ -14570,7 +14630,7 @@
      ],
      "group": "bowl-section-4",
      "page": "04-body3d",
-     "checked": "2026-12-07",
+     "checked": "2026-12-28",
      "summary": "Builds the 3D bowl: cuts the stand solids with everything the 2D chain decided — shape cuts, entrance openings, vomitories — and lifts the seats and aisle steps to their real tread heights.",
      "inputs": [
       {
@@ -14959,7 +15019,7 @@
      ],
      "group": "bowl-section-4",
      "page": "04-body3d",
-     "checked": "2026-12-07",
+     "checked": "2026-12-28",
      "summary": "Builds the railings and parapets as solids — the front barrier, the rear parapet, the edges left by a cut, and the walls around entrance openings. In a bowl assembled from several stands, a per-tier list shorter than the assembled tier count is read per stand: three values set tiers 1, 2 and 3 of every stand. Give one per assembled tier to set each on its own.",
      "inputs": [
       {
@@ -15216,6 +15276,7 @@
       "stand-3d-plus"
      ],
      "after": [
+      "guard-infill",
       "c-value-seat",
       "c-value-tread"
      ],
@@ -15533,7 +15594,7 @@
      ],
      "group": "bowl-section-4",
      "page": "04-body3d",
-     "checked": "2026-12-07",
+     "checked": "2026-12-28",
      "summary": "Assembles the final bowl plan before Stand 3D Plus: merges parallel seat layouts (tiers renumbered) with their stand solids - stands built from different sections can go in together - and previews the finished plan. Cut ends are pulled where they are cut - Cut, Opening Cut and Seat each carry their own offset.",
      "inputs": [
       {
@@ -15825,6 +15886,580 @@
      "indexMore": "stands built from different sections can go in together - and previews the finished plan. Cut ends are pulled where they are cut - Cut, Opening Cut and Seat each carry their own offset."
     },
     {
+     "id": "guard-infill",
+     "name": "Guard Infill",
+     "compId": "RAIL-002",
+     "ribbon": [
+      "Bowl",
+      "Section 4"
+     ],
+     "group": "bowl-section-4",
+     "page": "04-body3d",
+     "checked": "2026-12-28",
+     "summary": "Tops the concrete railings from Rail 3D up to guard height with glass panels or a metal railing with upright bars, cables or a sheet - in front of the seats and the aisle stairs, along the cut edges and the rear, and around entrance openings. The seat fronts and the aisle stairs can each have a height of their own. Where the floor drops away with no concrete to stand on, the railing is fixed to the side of the stand and fills from the floor up to Guard Height. Railings already that tall in concrete are left as they are. To guard the vomitory walls too, wire Vom 3D's Seat Result into Stand 3D Plus. Wire every Rail 3D of the bowl in at once. Sightline checks still read only the concrete: glass and metal do not block the view.",
+     "inputs": [
+      {
+       "index": 0,
+       "name": "Rail Result",
+       "nick": "RLD",
+       "ghType": "Object",
+       "access": "list",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "Rail Result from Rail 3D. Wire several to cover a bowl split into stands",
+       "flow": true,
+       "type": "RLD"
+      },
+      {
+       "index": 1,
+       "name": "Guard Height",
+       "nick": "Guard H",
+       "ghType": "Number",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": "1100 mm / 42 in",
+       "desc": "Total guard height above the floor it guards, glass or metal included. Railings already this tall in concrete get nothing (default 1100 mm)",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 2,
+       "name": "Seat Front Height",
+       "nick": "Seat H",
+       "ghType": "Number",
+       "access": "item",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Guard height in front of seats, above the floor there, glass or metal included. Many codes let it drop to about 800 mm so the front rows can see over it. 0 leaves the concrete as it is. Leave empty to use Guard Height",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 3,
+       "name": "Aisle Front Height",
+       "nick": "Aisle H",
+       "ghType": "Number",
+       "access": "item",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Guard height where aisle stairs run down to the front barrier, above the floor there, glass or metal included. Someone who trips on the stairs is stopped here, so it usually stays at full height. 0 leaves the concrete as it is. Leave empty to use Guard Height",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 4,
+       "name": "Infill",
+       "nick": "▾ Infill",
+       "ghType": "Text",
+       "access": "item",
+       "optional": false,
+       "dropdown": true,
+       "default": "Glass",
+       "desc": "What sits on the concrete. Glass is a clear panel. Round Bars and Square Bars are a frame of tubes with upright bars. Cables run level between flat posts. Perforated Sheet is a frame of tubes around a thin sheet, drawn without its holes (default Glass)",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 5,
+       "name": "Infill Size",
+       "nick": "Infill S",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Size of what fills the bays. Bars take one number for the thickness, or two for a flat bar - the width seen from the front, then the depth, such as 12 mm and 40 mm. For Cables it is the diameter, for Perforated Sheet and Glass the thickness. Empty or 0 = a common size for the Infill you picked",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 6,
+       "name": "Post Size",
+       "nick": "Post S",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Metal only. Size of the posts. One number for the thickness, or two for a flat post - the width seen from the front, then the depth, such as 40 mm and 50 mm. Empty or 0 = a common size for the Infill you picked",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 7,
+       "name": "Rail Size",
+       "nick": "Rail S",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Size of the level rails - top, middle and bottom alike. One number for the thickness, or two - the height seen from the front, then the depth, such as 40 mm and 50 mm. With Glass it adds a rail along the top edge. Empty or 0 = a common size for the Infill you picked, and no rail on Glass",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 8,
+       "name": "Panel Width",
+       "nick": "Panel W",
+       "ghType": "Number",
+       "access": "item",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "The widest a bay can be, post to post - or, for Glass, the widest a single panel can be, with a small joint between panels. Each run is split evenly to stay within it. Empty = posts up to 1500 mm apart, 1200 mm for Cables, glass in one piece",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 9,
+       "name": "Mid Rail Heights",
+       "nick": "Mid H",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Metal only. Heights for extra level rails, one rail per number, such as 900 mm. Measured like Guard Height, from the floor to the top of the rail, so they line up where a low railing meets a tall one. Empty or 0 = none",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 10,
+       "name": "Max Gap",
+       "nick": "",
+       "ghType": "Number",
+       "access": "item",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Metal only. No opening between bars or cables is wider than this. Many codes keep it to about 100 mm. Empty = 100 mm, 75 mm for Cables",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 11,
+       "name": "Panel Values",
+       "nick": "Panel",
+       "ghType": "Object",
+       "access": "item",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Every value from Input Panel, as one bundle. Anything you wire in yourself wins over it",
+       "flow": false,
+       "type": null
+      }
+     ],
+     "outputs": [
+      {
+       "index": 0,
+       "name": "Rail Result",
+       "nick": "RLD",
+       "ghType": "Object",
+       "access": "list",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "The same Rail Result, carrying the infill too. Wire it on where the Rail 3D output went",
+       "flow": true,
+       "type": "RLD"
+      },
+      {
+       "index": 1,
+       "name": "Glass",
+       "nick": "",
+       "ghType": "Brep",
+       "access": "tree",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "One branch per tier. The glass panels. Empty for a metal railing",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 2,
+       "name": "Infill",
+       "nick": "",
+       "ghType": "Brep",
+       "access": "tree",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "One branch per tier. What fills the bays of a metal railing - bars, cables or perforated sheet. Empty for Glass",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 3,
+       "name": "Posts",
+       "nick": "",
+       "ghType": "Brep",
+       "access": "tree",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "One branch per tier. The posts of a metal railing, with the plates and bolts that fix them to the side of the stand. Empty for Glass",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 4,
+       "name": "Rails",
+       "nick": "",
+       "ghType": "Brep",
+       "access": "tree",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "One branch per tier. The level rails - top, middle and bottom. For Glass, the cap on top and the base that holds the panels at the side of the stand",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 5,
+       "name": "Guard Lines",
+       "nick": "Guard Ln",
+       "ghType": "Curve",
+       "access": "tree",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "One branch per tier. The top of the guard, where infill was added",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 6,
+       "name": "Debug",
+       "nick": "",
+       "ghType": "Text",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "Developer diagnostic output for tracking down bugs. Copy this when reporting a problem",
+       "flow": false,
+       "type": null
+      }
+     ],
+     "before": [
+      "rail-3d"
+     ],
+     "after": [
+      "c-value-seat",
+      "c-value-tread"
+     ],
+     "tier": "core",
+     "figure": {
+      "w": 1069,
+      "h": 840,
+      "callW": 340,
+      "callH": 63,
+      "lead": 88,
+      "imgX": 428,
+      "imgY": 234,
+      "imgW": 213,
+      "imgH": 372,
+      "img": "/assets/img/antlion/components/guard-infill.png",
+      "pending": false,
+      "ports": [
+       {
+        "side": "in",
+        "index": 0,
+        "name": "Rail Result",
+        "nick": "RLD",
+        "ghType": "Object",
+        "access": "list",
+        "flow": true,
+        "blurb": "Rail Result from Rail 3D",
+        "callX": 0,
+        "callY": 20,
+        "gripX": 434,
+        "gripY": 255,
+        "d": "M340 51 H354 L422 255 H434"
+       },
+       {
+        "side": "in",
+        "index": 1,
+        "name": "Guard Height",
+        "nick": "Guard H",
+        "ghType": "Number",
+        "access": "item",
+        "flow": false,
+        "blurb": "Total guard height above the floor it guards, glass or metal included",
+        "callX": 0,
+        "callY": 87,
+        "gripX": 434,
+        "gripY": 285,
+        "d": "M340 118 H354 L422 285 H434"
+       },
+       {
+        "side": "in",
+        "index": 2,
+        "name": "Seat Front Height",
+        "nick": "Seat H",
+        "ghType": "Number",
+        "access": "item",
+        "flow": false,
+        "blurb": "Guard height in front of seats, above the floor there, glass or metal included",
+        "callX": 0,
+        "callY": 154,
+        "gripX": 434,
+        "gripY": 315,
+        "d": "M340 185 H354 L422 315 H434"
+       },
+       {
+        "side": "in",
+        "index": 3,
+        "name": "Aisle Front Height",
+        "nick": "Aisle H",
+        "ghType": "Number",
+        "access": "item",
+        "flow": false,
+        "blurb": "Guard height where aisle stairs run down to the front barrier, above the floor there, glass or metal included",
+        "callX": 0,
+        "callY": 221,
+        "gripX": 434,
+        "gripY": 345,
+        "d": "M340 252 H354 L422 345 H434"
+       },
+       {
+        "side": "in",
+        "index": 4,
+        "name": "Infill",
+        "nick": "▾ Infill",
+        "ghType": "Text",
+        "access": "item",
+        "flow": false,
+        "blurb": "What sits on the concrete",
+        "callX": 0,
+        "callY": 288,
+        "gripX": 434,
+        "gripY": 375,
+        "d": "M340 319 H354 L422 375 H434"
+       },
+       {
+        "side": "in",
+        "index": 5,
+        "name": "Infill Size",
+        "nick": "Infill S",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "Size of what fills the bays",
+        "callX": 0,
+        "callY": 355,
+        "gripX": 434,
+        "gripY": 405,
+        "d": "M340 386 H354 L422 405 H434"
+       },
+       {
+        "side": "in",
+        "index": 6,
+        "name": "Post Size",
+        "nick": "Post S",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "Size of the posts",
+        "callX": 0,
+        "callY": 422,
+        "gripX": 434,
+        "gripY": 435,
+        "d": "M340 453 H354 L422 435 H434"
+       },
+       {
+        "side": "in",
+        "index": 7,
+        "name": "Rail Size",
+        "nick": "Rail S",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "Size of the level rails",
+        "callX": 0,
+        "callY": 489,
+        "gripX": 434,
+        "gripY": 465,
+        "d": "M340 520 H354 L422 465 H434"
+       },
+       {
+        "side": "in",
+        "index": 8,
+        "name": "Panel Width",
+        "nick": "Panel W",
+        "ghType": "Number",
+        "access": "item",
+        "flow": false,
+        "blurb": "The widest a bay can be, post to post",
+        "callX": 0,
+        "callY": 556,
+        "gripX": 434,
+        "gripY": 495,
+        "d": "M340 587 H354 L422 495 H434"
+       },
+       {
+        "side": "in",
+        "index": 9,
+        "name": "Mid Rail Heights",
+        "nick": "Mid H",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "Heights for extra level rails, one rail per number, such as 900 mm",
+        "callX": 0,
+        "callY": 623,
+        "gripX": 434,
+        "gripY": 525,
+        "d": "M340 654 H354 L422 525 H434"
+       },
+       {
+        "side": "in",
+        "index": 10,
+        "name": "Max Gap",
+        "nick": "",
+        "ghType": "Number",
+        "access": "item",
+        "flow": false,
+        "blurb": "No opening between bars or cables is wider than this",
+        "callX": 0,
+        "callY": 690,
+        "gripX": 434,
+        "gripY": 555,
+        "d": "M340 721 H354 L422 555 H434"
+       },
+       {
+        "side": "in",
+        "index": 11,
+        "name": "Panel Values",
+        "nick": "Panel",
+        "ghType": "Object",
+        "access": "item",
+        "flow": false,
+        "blurb": "Every value from Input Panel, as one bundle",
+        "callX": 0,
+        "callY": 757,
+        "gripX": 434,
+        "gripY": 585,
+        "d": "M340 788 H354 L422 585 H434"
+       },
+       {
+        "side": "out",
+        "index": 0,
+        "name": "Rail Result",
+        "nick": "RLD",
+        "ghType": "Object",
+        "access": "list",
+        "flow": true,
+        "blurb": "The same Rail Result, carrying the infill too",
+        "callX": 729,
+        "callY": 234,
+        "gripX": 635,
+        "gripY": 266,
+        "d": "M729 265 H715 L647 266 H635"
+       },
+       {
+        "side": "out",
+        "index": 1,
+        "name": "Glass",
+        "nick": "",
+        "ghType": "Brep",
+        "access": "tree",
+        "flow": false,
+        "blurb": "One branch per tier",
+        "callX": 729,
+        "callY": 302,
+        "gripX": 635,
+        "gripY": 316,
+        "d": "M729 333 H715 L647 316 H635"
+       },
+       {
+        "side": "out",
+        "index": 2,
+        "name": "Infill",
+        "nick": "",
+        "ghType": "Brep",
+        "access": "tree",
+        "flow": false,
+        "blurb": "One branch per tier",
+        "callX": 729,
+        "callY": 368,
+        "gripX": 635,
+        "gripY": 368,
+        "d": "M729 399 H715 L647 368 H635"
+       },
+       {
+        "side": "out",
+        "index": 3,
+        "name": "Posts",
+        "nick": "",
+        "ghType": "Brep",
+        "access": "tree",
+        "flow": false,
+        "blurb": "One branch per tier",
+        "callX": 729,
+        "callY": 436,
+        "gripX": 635,
+        "gripY": 418,
+        "d": "M729 467 H715 L647 418 H635"
+       },
+       {
+        "side": "out",
+        "index": 4,
+        "name": "Rails",
+        "nick": "",
+        "ghType": "Brep",
+        "access": "tree",
+        "flow": false,
+        "blurb": "One branch per tier",
+        "callX": 729,
+        "callY": 502,
+        "gripX": 635,
+        "gripY": 471,
+        "d": "M729 533 H715 L647 471 H635"
+       },
+       {
+        "side": "out",
+        "index": 5,
+        "name": "Guard Lines",
+        "nick": "Guard Ln",
+        "ghType": "Curve",
+        "access": "tree",
+        "flow": false,
+        "blurb": "One branch per tier",
+        "callX": 729,
+        "callY": 570,
+        "gripX": 635,
+        "gripY": 522,
+        "d": "M729 601 H715 L647 522 H635"
+       },
+       {
+        "side": "out",
+        "index": 6,
+        "name": "Debug",
+        "nick": "",
+        "ghType": "Text",
+        "access": "item",
+        "flow": false,
+        "blurb": "Developer diagnostic output for tracking down bugs",
+        "callX": 729,
+        "callY": 636,
+        "gripX": 635,
+        "gripY": 573,
+        "d": "M729 667 H715 L647 573 H635"
+       }
+      ]
+     },
+     "indexHead": "Tops the concrete railings from Rail 3D up to guard height with glass panels or a metal railing with upright...",
+     "indexMore": "bars, cables or a sheet - in front of the seats and the aisle stairs, along the cut edges and the rear, and around entrance openings. The seat fronts and the aisle stairs can each have a height of their own. Where the floor drops away with no concrete to stand on, the railing is fixed to the side of the stand and fills from the floor up to Guard Height. Railings already that tall in concrete are left as they are. To guard the vomitory walls too, wire Vom 3D's Seat Result into Stand 3D Plus. Wire every Rail 3D of the bowl in at once. Sightline checks still read only the concrete: glass and metal do not block the view."
+    },
+    {
      "id": "seat-3d",
      "name": "Seat 3D",
      "compId": "SEAT3D-001",
@@ -15834,7 +16469,7 @@
      ],
      "group": "bowl-section-4",
      "page": "04-body3d",
-     "checked": "2026-12-07",
+     "checked": "2026-12-28",
      "summary": "Puts a chair and a seated spectator target on every seat of the built bowl. Wire the Stand 3D Plus BRD output. The ports carry one merged preview mesh per tier so twenty thousand seats stay light; bake the component itself (right-click, Bake) to plant real block instances - one definition, one instance per seat - so the document stays light too. The spectator is a flat target whose eye mark sits exactly on the eye point the C-value analysis measures from.",
      "inputs": [
       {
@@ -16321,7 +16956,7 @@
      ],
      "group": "util",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
+     "checked": "2026-12-28",
      "summary": "Pick an Antlion component and set every value it takes, with sensible defaults shown. For when you are not sure what to wire in.",
      "inputs": [],
      "outputs": [
@@ -16384,7 +17019,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
+     "checked": "2026-12-28",
      "summary": "Checks the sightline over the row in front, row by row, and reports the C-value. Draws the sightlines and dimensions so you can see where the view fails.",
      "inputs": [
       {
@@ -17075,7 +17710,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
+     "checked": "2026-12-28",
      "summary": "Paints every seat with its own C-value, measured in 3D from that seat's eye to its own focus. Wire the Stand 3D Plus BRD output. A railing or vomitory wall in front of a seat counts as the obstruction too; add Rail 3D RLD for the railings' exact built tops.",
      "inputs": [
       {
@@ -17383,6 +18018,7 @@
      "before": [
       "stand-3d-plus",
       "rail-3d",
+      "guard-infill",
       "c-value-legend"
      ],
      "after": [
@@ -17761,7 +18397,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
+     "checked": "2026-12-28",
      "summary": "Paints each tread band with the C-value of one representative section taken between two axes. One value per axis gap, so it is light enough to leave on while you tune the section. C-value Seat measures every seat instead - the two differ most on curves, where one section cannot stand for the whole band.",
      "inputs": [
       {
@@ -18095,6 +18731,7 @@
      "before": [
       "stand-3d-plus",
       "rail-3d",
+      "guard-infill",
       "c-value-legend"
      ],
      "after": [
@@ -18504,7 +19141,7 @@
      ],
      "group": "util",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
+     "checked": "2026-12-28",
      "summary": "Builds an explicit color legend for the C-value maps. Set the first number, the last number and the band size - the bands become <min, min to min+step, ... , >=max, each with its own color. Leave colors unwired for the built-in ramp, or supply your own (interpolated when fewer than the band count). Wire scheme into C-value Seat or C-value Tread; the map is then colored by these bands and C-value Map prints this legend on every sheet. Detail Mode on lists the two view-cut states (a seat row or a railing hiding the focal point, C<0) in their own colors; off folds them into the lowest band. It also carries the not-graded states - OPEN, FRONT, EMPTY and NA - as a fixed gray series, so every gray patch on the map is named on the sheet; the report output explains why each state appears and how to clear it. The component itself shows the legend on the canvas.",
      "inputs": [
       {
@@ -18795,7 +19432,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
+     "checked": "2026-12-28",
      "summary": "Lays every axis section out on its own sheet so you can flip through them. One scale for the whole set, chosen so the largest section fits, and every section sits at the same place on its sheet.",
      "inputs": [
       {
@@ -19394,7 +20031,7 @@
      ],
      "group": "util",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
+     "checked": "2026-12-28",
      "summary": "Holds the sheet layout settings in one place - the paper size, how many sheets per row, the scale rounding, margins and the text style. Wire the SHD output into C-value Section Check, C-value Map and Seat Map so every sheet component lays out the same way from a single setup. Leave SHD unwired and each of them uses the defaults this component starts with. Where the sheets start is not part of it - each sheet component keeps its own Origin, so their sheets do not land on top of each other.",
      "inputs": [
       {
@@ -19630,7 +20267,7 @@
      ],
      "group": "util",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
+     "checked": "2026-12-28",
      "summary": "A stack of sliders in one component — each row Dk drives output Rk. Zoom in to see the small + and - buttons: the ones beside the sliders add or remove rows, the ones on the right add or remove outputs. Double-click a row label to set the range all rows share, or double-click a value to type it. Saves wiring a dozen separate sliders into per-tier inputs.",
      "inputs": [],
      "outputs": [
@@ -19685,6 +20322,69 @@
      "indexMore": "+ and - buttons: the ones beside the sliders add or remove rows, the ones on the right add or remove outputs. Double-click a row label to set the range all rows share, or double-click a value to type it. Saves wiring a dozen separate sliders into per-tier inputs."
     },
     {
+     "id": "tier-view",
+     "name": "Tier View",
+     "compId": "UTIL-006",
+     "ribbon": [
+      "Util"
+     ],
+     "group": "util",
+     "page": "05-analysis-util",
+     "checked": "2026-12-28",
+     "summary": "Shows only the tiers you pick, everywhere at once. Drop one anywhere on the canvas - nothing to wire into the bowl. Sections, seats, stands, railings and C-value colors in the model all follow it, and Seat Map and C-value Map show only the sheet of that tier, so a tier can be checked without the ones above or below in the way. It only filters previews that are on - it turns none on. Results, outputs and baking stay whole, and the bowl is not computed again. Delete or disable it to see every tier again.",
+     "inputs": [
+      {
+       "index": 0,
+       "name": "Show Tiers",
+       "nick": "Show",
+       "ghType": "Integer",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Which tiers to show, counting from 1 at the bottom. Wire an integer slider to step through them, or give several numbers to see those together. Empty or 0 = every tier",
+       "flow": false,
+       "type": null
+      }
+     ],
+     "outputs": [],
+     "before": [],
+     "after": [],
+     "tier": "free",
+     "figure": {
+      "w": 530,
+      "h": 103,
+      "callW": 340,
+      "callH": 63,
+      "lead": 88,
+      "imgX": 428,
+      "imgY": 28,
+      "imgW": 102,
+      "imgH": 48,
+      "img": "/assets/img/antlion/components/tier-view.png",
+      "pending": false,
+      "ports": [
+       {
+        "side": "in",
+        "index": 0,
+        "name": "Show Tiers",
+        "nick": "Show",
+        "ghType": "Integer",
+        "access": "list",
+        "flow": false,
+        "blurb": "Which tiers to show, counting from 1 at the bottom",
+        "callX": 0,
+        "callY": 20,
+        "gripX": 434,
+        "gripY": 52,
+        "d": "M340 51 H354 L422 52 H434"
+       }
+      ]
+     },
+     "indexHead": "Shows only the tiers you pick, everywhere at once. Drop one anywhere on the canvas - nothing to wire into...",
+     "indexMore": "the bowl. Sections, seats, stands, railings and C-value colors in the model all follow it, and Seat Map and C-value Map show only the sheet of that tier, so a tier can be checked without the ones above or below in the way. It only filters previews that are on - it turns none on. Results, outputs and baking stay whole, and the bowl is not computed again. Delete or disable it to see every tier again."
+    },
+    {
      "id": "toggle-merge",
      "name": "Toggle Merge",
      "compId": "",
@@ -19693,7 +20393,7 @@
      ],
      "group": "util",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
+     "checked": "2026-12-28",
      "summary": "A stack of toggles in one component — each row Dk drives output Rk. Click a row to flip it. Zoom in to see the small + and - buttons: the ones beside the toggles add or remove rows, the ones on the right add or remove outputs. Saves wiring a dozen separate toggles into per-tier inputs.",
      "inputs": [],
      "outputs": [
@@ -19756,7 +20456,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
+     "checked": "2026-12-28",
      "summary": "Lays the C-value map out flat - one sheet per tier, named TIER 1, TIER 2 and so on, with the seat layout drawing, the colored map and the tier's minimum, average and pass rate written top-left. In a bowl merged from several stands, tiers with the same tier label share one sheet named after it - by default that is the same tier number in each stand, or give Table Section tier_label values such as LOW. Wire the CMD output of C-value Seat for a seat map, or of C-value Tread for a tread map - one at a time.",
      "inputs": [
       {
@@ -20132,7 +20832,7 @@
      ],
      "group": "util",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
+     "checked": "2026-12-28",
      "summary": "Holds the wire shut. Whatever changes upstream, nothing downstream recomputes until you press PASS - then the data at D goes through R once and stays there. Put it between the 2D bowl chain and the heavy 3D build or analysis components: edit the bowl lag-free, press to update. The Gate Switch component opens and closes every gate on the canvas at once. Reopening a file behaves like the moment it was saved: a gate that was holding data picks it up again on load (one full compute, like opening any normal file), and a gate that was empty stays shut.",
      "inputs": [
       {
@@ -20224,7 +20924,7 @@
      ],
      "group": "util",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
+     "checked": "2026-12-28",
      "summary": "One switch for every Data Gate on the canvas - no wires needed. LIVE holds every gate open, so data flows as if PASS were held down and the whole chain stays current. HOLD closes them all again; each gate keeps the last data that went through. Keep a single switch per document.",
      "inputs": [],
      "outputs": [],
@@ -20257,7 +20957,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
+     "checked": "2026-12-28",
      "summary": "Groups the seats into zones - the pieces left when the aisles, vomitories and cuts are taken out of the tier - and gives every seat a readable address like \"T1 05 S 25\": prefix and tier number, zone number counted around the bowl in the axis direction, then the seat number running from the lowest tread up. In a bowl merged from several stands, tiers with the same tier label - by default the same tier number in each stand - count as one tier: one number, one run of zones around the bowl, one sheet. Wheelchair units belong to their zone too, numbered \"W 1\", \"W 2\". Outputs the SMD bundle for Seat View and Seat 3D, a zone map laid out one sheet per tier, and flat tables ready for a spreadsheet. Wire the BRD output of Stand 3D Plus; wire SHD from Sheet Setup to place the sheets",
      "inputs": [
       {
@@ -20739,6 +21439,439 @@
      "indexMore": "tier - and gives every seat a readable address like \"T1 05 S 25\": prefix and tier number, zone number counted around the bowl in the axis direction, then the seat number running from the lowest tread up. In a bowl merged from several stands, tiers with the same tier label - by default the same tier number in each stand - count as one tier: one number, one run of zones around the bowl, one sheet. Wheelchair units belong to their zone too, numbered \"W 1\", \"W 2\". Outputs the SMD bundle for Seat View and Seat 3D, a zone map laid out one sheet per tier, and flat tables ready for a spreadsheet. Wire the BRD output of Stand 3D Plus; wire SHD from Sheet Setup to place the sheets"
     },
     {
+     "id": "grid-lines",
+     "name": "Grid Lines",
+     "compId": "GRIDLINES-001",
+     "ribbon": [
+      "Bowl Analysis"
+     ],
+     "group": "bowl-analysis",
+     "page": "05-analysis-util",
+     "checked": "2026-12-28",
+     "summary": "Names the ring grid of your drawing - the A, B, C rings that cross the numbered axes. Wire Axis and give Spacing to get rings that follow the bowl, or draw the rings yourself. Each ring carries its name on all four sides, sitting on the line the way arena grid plans show it. Sub lines and square grids go into Custom Lines with names of their own. Open lines work too: their name goes at the end you started drawing from. Drawing only - the bowl and the axis numbers do not change. For names on the numbered axes, use View Axis.",
+     "inputs": [
+      {
+       "index": 0,
+       "name": "Lines",
+       "nick": "",
+       "ghType": "Curve",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Ring lines to name, in naming order - or just the one to start Spacing from. Closed rings, arcs and straight lines. On an open line the circle sits at the start, so flip it to move the circle to the other end. Empty with Axis wired = the start line of the bowl",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 1,
+       "name": "Custom Lines",
+       "nick": "Custom",
+       "ghType": "Curve",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Any other grid lines you drew: sub lines, short lines at a few columns, square grids. They stay exactly as drawn - Spacing and Axis leave them alone",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 2,
+       "name": "Axis",
+       "nick": "",
+       "ghType": "Object",
+       "access": "item",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "The axis system the rings follow. With it a ring turns a corner at every axis like the rows of the bowl, or curves where Arc Rows is on. Without it the lines you drew keep their shape. Wire from Axis, or the pass-through on Stand 2D",
+       "flow": true,
+       "type": "Axis"
+      },
+      {
+       "index": 3,
+       "name": "Spacing",
+       "nick": "",
+       "ghType": "Number",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Distances to more lines, as many as you like, each measured from the one before - three values add three lines. They go on past the last line you drew. From a single line they go outward for a ring or an arc, and to the right of the way you drew it for a straight line. Minus values go the other way and add up on that side. Going far inside a ring can cause trouble: its corners turn sharp, and a line with no room left is skipped. Empty = only the lines you drew",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 4,
+       "name": "Names",
+       "nick": "",
+       "ghType": "Text",
+       "access": "list",
+       "optional": false,
+       "dropdown": false,
+       "default": "A",
+       "desc": "One name counts up by itself: A gives A, B, C (I and O are skipped), 1 gives 1, 2, 3, A1 gives A1, A2, A3. Or give as many as you like: they are used as written, and any lines left over count on from the last one (default A)",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 5,
+       "name": "Custom Names",
+       "nick": "Cust Nm",
+       "ghType": "Text",
+       "access": "list",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Names for Custom Lines, as many as you like, used as written - A.5 or C.3 for sub lines, or just X1 to count X1, X2, X3. Empty = they count on after the last ring",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 6,
+       "name": "Circle Radius",
+       "nick": "Circle R",
+       "ghType": "Number",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": "1500 mm / 60 in",
+       "desc": "Radius of the circle around each name (default 1500 mm)",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 7,
+       "name": "Text Height",
+       "nick": "Text H",
+       "ghType": "Number",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": "800 mm / 32 in",
+       "desc": "Height of the name inside each circle (default 800 mm)",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 8,
+       "name": "Panel Values",
+       "nick": "Panel",
+       "ghType": "Object",
+       "access": "item",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Every value from Input Panel, as one bundle. Anything you wire in yourself wins over it",
+       "flow": false,
+       "type": null
+      }
+     ],
+     "outputs": [
+      {
+       "index": 0,
+       "name": "Grid Lines",
+       "nick": "Grid",
+       "ghType": "Curve",
+       "access": "list",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "Every grid line: the ones in Lines first, then the ones from Spacing, then Custom Lines",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 1,
+       "name": "Circles",
+       "nick": "",
+       "ghType": "Curve",
+       "access": "list",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "The circles around the names: four on each ring, one on each open line, in the order of Grid Lines",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 2,
+       "name": "Labels",
+       "nick": "",
+       "ghType": "Geometry",
+       "access": "list",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "The names as bakeable text, matching Circles item for item",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 3,
+       "name": "Label Names",
+       "nick": "Names",
+       "ghType": "Text",
+       "access": "list",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "The names as plain text, matching Grid Lines item for item",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 4,
+       "name": "Debug",
+       "nick": "",
+       "ghType": "Text",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "Developer diagnostic output for tracking down bugs. Copy this when reporting a problem",
+       "flow": false,
+       "type": null
+      }
+     ],
+     "before": [
+      "axis",
+      "custom-axis",
+      "stand-2d",
+      "vomitory"
+     ],
+     "after": [],
+     "tier": "core",
+     "figure": {
+      "w": 1052,
+      "h": 639,
+      "callW": 340,
+      "callH": 63,
+      "lead": 88,
+      "imgX": 428,
+      "imgY": 178,
+      "imgW": 196,
+      "imgH": 282,
+      "img": "/assets/img/antlion/components/grid-lines.png",
+      "pending": false,
+      "ports": [
+       {
+        "side": "in",
+        "index": 0,
+        "name": "Lines",
+        "nick": "",
+        "ghType": "Curve",
+        "access": "list",
+        "flow": false,
+        "blurb": "Ring lines to name, in naming order",
+        "callX": 0,
+        "callY": 20,
+        "gripX": 434,
+        "gripY": 199,
+        "d": "M340 51 H354 L422 199 H434"
+       },
+       {
+        "side": "in",
+        "index": 1,
+        "name": "Custom Lines",
+        "nick": "Custom",
+        "ghType": "Curve",
+        "access": "list",
+        "flow": false,
+        "blurb": "Any other grid lines you drew: sub lines, short lines at a few columns, square grids",
+        "callX": 0,
+        "callY": 87,
+        "gripX": 434,
+        "gripY": 229,
+        "d": "M340 118 H354 L422 229 H434"
+       },
+       {
+        "side": "in",
+        "index": 2,
+        "name": "Axis",
+        "nick": "",
+        "ghType": "Object",
+        "access": "item",
+        "flow": true,
+        "blurb": "The axis system the rings follow",
+        "callX": 0,
+        "callY": 154,
+        "gripX": 434,
+        "gripY": 259,
+        "d": "M340 185 H354 L422 259 H434"
+       },
+       {
+        "side": "in",
+        "index": 3,
+        "name": "Spacing",
+        "nick": "",
+        "ghType": "Number",
+        "access": "list",
+        "flow": false,
+        "blurb": "Distances to more lines, as many as you like, each measured from the one before",
+        "callX": 0,
+        "callY": 221,
+        "gripX": 434,
+        "gripY": 289,
+        "d": "M340 252 H354 L422 289 H434"
+       },
+       {
+        "side": "in",
+        "index": 4,
+        "name": "Names",
+        "nick": "",
+        "ghType": "Text",
+        "access": "list",
+        "flow": false,
+        "blurb": "One name counts up by itself: A gives A, B, C (I and O are skipped), 1 gives 1, 2, 3, A1 gives A1, A2, A3",
+        "callX": 0,
+        "callY": 288,
+        "gripX": 434,
+        "gripY": 319,
+        "d": "M340 319 H434"
+       },
+       {
+        "side": "in",
+        "index": 5,
+        "name": "Custom Names",
+        "nick": "Cust Nm",
+        "ghType": "Text",
+        "access": "list",
+        "flow": false,
+        "blurb": "Names for Custom Lines, as many as you like, used as written",
+        "callX": 0,
+        "callY": 355,
+        "gripX": 434,
+        "gripY": 349,
+        "d": "M340 386 H354 L422 349 H434"
+       },
+       {
+        "side": "in",
+        "index": 6,
+        "name": "Circle Radius",
+        "nick": "Circle R",
+        "ghType": "Number",
+        "access": "item",
+        "flow": false,
+        "blurb": "Radius of the circle around each name",
+        "callX": 0,
+        "callY": 422,
+        "gripX": 434,
+        "gripY": 379,
+        "d": "M340 453 H354 L422 379 H434"
+       },
+       {
+        "side": "in",
+        "index": 7,
+        "name": "Text Height",
+        "nick": "Text H",
+        "ghType": "Number",
+        "access": "item",
+        "flow": false,
+        "blurb": "Height of the name inside each circle",
+        "callX": 0,
+        "callY": 489,
+        "gripX": 434,
+        "gripY": 409,
+        "d": "M340 520 H354 L422 409 H434"
+       },
+       {
+        "side": "in",
+        "index": 8,
+        "name": "Panel Values",
+        "nick": "Panel",
+        "ghType": "Object",
+        "access": "item",
+        "flow": false,
+        "blurb": "Every value from Input Panel, as one bundle",
+        "callX": 0,
+        "callY": 556,
+        "gripX": 434,
+        "gripY": 439,
+        "d": "M340 587 H354 L422 439 H434"
+       },
+       {
+        "side": "out",
+        "index": 0,
+        "name": "Grid Lines",
+        "nick": "Grid",
+        "ghType": "Curve",
+        "access": "list",
+        "flow": false,
+        "blurb": "Every grid line: the ones in Lines first, then the ones from Spacing, then Custom Lines",
+        "callX": 712,
+        "callY": 180,
+        "gripX": 618,
+        "gripY": 211,
+        "d": "M712 211 H618"
+       },
+       {
+        "side": "out",
+        "index": 1,
+        "name": "Circles",
+        "nick": "",
+        "ghType": "Curve",
+        "access": "list",
+        "flow": false,
+        "blurb": "The circles around the names: four on each ring, one on each open line, in the order of Grid Lines",
+        "callX": 712,
+        "callY": 246,
+        "gripX": 618,
+        "gripY": 265,
+        "d": "M712 277 H698 L630 265 H618"
+       },
+       {
+        "side": "out",
+        "index": 2,
+        "name": "Labels",
+        "nick": "",
+        "ghType": "Geometry",
+        "access": "list",
+        "flow": false,
+        "blurb": "The names as bakeable text, matching Circles item for item",
+        "callX": 712,
+        "callY": 314,
+        "gripX": 618,
+        "gripY": 319,
+        "d": "M712 345 H698 L630 319 H618"
+       },
+       {
+        "side": "out",
+        "index": 3,
+        "name": "Label Names",
+        "nick": "Names",
+        "ghType": "Text",
+        "access": "list",
+        "flow": false,
+        "blurb": "The names as plain text, matching Grid Lines item for item",
+        "callX": 712,
+        "callY": 380,
+        "gripX": 618,
+        "gripY": 373,
+        "d": "M712 411 H698 L630 373 H618"
+       },
+       {
+        "side": "out",
+        "index": 4,
+        "name": "Debug",
+        "nick": "",
+        "ghType": "Text",
+        "access": "item",
+        "flow": false,
+        "blurb": "Developer diagnostic output for tracking down bugs",
+        "callX": 712,
+        "callY": 448,
+        "gripX": 618,
+        "gripY": 427,
+        "d": "M712 479 H698 L630 427 H618"
+       }
+      ]
+     },
+     "indexHead": "Names the ring grid of your drawing - the A, B, C rings that cross the numbered axes. Wire Axis...",
+     "indexMore": "and give Spacing to get rings that follow the bowl, or draw the rings yourself. Each ring carries its name on all four sides, sitting on the line the way arena grid plans show it. Sub lines and square grids go into Custom Lines with names of their own. Open lines work too: their name goes at the end you started drawing from. Drawing only - the bowl and the axis numbers do not change. For names on the numbered axes, use View Axis."
+    },
+    {
      "id": "license",
      "name": "License",
      "compId": "",
@@ -20747,7 +21880,7 @@
      ],
      "group": "util",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
+     "checked": "2026-12-28",
      "summary": "Register your Antlion license key. Enter the key once — every definition on this computer is unlocked.",
      "inputs": [
       {
@@ -20895,7 +22028,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
+     "checked": "2026-12-28",
      "summary": "Looks through a spectator's eyes. Wire the Seat Map SMD and pick a seat by tier, zone and seat number - or type its address like \"T1 05 S 25\" - press apply, and the perspective viewport jumps to that seat's analysis eye point looking at its own focal point - the same eye and focus the C-value map measures. Turn live on and the yaw and pitch sliders let you look around from the fixed eye point, so you can judge a vomitory rail or a cut-edge railing exactly as the seated spectator would see it.",
      "inputs": [
       {
@@ -21353,8 +22486,8 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
-     "summary": "Tags every axis with its number — a guide line running out from each axis point into a circle holding the axis name (A0, A1, ...). The numbers are the same ones Cut and Opening Cut expect in Axis From / Opening From, so you can read them here and leave those heavy previews off.",
+     "checked": "2026-12-28",
+     "summary": "Tags every axis with its number — a guide line running out from each axis point into a circle holding the axis name (A0, A1, ...). The numbers are the same ones Cut and Opening Cut expect in Axis From / Opening From, so you can read them here and leave those heavy previews off. Fill in First Axis Name to show your own grid names instead, running clockwise - each axis number then stays in small text beside its circle.",
      "inputs": [
       {
        "index": 0,
@@ -21410,6 +22543,32 @@
       },
       {
        "index": 4,
+       "name": "First Axis",
+       "nick": "First Ax",
+       "ghType": "Integer",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": "0",
+       "desc": "The axis number that gets First Axis Name. The other names follow clockwise from it (default 0)",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 5,
+       "name": "First Axis Name",
+       "nick": "Name",
+       "ghType": "Text",
+       "access": "item",
+       "optional": false,
+       "dropdown": false,
+       "default": null,
+       "desc": "The name of First Axis - the rest count up from it: 1 gives 1, 2, 3; A gives A, B, C; A1 gives A1, A2, A3. Display only: Cut, Bowl Zone and the others still take the axis number, shown as #0, #1 beside each circle and not baked. Empty = A0, A1, A2",
+       "flow": false,
+       "type": null
+      },
+      {
+       "index": 6,
        "name": "Panel Values",
        "nick": "Panel",
        "ghType": "Object",
@@ -21499,14 +22658,14 @@
      "tier": "core",
      "figure": {
       "w": 1044,
-      "h": 371,
+      "h": 505,
       "callW": 340,
       "callH": 63,
       "lead": 88,
       "imgX": 428,
-      "imgY": 104,
+      "imgY": 142,
       "imgW": 188,
-      "imgH": 162,
+      "imgH": 222,
       "img": "/assets/img/antlion/components/view-axis.png",
       "pending": false,
       "ports": [
@@ -21522,8 +22681,8 @@
         "callX": 0,
         "callY": 20,
         "gripX": 434,
-        "gripY": 125,
-        "d": "M340 51 H354 L422 125 H434"
+        "gripY": 163,
+        "d": "M340 51 H354 L422 163 H434"
        },
        {
         "side": "in",
@@ -21537,8 +22696,8 @@
         "callX": 0,
         "callY": 87,
         "gripX": 434,
-        "gripY": 155,
-        "d": "M340 118 H354 L422 155 H434"
+        "gripY": 193,
+        "d": "M340 118 H354 L422 193 H434"
        },
        {
         "side": "in",
@@ -21552,8 +22711,8 @@
         "callX": 0,
         "callY": 154,
         "gripX": 434,
-        "gripY": 185,
-        "d": "M340 185 H434"
+        "gripY": 223,
+        "d": "M340 185 H354 L422 223 H434"
        },
        {
         "side": "in",
@@ -21567,12 +22726,42 @@
         "callX": 0,
         "callY": 221,
         "gripX": 434,
-        "gripY": 215,
-        "d": "M340 252 H354 L422 215 H434"
+        "gripY": 253,
+        "d": "M340 252 H354 L422 253 H434"
        },
        {
         "side": "in",
         "index": 4,
+        "name": "First Axis",
+        "nick": "First Ax",
+        "ghType": "Integer",
+        "access": "item",
+        "flow": false,
+        "blurb": "The axis number that gets First Axis Name",
+        "callX": 0,
+        "callY": 288,
+        "gripX": 434,
+        "gripY": 283,
+        "d": "M340 319 H354 L422 283 H434"
+       },
+       {
+        "side": "in",
+        "index": 5,
+        "name": "First Axis Name",
+        "nick": "Name",
+        "ghType": "Text",
+        "access": "item",
+        "flow": false,
+        "blurb": "The name of First Axis",
+        "callX": 0,
+        "callY": 355,
+        "gripX": 434,
+        "gripY": 313,
+        "d": "M340 386 H354 L422 313 H434"
+       },
+       {
+        "side": "in",
+        "index": 6,
         "name": "Panel Values",
         "nick": "Panel",
         "ghType": "Object",
@@ -21580,10 +22769,10 @@
         "flow": false,
         "blurb": "Every value from Input Panel, as one bundle",
         "callX": 0,
-        "callY": 288,
+        "callY": 422,
         "gripX": 434,
-        "gripY": 245,
-        "d": "M340 319 H354 L422 245 H434"
+        "gripY": 343,
+        "d": "M340 453 H354 L422 343 H434"
        },
        {
         "side": "out",
@@ -21595,10 +22784,10 @@
         "flow": false,
         "blurb": "One tag line per axis",
         "callX": 704,
-        "callY": 20,
+        "callY": 138,
         "gripX": 610,
-        "gripY": 125,
-        "d": "M704 51 H690 L622 125 H610"
+        "gripY": 169,
+        "d": "M704 169 H610"
        },
        {
         "side": "out",
@@ -21610,10 +22799,10 @@
         "flow": false,
         "blurb": "The circle at the end of each tag line, matching Guide Lines item for item",
         "callX": 704,
-        "callY": 87,
+        "callY": 204,
         "gripX": 610,
-        "gripY": 155,
-        "d": "M704 118 H690 L622 155 H610"
+        "gripY": 211,
+        "d": "M704 235 H690 L622 211 H610"
        },
        {
         "side": "out",
@@ -21625,10 +22814,10 @@
         "flow": false,
         "blurb": "The axis name as bakeable text, centered in each circle",
         "callX": 704,
-        "callY": 154,
+        "callY": 272,
         "gripX": 610,
-        "gripY": 185,
-        "d": "M704 185 H610"
+        "gripY": 253,
+        "d": "M704 303 H690 L622 253 H610"
        },
        {
         "side": "out",
@@ -21640,10 +22829,10 @@
         "flow": false,
         "blurb": "The axis names as plain text, matching Circles item for item",
         "callX": 704,
-        "callY": 221,
+        "callY": 338,
         "gripX": 610,
-        "gripY": 215,
-        "d": "M704 252 H690 L622 215 H610"
+        "gripY": 295,
+        "d": "M704 369 H690 L622 295 H610"
        },
        {
         "side": "out",
@@ -21655,15 +22844,15 @@
         "flow": false,
         "blurb": "Developer diagnostic output for tracking down bugs",
         "callX": 704,
-        "callY": 288,
+        "callY": 406,
         "gripX": 610,
-        "gripY": 245,
-        "d": "M704 319 H690 L622 245 H610"
+        "gripY": 337,
+        "d": "M704 437 H690 L622 337 H610"
        }
       ]
      },
      "indexHead": "Tags every axis with its number — a guide line running out from each axis point into a circle holding...",
-     "indexMore": "the axis name (A0, A1, ...). The numbers are the same ones Cut and Opening Cut expect in Axis From / Opening From, so you can read them here and leave those heavy previews off."
+     "indexMore": "the axis name (A0, A1, ...). The numbers are the same ones Cut and Opening Cut expect in Axis From / Opening From, so you can read them here and leave those heavy previews off. Fill in First Axis Name to show your own grid names instead, running clockwise - each axis number then stays in small text beside its circle."
     },
     {
      "id": "view-limit",
@@ -21674,7 +22863,7 @@
      ],
      "group": "bowl-analysis",
      "page": "05-analysis-util",
-     "checked": "2026-12-12",
+     "checked": "2026-12-28",
      "summary": "Draws the optimum and maximum viewing distance circles for a sport and counts how many seats fall outside. Reference only — it never removes a seat; wire Limit Curves into Cut if you want it enforced.",
      "inputs": [
       {
@@ -22265,7 +23454,7 @@
         "ghType": "Object",
         "access": "item",
         "flow": true,
-        "blurb": "Optional",
+        "blurb": "Seeds the focal-to-start-line reference the preview columns need",
         "callX": 0,
         "callY": 20,
         "gripX": 434,
@@ -22280,7 +23469,7 @@
         "ghType": "Point",
         "access": "item",
         "flow": false,
-        "blurb": "Optional",
+        "blurb": "Overrides the field's focal point, same as Section",
         "callX": 0,
         "callY": 87,
         "gripX": 434,
@@ -22572,7 +23761,7 @@
         "ghType": "Object",
         "access": "item",
         "flow": true,
-        "blurb": "Optional",
+        "blurb": "Seeds the focal-to-start-line reference the preview columns need",
         "callX": 0,
         "callY": 20,
         "gripX": 434,
@@ -22587,7 +23776,7 @@
         "ghType": "Point",
         "access": "item",
         "flow": false,
-        "blurb": "Optional",
+        "blurb": "Overrides the field's focal point, same as Section",
         "callX": 0,
         "callY": 87,
         "gripX": 434,
@@ -23365,6 +24554,7 @@
       "custom-seat",
       "bowl-zone",
       "stand-3d",
+      "grid-lines",
       "view-axis"
      ]
     },
@@ -23605,9 +24795,11 @@
       "Rail Result"
      ],
      "producers": [
-      "rail-3d"
+      "rail-3d",
+      "guard-infill"
      ],
      "consumers": [
+      "guard-infill",
       "c-value-seat",
       "c-value-tread"
      ]
@@ -24013,7 +25205,7 @@
        "y": 10,
        "w": 220,
        "h": 74,
-       "count": 6,
+       "count": 7,
        "step": 4
       },
       {
@@ -24024,7 +25216,7 @@
        "y": 10,
        "w": 220,
        "h": 74,
-       "count": 9,
+       "count": 10,
        "step": 5
       },
       {
@@ -24046,7 +25238,7 @@
        "y": 218,
        "w": 220,
        "h": 74,
-       "count": 8,
+       "count": 9,
        "step": 0
       }
      ],
@@ -24312,7 +25504,8 @@
        "Rail Result"
       ],
       "producers": [
-       "rail-3d"
+       "rail-3d",
+       "guard-infill"
       ]
      },
      "SMD": {
@@ -25305,6 +26498,30 @@
       ]
      },
      {
+      "id": "guard-infill",
+      "name": "Guard Infill",
+      "cid": "RAIL-002",
+      "group": "bowl-section-4",
+      "tier": "core",
+      "summary": "Tops the concrete railings from Rail 3D up to guard height with glass panels or a metal railing with upright bars, cables or a sheet - in front of the seats and the aisle stairs, along the cut edges and the rear, and around entrance...",
+      "in": [
+       {
+        "n": "Rail Result",
+        "t": "RLD",
+        "a": "list",
+        "opt": false
+       }
+      ],
+      "out": [
+       {
+        "n": "Rail Result",
+        "t": "RLD",
+        "a": "list",
+        "opt": false
+       }
+      ]
+     },
+     {
       "id": "seat-3d",
       "name": "Seat 3D",
       "cid": "SEAT3D-001",
@@ -25520,6 +26737,16 @@
       "out": []
      },
      {
+      "id": "tier-view",
+      "name": "Tier View",
+      "cid": "UTIL-006",
+      "group": "util",
+      "tier": "free",
+      "summary": "Shows only the tiers you pick, everywhere at once.",
+      "in": [],
+      "out": []
+     },
+     {
       "id": "toggle-merge",
       "name": "Toggle Merge",
       "cid": "",
@@ -25615,6 +26842,23 @@
         "opt": false
        }
       ]
+     },
+     {
+      "id": "grid-lines",
+      "name": "Grid Lines",
+      "cid": "GRIDLINES-001",
+      "group": "bowl-analysis",
+      "tier": "core",
+      "summary": "Names the ring grid of your drawing - the A, B, C rings that cross the numbered axes.",
+      "in": [
+       {
+        "n": "Axis",
+        "t": "Axis",
+        "a": "item",
+        "opt": true
+       }
+      ],
+      "out": []
      },
      {
       "id": "license",
@@ -30918,7 +32162,7 @@
      "panels": [
       {
        "name": "Bowl",
-       "count": 30,
+       "count": 31,
        "bx": 16,
        "bw": 646,
        "by": 157,
@@ -30932,7 +32176,7 @@
       },
       {
        "name": "Bowl Analysis",
-       "count": 9,
+       "count": 10,
        "bx": 670,
        "bw": 353,
        "by": 157,
@@ -30960,7 +32204,7 @@
       },
       {
        "name": "Util",
-       "count": 8,
+       "count": 9,
        "bx": 1143,
        "bw": 303,
        "by": 157,
@@ -30975,7 +32219,7 @@
      ]
     }
    },
-   "version": "1.3.4"
+   "version": "1.4.0"
   }
  }
 }

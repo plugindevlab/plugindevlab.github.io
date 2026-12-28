@@ -495,6 +495,68 @@
    ]
   }
  },
+ "assets/img/antlion/changelog/port-auto-section-flip-z": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/port-auto-section-flip-z-light.png",
+  "sha1": "b7062b1058e30550c8afb3ce9a58382428f81e15",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     1812
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     3512
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     7969
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/port-auto-section-flip-z-dark": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/port-auto-section-flip-z-dark.png",
+  "sha1": "6e3ce32cc833b070bf995e2f7b8f10365dd6371f",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     1611
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     3180
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     7425
+    ]
+   ]
+  }
+ },
  "assets/img/antlion/changelog/port-auto-section-target-rise": {
   "kind": "band",
   "src": "_tools/img_src/antlion/changelog/port-auto-section-target-rise-light.png",
@@ -553,6 +615,68 @@
      900,
      600,
      9933
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/port-axis-arc-rows": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/port-axis-arc-rows-light.png",
+  "sha1": "7d5f5eff10a0dce1ac0a4bf248e4249a92a39c43",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     20857
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     55396
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     108606
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/port-axis-arc-rows-dark": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/port-axis-arc-rows-dark.png",
+  "sha1": "9471791c20ac1a847f41d27e6c5e909d0a6e98b6",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     15287
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     45042
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     95053
     ]
    ]
   }
@@ -677,6 +801,130 @@
      900,
      600,
      16492
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/port-grid-lines-names": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/port-grid-lines-names-light.png",
+  "sha1": "28b315e5fe4f667c54506fc7c795a4b7ad02bbfc",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     3781
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     6574
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     18406
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/port-grid-lines-names-dark": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/port-grid-lines-names-dark.png",
+  "sha1": "e2dbc2ccf831ca107e5e88b681f8b1dce2a1ad09",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     3230
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     5816
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     16995
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/port-guard-infill-infill-out": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/port-guard-infill-infill-out-light.png",
+  "sha1": "8e542714b9f5769f3b601f1badafaa9031de3435",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     5671
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     10284
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     27925
+    ]
+   ]
+  }
+ },
+ "assets/img/antlion/changelog/port-guard-infill-infill-out-dark": {
+  "kind": "band",
+  "src": "_tools/img_src/antlion/changelog/port-guard-infill-infill-out-dark.png",
+  "sha1": "18e32d5821d65a9a48b51f5b436d7bbc166faaf3",
+  "bg": null,
+  "w": 900,
+  "h": 600,
+  "files": {
+   "avif": [
+    [
+     900,
+     600,
+     5084
+    ]
+   ],
+   "webp": [
+    [
+     900,
+     600,
+     9388
+    ]
+   ],
+   "jpg": [
+    [
+     900,
+     600,
+     25857
     ]
    ]
   }

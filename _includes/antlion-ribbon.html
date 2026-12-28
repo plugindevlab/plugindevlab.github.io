@@ -43,7 +43,7 @@ Everything lives under the **`Antlion` tab**, in four panels. Panels are divided
 `Section Analysis` (C-value sightline check on one section) · `C-value Seat` (per-seat
 C-value map) · `C-value Tread` (per-tread-band C-value map) · `C-value Section Check`
 (per-axis sections onto sheets) · `C-value Map` (per-tier plan sheets) · `Seat Map`
-(seat zones and numbering) · `View Axis` (axis number tags) · `View Limit` (viewing
+(seat zones and numbering) · `Grid Lines` (A, B, C grid rings) · `View Axis` (axis number tags) · `View Limit` (viewing
 distance limits) · `Seat View` (what a given seat actually sees).
 
 - **`Section Analysis` and the maps do not replace each other.** Use `Section Analysis`
@@ -65,7 +65,7 @@ distance limits) · `Seat View` (what a given seat actually sees).
 
 `License` (license registration) · `Input Panel` (gather inputs in one panel) ·
 `C-value Legend` · `Sheet Setup` (shared drawing-sheet format) · `Slider Merge` ·
-`Toggle Merge` (bundle per-tier inputs) · `Data Gate` · `Gate Switch` (hold values).
+`Toggle Merge` (bundle per-tier inputs) · `Tier View` (show only the tiers you pick) · `Data Gate` · `Gate Switch` (hold values).
 
 ---
 
@@ -105,6 +105,13 @@ wire them through to the next component.
 - `Sheet Data` SHD — drawing sheet format / `Seat Map Data` — seat zones, numbers, addresses
 
 ---
+
+## Looking at one tier at a time
+
+Tiers overlap when you look from the top. Drop one **`Tier View`** anywhere on the canvas and give `Show Tiers` a number: sections, seats,
+stands, railings and C-value colors in that file all show only that tier. Nothing is wired into the bowl. Use an integer slider to step
+through 1, 2, 3; empty or 0 shows every tier. Only the view changes - outputs, baking and everything downstream keep every tier, and the bowl
+is not computed again. Delete or disable it to go back.
 
 ## Where diagnostics show up
 

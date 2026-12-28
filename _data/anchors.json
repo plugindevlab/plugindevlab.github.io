@@ -1,8 +1,8 @@
 {
  "_about": "Generated from a Grasshopper capture run - do not edit by hand. Coordinates are CSS pixels (1x); the PNG is rendered at 'scale'.",
- "captured": "2026-12-14T00:58:02.9649283+09:00",
+ "captured": "2026-12-28T19:49:49.1108985+09:00",
  "gh": "8.37.26307.15001",
- "source": "cap130.json",
+ "source": "req-20261228-194948-277.json",
  "components": {
   "Auto Section": {
    "id": "auto-section",
@@ -1365,6 +1365,131 @@
     }
    ]
   },
+  "Guard Infill": {
+   "id": "guard-infill",
+   "product": "antlion",
+   "w": 142,
+   "h": 248,
+   "scale": 2,
+   "inputs": [
+    {
+     "name": "Rail Result",
+     "nick": "RLD",
+     "x": 4,
+     "y": 14
+    },
+    {
+     "name": "Guard Height",
+     "nick": "Guard H",
+     "x": 4,
+     "y": 34
+    },
+    {
+     "name": "Seat Front Height",
+     "nick": "Seat H",
+     "x": 4,
+     "y": 54
+    },
+    {
+     "name": "Aisle Front Height",
+     "nick": "Aisle H",
+     "x": 4,
+     "y": 74
+    },
+    {
+     "name": "Infill",
+     "nick": "▾ Infill",
+     "x": 4,
+     "y": 94
+    },
+    {
+     "name": "Infill Size",
+     "nick": "Infill S",
+     "x": 4,
+     "y": 114
+    },
+    {
+     "name": "Post Size",
+     "nick": "Post S",
+     "x": 4,
+     "y": 134
+    },
+    {
+     "name": "Rail Size",
+     "nick": "Rail S",
+     "x": 4,
+     "y": 154
+    },
+    {
+     "name": "Panel Width",
+     "nick": "Panel W",
+     "x": 4,
+     "y": 174
+    },
+    {
+     "name": "Mid Rail Heights",
+     "nick": "Mid H",
+     "x": 4,
+     "y": 194
+    },
+    {
+     "name": "Max Gap",
+     "nick": "Max Gap",
+     "x": 4,
+     "y": 214
+    },
+    {
+     "name": "Panel Values",
+     "nick": "Panel",
+     "x": 4,
+     "y": 234
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Rail Result",
+     "nick": "RLD",
+     "x": 138,
+     "y": 21
+    },
+    {
+     "name": "Glass",
+     "nick": "Glass",
+     "x": 138,
+     "y": 55
+    },
+    {
+     "name": "Infill",
+     "nick": "Infill",
+     "x": 138,
+     "y": 89
+    },
+    {
+     "name": "Posts",
+     "nick": "Posts",
+     "x": 138,
+     "y": 123
+    },
+    {
+     "name": "Rails",
+     "nick": "Rails",
+     "x": 138,
+     "y": 158
+    },
+    {
+     "name": "Guard Lines",
+     "nick": "Guard Ln",
+     "x": 138,
+     "y": 192
+    },
+    {
+     "name": "Debug",
+     "nick": "Debug",
+     "x": 138,
+     "y": 226
+    }
+   ]
+  },
   "Seat": {
    "id": "seat",
    "product": "antlion",
@@ -1882,134 +2007,134 @@
    "scale": 2,
    "inputs": [
     {
+     "name": "Stand Body",
+     "nick": "SBD",
+     "x": 4,
+     "y": 14
+    },
+    {
      "name": "Seat Result",
      "nick": "SRD",
      "x": 4,
-     "y": 14
+     "y": 34
     },
     {
      "name": "Axis From",
      "nick": "From",
      "x": 4,
-     "y": 34
+     "y": 54
     },
     {
      "name": "Axis To",
      "nick": "To",
      "x": 4,
-     "y": 54
+     "y": 74
     },
     {
      "name": "Cut Front Rows",
      "nick": "Cut F",
      "x": 4,
-     "y": 74
+     "y": 94
     },
     {
      "name": "Rows",
      "nick": "Rows",
      "x": 4,
-     "y": 94
+     "y": 114
     },
     {
      "name": "Configuration",
      "nick": "▾ Config",
      "x": 4,
-     "y": 114
+     "y": 134
     },
     {
      "name": "Row Depths",
      "nick": "Depth",
      "x": 4,
-     "y": 134
+     "y": 154
     },
     {
      "name": "Setback",
      "nick": "Setback",
      "x": 4,
-     "y": 154
+     "y": 174
     },
     {
      "name": "Fixed Riser",
      "nick": "Fix Rise",
      "x": 4,
-     "y": 174
+     "y": 194
     },
     {
      "name": "Riser Group Rows",
      "nick": "Group",
      "x": 4,
-     "y": 194
+     "y": 214
     },
     {
      "name": "Seat Widths",
      "nick": "Seat W",
      "x": 4,
-     "y": 214
+     "y": 234
     },
     {
      "name": "Max Seat Widths",
      "nick": "Max W",
      "x": 4,
-     "y": 234
+     "y": 254
     },
     {
      "name": "Minimum C-Value",
      "nick": "Min C",
      "x": 4,
-     "y": 254
+     "y": 274
     },
     {
      "name": "Minimum Riser",
      "nick": "Min Rise",
      "x": 4,
-     "y": 274
+     "y": 294
     },
     {
      "name": "Maximum Riser",
      "nick": "Max Rise",
      "x": 4,
-     "y": 294
+     "y": 314
     },
     {
      "name": "Riser Step",
      "nick": "Rise Stp",
      "x": 4,
-     "y": 314
+     "y": 334
     },
     {
      "name": "From Offsets",
      "nick": "From Off",
      "x": 4,
-     "y": 334
+     "y": 354
     },
     {
      "name": "To Offsets",
      "nick": "To Off",
      "x": 4,
-     "y": 354
+     "y": 374
     },
     {
      "name": "Zones",
      "nick": "Zones",
      "x": 4,
-     "y": 374
+     "y": 394
     },
     {
      "name": "Custom Bank Sections",
      "nick": "Cust SSD",
      "x": 4,
-     "y": 394
+     "y": 414
     },
     {
      "name": "Focal Curve",
      "nick": "Focal C",
-     "x": 4,
-     "y": 414
-    },
-    {
-     "name": "Stand Body",
-     "nick": "SBD",
      "x": 4,
      "y": 434
     },
@@ -2022,26 +2147,26 @@
    ],
    "outputs": [
     {
+     "name": "Stand Body",
+     "nick": "SBD",
+     "x": 148,
+     "y": 36
+    },
+    {
      "name": "Seat Result",
      "nick": "SRD",
      "x": 148,
-     "y": 36
+     "y": 102
     },
     {
      "name": "Bank Sections",
      "nick": "Bank SSD",
      "x": 148,
-     "y": 102
+     "y": 168
     },
     {
      "name": "Bank Info",
      "nick": "Info",
-     "x": 148,
-     "y": 168
-    },
-    {
-     "name": "Stand Body",
-     "nick": "SBD",
      "x": 148,
      "y": 233
     },
@@ -2386,7 +2511,7 @@
   "Custom Axis": {
    "id": "custom-axis",
    "product": "antlion",
-   "w": 121,
+   "w": 133,
    "h": 128,
    "scale": 2,
    "inputs": [
@@ -2394,62 +2519,68 @@
      "name": "Start Line",
      "nick": "Start",
      "x": 4,
-     "y": 19
+     "y": 16
     },
     {
      "name": "Start Line Curve",
      "nick": "Curve",
      "x": 4,
-     "y": 49
+     "y": 40
     },
     {
      "name": "Axis Curves",
      "nick": "Curves",
      "x": 4,
-     "y": 79
+     "y": 64
     },
     {
      "name": "Guide Length",
      "nick": "Guide",
      "x": 4,
-     "y": 109
+     "y": 88
+    },
+    {
+     "name": "Arc Rows",
+     "nick": "Arc Rows",
+     "x": 4,
+     "y": 112
     }
    ],
    "outputs": [
     {
      "name": "Axis",
      "nick": "Axis",
-     "x": 117,
+     "x": 129,
      "y": 14
     },
     {
      "name": "Base Line",
      "nick": "Base",
-     "x": 117,
+     "x": 129,
      "y": 34
     },
     {
      "name": "Axis Points",
      "nick": "Points",
-     "x": 117,
+     "x": 129,
      "y": 54
     },
     {
      "name": "Axis Planes",
      "nick": "Planes",
-     "x": 117,
+     "x": 129,
      "y": 74
     },
     {
      "name": "Axis Lines",
      "nick": "Lines",
-     "x": 117,
+     "x": 129,
      "y": 94
     },
     {
      "name": "Debug",
      "nick": "Debug",
-     "x": 117,
+     "x": 129,
      "y": 114
     }
    ]
@@ -2561,6 +2692,22 @@
     }
    ]
   },
+  "Tier View": {
+   "id": "tier-view",
+   "product": "antlion",
+   "w": 68,
+   "h": 32,
+   "scale": 2,
+   "inputs": [
+    {
+     "name": "Show Tiers",
+     "nick": "Show",
+     "x": 4,
+     "y": 16
+    }
+   ],
+   "outputs": []
+  },
   "Combine Sections": {
    "id": "combine-sections",
    "product": "antlion",
@@ -2607,31 +2754,37 @@
      "name": "Book",
      "nick": "Book",
      "x": 4,
-     "y": 20
+     "y": 17
     },
     {
      "name": "Field Info",
      "nick": "Field",
      "x": 4,
-     "y": 52
+     "y": 43
     },
     {
      "name": "Focal Point",
      "nick": "Focal",
      "x": 4,
-     "y": 84
+     "y": 70
     },
     {
      "name": "Base Line",
      "nick": "Base",
      "x": 4,
-     "y": 116
+     "y": 97
+    },
+    {
+     "name": "Flip Z",
+     "nick": "Flip Z",
+     "x": 4,
+     "y": 123
     },
     {
      "name": "Panel Values",
      "nick": "Panel",
      "x": 4,
-     "y": 148
+     "y": 150
     }
    ],
    "outputs": [
@@ -3870,7 +4023,7 @@
    "id": "view-axis",
    "product": "antlion",
    "w": 125,
-   "h": 108,
+   "h": 148,
    "scale": 2,
    "inputs": [
     {
@@ -3898,10 +4051,22 @@
      "y": 74
     },
     {
+     "name": "First Axis",
+     "nick": "First Ax",
+     "x": 4,
+     "y": 94
+    },
+    {
+     "name": "First Axis Name",
+     "nick": "Name",
+     "x": 4,
+     "y": 114
+    },
+    {
      "name": "Panel Values",
      "nick": "Panel",
      "x": 4,
-     "y": 94
+     "y": 134
     }
    ],
    "outputs": [
@@ -3909,31 +4074,31 @@
      "name": "Guide Lines",
      "nick": "Guides",
      "x": 121,
-     "y": 14
+     "y": 18
     },
     {
      "name": "Circles",
      "nick": "Circles",
      "x": 121,
-     "y": 34
+     "y": 46
     },
     {
      "name": "Labels",
      "nick": "Labels",
      "x": 121,
-     "y": 54
+     "y": 74
     },
     {
      "name": "Label Names",
      "nick": "Names",
      "x": 121,
-     "y": 74
+     "y": 102
     },
     {
      "name": "Debug",
      "nick": "Debug",
      "x": 121,
-     "y": 94
+     "y": 130
     }
    ]
   },
@@ -4498,8 +4663,8 @@
   "Axis": {
    "id": "axis",
    "product": "antlion",
-   "w": 129,
-   "h": 188,
+   "w": 133,
+   "h": 208,
    "scale": 2,
    "inputs": [
     {
@@ -4551,48 +4716,54 @@
      "y": 154
     },
     {
+     "name": "Arc Rows",
+     "nick": "Arc Rows",
+     "x": 4,
+     "y": 174
+    },
+    {
      "name": "Panel Values",
      "nick": "Panel",
      "x": 4,
-     "y": 174
+     "y": 194
     }
    ],
    "outputs": [
     {
      "name": "Axis",
      "nick": "Axis",
-     "x": 125,
-     "y": 19
+     "x": 129,
+     "y": 20
     },
     {
      "name": "Base Line",
      "nick": "Base",
-     "x": 125,
-     "y": 49
+     "x": 129,
+     "y": 53
     },
     {
      "name": "Axis Points",
      "nick": "Points",
-     "x": 125,
-     "y": 79
+     "x": 129,
+     "y": 86
     },
     {
      "name": "Axis Planes",
      "nick": "Planes",
-     "x": 125,
-     "y": 109
+     "x": 129,
+     "y": 120
     },
     {
      "name": "Axis Lines",
      "nick": "Lines",
-     "x": 125,
-     "y": 139
+     "x": 129,
+     "y": 153
     },
     {
      "name": "Debug",
      "nick": "Debug",
-     "x": 125,
-     "y": 169
+     "x": 129,
+     "y": 186
     }
    ]
   },
@@ -4941,11 +5112,106 @@
     }
    ]
   },
+  "Grid Lines": {
+   "id": "grid-lines",
+   "product": "antlion",
+   "w": 131,
+   "h": 188,
+   "scale": 2,
+   "inputs": [
+    {
+     "name": "Lines",
+     "nick": "Lines",
+     "x": 4,
+     "y": 14
+    },
+    {
+     "name": "Custom Lines",
+     "nick": "Custom",
+     "x": 4,
+     "y": 34
+    },
+    {
+     "name": "Axis",
+     "nick": "Axis",
+     "x": 4,
+     "y": 54
+    },
+    {
+     "name": "Spacing",
+     "nick": "Spacing",
+     "x": 4,
+     "y": 74
+    },
+    {
+     "name": "Names",
+     "nick": "Names",
+     "x": 4,
+     "y": 94
+    },
+    {
+     "name": "Custom Names",
+     "nick": "Cust Nm",
+     "x": 4,
+     "y": 114
+    },
+    {
+     "name": "Circle Radius",
+     "nick": "Circle R",
+     "x": 4,
+     "y": 134
+    },
+    {
+     "name": "Text Height",
+     "nick": "Text H",
+     "x": 4,
+     "y": 154
+    },
+    {
+     "name": "Panel Values",
+     "nick": "Panel",
+     "x": 4,
+     "y": 174
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Grid Lines",
+     "nick": "Grid",
+     "x": 127,
+     "y": 22
+    },
+    {
+     "name": "Circles",
+     "nick": "Circles",
+     "x": 127,
+     "y": 58
+    },
+    {
+     "name": "Labels",
+     "nick": "Labels",
+     "x": 127,
+     "y": 94
+    },
+    {
+     "name": "Label Names",
+     "nick": "Names",
+     "x": 127,
+     "y": 130
+    },
+    {
+     "name": "Debug",
+     "nick": "Debug",
+     "x": 127,
+     "y": 166
+    }
+   ]
+  },
   "Section": {
    "id": "section",
    "product": "antlion",
    "w": 121,
-   "h": 208,
+   "h": 228,
    "scale": 2,
    "inputs": [
     {
@@ -5003,10 +5269,16 @@
      "y": 174
     },
     {
+     "name": "Flip Z",
+     "nick": "Flip Z",
+     "x": 4,
+     "y": 194
+    },
+    {
      "name": "Panel Values",
      "nick": "Panel",
      "x": 4,
-     "y": 194
+     "y": 214
     }
    ],
    "outputs": [
@@ -5014,31 +5286,31 @@
      "name": "Stand Sections",
      "nick": "SSD ⊞",
      "x": 117,
-     "y": 24
+     "y": 26
     },
     {
      "name": "Section Profiles",
      "nick": "Profile",
      "x": 117,
-     "y": 64
+     "y": 70
     },
     {
      "name": "Closed Profiles",
      "nick": "Closed",
      "x": 117,
-     "y": 104
+     "y": 114
     },
     {
      "name": "Eye Points",
      "nick": "Eye Pts",
      "x": 117,
-     "y": 144
+     "y": 158
     },
     {
      "name": "Debug",
      "nick": "Debug",
      "x": 117,
-     "y": 184
+     "y": 202
     }
    ]
   }

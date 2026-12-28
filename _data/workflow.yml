@@ -41,23 +41,25 @@ antlion:
   bowl-section-4:
     path: "Bowl / Section 4"
     page: "04-body3d"
-    count: 6
+    count: 7
     components:
       - { name: "Stand 3D", anchor: "stand-3d", id: "STAND-001", page: "04-body3d" }
       - { name: "Vom 3D", anchor: "vom-3d", id: "VOM3D-001", page: "04-body3d" }
       - { name: "Stand 3D Plus", anchor: "stand-3d-plus", id: "BUILD-001", page: "04-body3d" }
       - { name: "Rail 3D", anchor: "rail-3d", id: "RAIL-001", page: "04-body3d" }
       - { name: "Assemble Bowl", anchor: "assemble-bowl", id: "UTIL-004", page: "04-body3d" }
+      - { name: "Guard Infill", anchor: "guard-infill", id: "RAIL-002", page: "04-body3d" }
       - { name: "Seat 3D", anchor: "seat-3d", id: "SEAT3D-001", page: "04-body3d" }
   util:
     path: "Util"
     page: "05-analysis-util"
-    count: 8
+    count: 9
     components:
       - { name: "Input Panel", anchor: "input-panel", id: "", page: "05-analysis-util" }
       - { name: "C-value Legend", anchor: "c-value-legend", id: "LEGEND-001", page: "05-analysis-util" }
       - { name: "Sheet Setup", anchor: "sheet-setup", id: "", page: "05-analysis-util" }
       - { name: "Slider Merge", anchor: "slider-merge", id: "", page: "05-analysis-util" }
+      - { name: "Tier View", anchor: "tier-view", id: "UTIL-006", page: "05-analysis-util" }
       - { name: "Toggle Merge", anchor: "toggle-merge", id: "", page: "05-analysis-util" }
       - { name: "Data Gate", anchor: "data-gate", id: "GATE-001", page: "05-analysis-util" }
       - { name: "Gate Switch", anchor: "gate-switch", id: "GATE-002", page: "05-analysis-util" }
@@ -65,7 +67,7 @@ antlion:
   bowl-analysis:
     path: "Bowl Analysis"
     page: "05-analysis-util"
-    count: 9
+    count: 10
     components:
       - { name: "Section Analysis", anchor: "section-analysis", id: "ANALYSIS-001", page: "05-analysis-util" }
       - { name: "C-value Seat", anchor: "c-value-seat", id: "ANALYSIS-004", page: "05-analysis-util" }
@@ -73,6 +75,7 @@ antlion:
       - { name: "C-value Section Check", anchor: "c-value-section-check", id: "ANALYSIS-006", page: "05-analysis-util" }
       - { name: "C-value Map", anchor: "c-value-map", id: "ANALYSIS-007", page: "05-analysis-util" }
       - { name: "Seat Map", anchor: "seat-map", id: "SEATMAP-001", page: "05-analysis-util" }
+      - { name: "Grid Lines", anchor: "grid-lines", id: "GRIDLINES-001", page: "05-analysis-util" }
       - { name: "Seat View", anchor: "seat-view", id: "VIEWSEAT-001", page: "05-analysis-util" }
       - { name: "View Axis", anchor: "view-axis", id: "VIEWAXIS-001", page: "05-analysis-util" }
       - { name: "View Limit", anchor: "view-limit", id: "VIEWLIMIT-001", page: "05-analysis-util" }

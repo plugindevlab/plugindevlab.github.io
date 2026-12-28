@@ -1,4 +1,34 @@
 antlion:
+  "1.4.0":
+    - title: Rows that follow the curve
+      text: With Arc Rows on, the rows follow round corners, ovals, ellipses and smooth curves in the start line, and the stand, seats and railings follow with them.
+      img: port-axis--arc-rows
+      ports:
+        - {kind: add, comp: Axis, side: input, port: Arc Rows}
+        - {kind: add, comp: Custom Axis, side: input, port: Arc Rows}
+    - title: Glass or metal up to guard height
+      text: Guard Infill tops the concrete railings with glass panels or a metal railing, and C-values still read only the concrete.
+      img: port-guard-infill--infill--out
+      ports:
+        - {kind: new, comp: Guard Infill}
+    - title: Your grid names, one tier at a time
+      text: Grid Lines and View Axis put the names from your drawing on the bowl, and Tier View shows only the tiers you pick.
+      img: port-grid-lines--names
+      ports:
+        - {kind: new, comp: [Grid Lines, Tier View]}
+        - {kind: add, comp: View Axis, side: input, port: [First Axis, First Axis Name]}
+  "1.3.4":
+    - title: Drawn sections that stand in place
+      text: Section and Table Section can show their drawing standing up where the stand will be, as Auto Section does.
+      img: port-auto-section--flip-z
+      ports:
+        - {kind: add, comp: [Section, Table Section], side: input, port: Flip Z}
+    - title: Telescopic Seat in the usual order
+      text: Stand Body and Seat Result now come first on both sides of Telescopic Seat, in the same order as on the other components.
+      img: comp-telescopic-seat
+      ports:
+        - {kind: mov, comp: Telescopic Seat, side: input, port: Stand Body}
+        - {kind: mov, comp: Telescopic Seat, side: output, port: Stand Body}
   "1.3.0":
     - title: Telescopic bank in place of front rows
       text: Telescopic Seat cuts away the front rows of the fixed stand over the axes you pick and puts a pull-out bank there, at the heights of the rows it replaces.
