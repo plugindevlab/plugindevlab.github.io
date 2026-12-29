@@ -1,4 +1,57 @@
 antlion:
+  - version: "1.4.1"
+    date: "2026-12-29"
+    title: End Aisle on cuts by axis number, and fixes for Cut and Opening Cut
+    body: |
+      **Added**
+
+      - **Cut** - End Aisle now also works where you cut by axis number, not only along a Cut Curve. Seats
+        within one aisle width of the cut edge are left out, so the new edge has a way out. Ends extended
+        by EXTEND are left as they are.
+      - **Custom Axis** - New input Panel Values. Wire Input Panel into it to set Guide Length and Arc
+        Rows from the panel, as on Axis. Anything you wire in yourself wins over it.
+
+      **Fixed**
+
+      - **Stand 3D Plus** - Where a cut curve ran just past the last row of a tier, the whole tier could
+        be missing in 3D, with no message. It is now built. If a cut ever leaves seats with no stand under
+        them, a warning says so.
+      - **Cut** - Where a cut curve just touched the back of the last row, the seats left in that row sat
+        one step too low. They now sit at their own height, and a few seats that no longer fit are left
+        out.
+      - **Cut** - With a shape drawn exactly to the first or last row, a railing could be left standing
+        across the gap. It is no longer built.
+      - **Opening Cut** - With Opening Offsets on a bowl whose rows bend, a few rows beside the opening
+        could turn sideways instead of running straight on, and their last seat turned with them or was
+        lost. All rows now run straight.
+      - **C-value Seat** - A railing that only touched the edge of a seat was counted as blocking it,
+        mostly beside a zone with taller steps. Only railings that really stand in front of the seat count
+        now.
+      - **Auto Section** - When rows could not reach Minimum C-Values because of Maximum Riser, the
+        message told you to make the treads deeper, which makes it worse. It now says to make them less
+        deep.
+      - **Cut**, **Opening Cut** - Two messages came up when nothing was wrong: one about seats
+        overlapping an aisle at sharp corners, and one for parts of the bowl a cut line does not reach.
+        They no longer do. A message about cutting where the seats are already gone now also comes up when
+        just over half of the shape is there.
+      - **Stand 3D Plus** - A tier turned off with Tier Enabled could still be reported as overlapping
+        another tier. It no longer is.
+      - **Assemble Bowl** - The message about parts with different top heights could name the wrong cause
+        when only some of them follow Main Section. It now names the right one.
+      - **C-value Seat**, **C-value Map**, **Seat Map**, **Seat 3D** - With more than one Build Result
+        wired in, a note could show up as an orange warning. It is a plain note again.
+      - **Excel Workbook** - The guide page now says to copy the input settings too when you carry a
+        section over by hand. Left at their defaults, they change the seats.
+      - Lengths in feet left out a zero inch, so they were easy to misread. They now show it.
+
+      Older files open as they are, with no rewiring. When one opens, Grasshopper may say that an input
+      parameter is missing, because Custom Axis has a new input. The file is fine, and the message goes
+      away once you save it.
+
+      Some results change when older files recalculate. If you cut by axis number with End Aisle already
+      on, seats beside those cuts are now left out. Seat counts can change by a few beside openings with
+      Opening Offsets on curved bowls, and where a cut curve touches the last row. Seats beside a zone
+      boundary can go from blocked to clear.
   - version: "1.4.0"
     date: "2026-12-28"
     title: Curved rows, guard infill, grid names and one tier at a time

@@ -2421,6 +2421,19 @@
        "desc": "On = rows follow the curved parts of the start line (arcs, ellipses, smooth curves), and your axes there turn square to the curve. Off = straight rows between sections (default false)",
        "flow": false,
        "type": null
+      },
+      {
+       "index": 5,
+       "name": "Panel Values",
+       "nick": "Panel",
+       "ghType": "Object",
+       "access": "item",
+       "optional": true,
+       "dropdown": false,
+       "default": null,
+       "desc": "Every value from Input Panel, as one bundle. Anything you wire in yourself wins over it",
+       "flow": false,
+       "type": null
       }
      ],
      "outputs": [
@@ -2545,10 +2558,10 @@
         "flow": true,
         "blurb": "The start line from any Startline component",
         "callX": 0,
-        "callY": 87,
+        "callY": 20,
         "gripX": 434,
-        "gripY": 147,
-        "d": "M340 118 H354 L422 147 H434"
+        "gripY": 144,
+        "d": "M340 51 H354 L422 144 H434"
        },
        {
         "side": "in",
@@ -2560,10 +2573,10 @@
         "flow": false,
         "blurb": "Cross your curves with this instead",
         "callX": 0,
-        "callY": 154,
+        "callY": 87,
         "gripX": 434,
-        "gripY": 183,
-        "d": "M340 185 H354 L422 183 H434"
+        "gripY": 174,
+        "d": "M340 118 H354 L422 174 H434"
        },
        {
         "side": "in",
@@ -2575,10 +2588,10 @@
         "flow": false,
         "blurb": "Your axis curves, each crossing the start line",
         "callX": 0,
-        "callY": 221,
+        "callY": 154,
         "gripX": 434,
-        "gripY": 219,
-        "d": "M340 252 H354 L422 219 H434"
+        "gripY": 204,
+        "d": "M340 185 H354 L422 204 H434"
        },
        {
         "side": "in",
@@ -2590,10 +2603,10 @@
         "flow": false,
         "blurb": "Length of the preview line drawn at each axis",
         "callX": 0,
-        "callY": 288,
+        "callY": 221,
         "gripX": 434,
-        "gripY": 255,
-        "d": "M340 319 H354 L422 255 H434"
+        "gripY": 234,
+        "d": "M340 252 H354 L422 234 H434"
        },
        {
         "side": "in",
@@ -2605,10 +2618,25 @@
         "flow": false,
         "blurb": "On = rows follow the curved parts of the start line (arcs, ellipses, smooth curves), and your axes there turn…",
         "callX": 0,
+        "callY": 288,
+        "gripX": 434,
+        "gripY": 264,
+        "d": "M340 319 H354 L422 264 H434"
+       },
+       {
+        "side": "in",
+        "index": 5,
+        "name": "Panel Values",
+        "nick": "Panel",
+        "ghType": "Object",
+        "access": "item",
+        "flow": false,
+        "blurb": "Every value from Input Panel, as one bundle",
+        "callX": 0,
         "callY": 355,
         "gripX": 434,
-        "gripY": 291,
-        "d": "M340 386 H354 L422 291 H434"
+        "gripY": 294,
+        "d": "M340 386 H354 L422 294 H434"
        },
        {
         "side": "out",
@@ -7582,7 +7610,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-26",
+     "checked": "2026-12-28",
      "summary": "Sweeps each tier section around the axis planes and flattens it into tread rings in plan. Everything downstream — seats, vomitories, cuts — works on these rings.",
      "inputs": [
       {
@@ -7834,7 +7862,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-26",
+     "checked": "2026-12-28",
      "summary": "Places the vomitories — the tunnels spectators enter the bowl through — in the tread rings, and sets how each one gets down to the concourse: flat, stepped, stair or ramp.",
      "inputs": [
       {
@@ -8758,7 +8786,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-26",
+     "checked": "2026-12-28",
      "summary": "Fills the tread rings with seats, breaking each row at the vomitories and aisles, and flags rows that break the egress limits. Wheelchair spaces are placed here too.",
      "inputs": [
       {
@@ -9742,7 +9770,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-26",
+     "checked": "2026-12-28",
      "summary": "Same seat placement as Seat, but the vomitories, aisles and even the seats come from curves you draw instead of being generated. Use it where the automatic layout cannot express what you want. With telescopic banks from Telescopic Section, the trees follow Stand 2D - one branch {part;tier} per bank and tier - the same for a bowl put together from Section Variant zones. A tier, bank or part you give no curves at all is laid out automatically, the same as Seat - unless you give no curves anywhere.",
      "inputs": [
       {
@@ -10726,7 +10754,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-26",
+     "checked": "2026-12-28",
      "summary": "Names one zone of the bowl - spans between axis numbers, read off View Axis the same way as Cut. It builds nothing by itself. On Seat and Custom Seat it only puts seats in or takes them out - no wheelchair places, empty front or top rows, its own seat width - and never changes the stand or the vomitory mouths; merge as many zones as you like into Zones there. Cut and Section Variant read only its span - Section Variant is where rows of the stand itself are left out or merged.",
      "inputs": [
       {
@@ -11277,7 +11305,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-26",
+     "checked": "2026-12-28",
      "summary": "Leaves the seats inside closed curves empty, after Seat. Only the seats go - treads, aisles, vomitories, wheelchair places and the stand stay, so the rows show as empty steps. Use it where a whole zone or whole rows are too coarse: the ends of a few rows, a slanted edge, a patch in front of a core. Wire the result into Cut, Opening Cut or Stand 3D Plus.",
      "inputs": [
       {
@@ -11493,7 +11521,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-26",
+     "checked": "2026-12-28",
      "summary": "Cuts the bowl to shape — keep or remove a whole span between two axis numbers, or everything on one side of each curve you draw. A closed curve that keeps its outside makes a hole nobody walks through - entrances are made with Opening Cut. Seats, aisles, vomitories and rings are all filtered together.",
      "inputs": [
       {
@@ -11583,7 +11611,7 @@
        "optional": false,
        "dropdown": false,
        "default": "false",
-       "desc": "Curve mode only. Clears seats within one aisle width of the curve so the new edge has a way out - it adds no stairs (default false)",
+       "desc": "Clears seats within one aisle width of the cut edge so the new edge has a way out - it adds no stairs. Ends extended by EXTEND are left as they are (default false)",
        "flow": false,
        "type": null
       },
@@ -11939,7 +11967,7 @@
         "ghType": "Boolean",
         "access": "item",
         "flow": false,
-        "blurb": "Clears seats within one aisle width of the curve so the new edge has a way out",
+        "blurb": "Clears seats within one aisle width of the cut edge so the new edge has a way out",
         "callX": 0,
         "callY": 422,
         "gripX": 434,
@@ -12216,7 +12244,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-26",
+     "checked": "2026-12-28",
      "summary": "Punches local entrance openings through the stand — between two axis numbers, or under a closed curve you draw. Unlike Cut it removes only what the opening covers, and it records the new edges of an axis opening as railing lines. For a hole nobody walks through, give the closed curve to Cut instead and keep the side outside it.",
      "inputs": [
       {
@@ -12966,7 +12994,7 @@
      ],
      "group": "bowl-section-3",
      "page": "03-plan2d",
-     "checked": "2026-12-26",
+     "checked": "2026-12-28",
      "summary": "Swaps the front rows of the fixed stand for a telescopic bank over an axis span, after Seat - like Cut. Inside each span (Axis From / Axis To, or a zone from Bowl Zone), the front rows of the tier the zone stands on are cut away - tier 1, or in a bowl joined with Assemble Bowl from Section Variant zones the branch whose zone holds it. A bank is laid out in their place, its back on the first row that is left and its top row at the height of the last row cut - or lower, where that height would block the view of the first fixed row behind it. Its rows, risers and sightlines are worked out and checked the same way as Telescopic Section, its seats are laid out the same way as Seat, and both come out as one layout. Wire the result into Cut, Opening Cut or Stand 3D Plus. A stand built from more than one section (Section Variant with Combine Sections) comes out of Seat and the cuts in parts - join them with Assemble Bowl first and wire this after it; a stand with one section can take it before.",
      "inputs": [
       {
@@ -32219,7 +32247,7 @@
      ]
     }
    },
-   "version": "1.4.0"
+   "version": "1.4.1"
   }
  }
 }

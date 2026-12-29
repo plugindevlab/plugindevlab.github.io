@@ -1,4 +1,10 @@
 antlion:
+  "1.4.1":
+    - title: Custom Axis reads the input panel
+      text: Wire Input Panel into Custom Axis to set its guide length and curved rows from the panel, as on Axis.
+      img: port-axis--arc-rows
+      ports:
+        - {kind: add, comp: Custom Axis, side: input, port: Panel Values}
   "1.4.0":
     - title: Rows that follow the curve
       text: With Arc Rows on, the rows follow round corners, ovals, ellipses and smooth curves in the start line, and the stand, seats and railings follow with them.

@@ -1,8 +1,8 @@
 {
  "_about": "Generated from a Grasshopper capture run - do not edit by hand. Coordinates are CSS pixels (1x); the PNG is rendered at 'scale'.",
- "captured": "2026-12-28T19:49:49.1108985+09:00",
- "gh": "8.37.26307.15001",
- "source": "req-20261228-194948-277.json",
+ "captured": "2026-12-29T11:49:32.2275543+09:00",
+ "gh": "9.2.26342.13001",
+ "source": "req-20261229-114931-079.json",
  "components": {
   "Auto Section": {
    "id": "auto-section",
@@ -2519,31 +2519,37 @@
      "name": "Start Line",
      "nick": "Start",
      "x": 4,
-     "y": 16
+     "y": 14
     },
     {
      "name": "Start Line Curve",
      "nick": "Curve",
      "x": 4,
-     "y": 40
+     "y": 34
     },
     {
      "name": "Axis Curves",
      "nick": "Curves",
      "x": 4,
-     "y": 64
+     "y": 54
     },
     {
      "name": "Guide Length",
      "nick": "Guide",
      "x": 4,
-     "y": 88
+     "y": 74
     },
     {
      "name": "Arc Rows",
      "nick": "Arc Rows",
      "x": 4,
-     "y": 112
+     "y": 94
+    },
+    {
+     "name": "Panel Values",
+     "nick": "Panel",
+     "x": 4,
+     "y": 114
     }
    ],
    "outputs": [
