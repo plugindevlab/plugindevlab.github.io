@@ -66,7 +66,7 @@ Setup is three steps, and none of it touches your Rhino model.
 
 ## What you need
 
-- **Rhino 8** for Windows or Mac, with Grasshopper. The Mac version is a beta - see [Mac (beta)](#mac-beta) below.
+- **Rhino 8 or 9** for Windows, or **Rhino 8** for Mac, with Grasshopper. The Mac version is a beta - see [Mac (beta)](#mac-beta) below.
 - **Rhino running on .NET Core** — the current default. If Rhino was switched to .NET
   Framework mode for some other plugin, Antlion does not load at all and the tab never
   appears. Run `SetDotNetRuntime` in Rhino to check it, switch back, and restart.

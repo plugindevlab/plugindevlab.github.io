@@ -2,7 +2,7 @@
   name: Antlion
   status: shipped
   tagline: >-
-    Grasshopper plugin for stadium seating bowls in Rhino 8 — start lines, sections,
+    Grasshopper plugin for stadium seating bowls in Rhino 8 and 9 — start lines, sections,
     stands, vomitories and seats as one editable chain, with continuous sightline checking.
   image: /assets/img/antlion/mark-card.png
   image_alt: >-
@@ -17,7 +17,7 @@
   release_code: antlion/phase2_csharp/Contract antlion/phase2_csharp/Logic antlion/phase2_csharp/Shell
   release_version: antlion/phase2_csharp/Shell/Shell.csproj
   release_tag: yak/
-  runs_on: Rhino 8 for Windows, and for Mac (beta), with Grasshopper
+  runs_on: Rhino 8 and 9 for Windows, and Rhino 8 for Mac (beta), with Grasshopper
   units: Millimeter and inch documents
   release_records: antlion/phase2_csharp/yak/shipped
   units_source: antlion/phase2_csharp/Shell/Diag.cs

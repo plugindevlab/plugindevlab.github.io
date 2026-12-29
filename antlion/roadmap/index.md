@@ -29,8 +29,8 @@ structure and circulation around the bowl, then the facade and roof.
 
 - **Fixes come first.** For the first few months after release, the work goes into fixing,
   refining and rounding out 1.x. Development of 2.0.0 starts after that.
-- **Versions may come with their own plans.** 2.0.0 and 3.0.0 may be offered as higher
-  subscription plans, and the plans may be priced differently.
+- **Later versions may come with their own plans.** 3.0.0 may be offered as a higher
+  subscription plan, priced differently.
 - **Nothing you have moves up.** A component in your plan stays in your plan — a new version
   never moves an existing component to a higher plan.
 - **Components can move down.** Over time, components from a higher plan may be added to a

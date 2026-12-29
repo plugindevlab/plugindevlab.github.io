@@ -1,6 +1,6 @@
 ---
 title: "Antlion — Stadium Seating and C-value Sightlines for Grasshopper"
-description: Grasshopper plugin for stadium seating bowls in Rhino 8 — sections, stands, vomitories and seats as one editable chain, with C-value sightlines checked as you design.
+description: Grasshopper plugin for stadium seating bowls in Rhino 8 and 9 — sections, stands, vomitories and seats as one editable chain, with C-value sightlines checked as you design.
 layout: a
 bare: true
 ---
@@ -10,7 +10,7 @@ bare: true
 
 <section class="a-hero" aria-labelledby="top-h"><div class="a-wrap a-hero-grid">
 <h1 id="top-h">Design the bowl. Don't just generate it.</h1>
-<p class="a-lead">Antlion is a Grasshopper plugin for stadium seating bowls in Rhino 8. Sections, stands, vomitories and seats stay one editable chain, and C-value sightlines are checked as you design.</p>
+<p class="a-lead">Antlion is a Grasshopper plugin for stadium seating bowls in Rhino 8 and 9. Sections, stands, vomitories and seats stay one editable chain, and C-value sightlines are checked as you design.</p>
 <figure class="a-hero-fig">
 {% include pic.html key="assets/img/antlion/landing/hero-3d" alt="A three-tier soccer bowl in 3D, first as a white model, then with each seat colored by its C-value." sizes="(min-width: 1200px) 660px, (min-width: 861px) 56vw, 100vw" eager=true %}
 <figcaption>A three-tier soccer bowl, each seat colored by its C-value.</figcaption>
